@@ -1,0 +1,19 @@
+name: Validate family website
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-family.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest test_site
+      - run: python3 build_site.py

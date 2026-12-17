@@ -242,8 +242,8 @@
                 const response = await fetch('family_tree.json');
                 if (!response.ok) throw new Error('Family tree unavailable');
                 familyData = readFamily((await response.json()).family);
-                showBranch(familyData.startPerson);
                 setupSearch(showBranch);
+                if (!selectedId) showBranch(familyData.startPerson);
                 setupPanning();
                 window.addEventListener('resize', zoomToFit);
             } catch (error) {
@@ -254,6 +254,9 @@
 
         function showBranch(id) {
             selectedId = id;
+            if (id !== familyData.startPerson || location.hash) {
+                history.replaceState(null, '', '#' + encodeURIComponent(id));
+            }
             document.querySelector('nav a[href^="graph.html"]').href = 'graph.html#' + encodeURIComponent(id);
             expandedNodes = new Set([id]);
             renderTree();
