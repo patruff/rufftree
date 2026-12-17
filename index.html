@@ -94,6 +94,7 @@
     .person-card.selected small { color: #ebd8b0 }
     .expand-indicator { position: absolute; top: 4px; right: 9px; font-size: 18px; opacity: .8 }
     .connection-line { position: absolute; background: #718873; transform-origin: top left; pointer-events: none }
+    .connection-line.grand { background: none; border-top: 3px dashed #78567c }
     .relationship-label {
       position: absolute; padding: 1px 6px; background: #fffef9; border-radius: 4px;
       font-size: 14px; color: var(--ochre); pointer-events: none;
@@ -173,9 +174,23 @@
                     name: person.name || id,
                     parentIds: links(person.parentIds),
                     childrenIds: links(person.childrenIds),
+                    grandparentIds: links(person.grandparentIds),
+                    grandchildIds: links(person.grandchildIds),
                     siblingIds: links(person.siblingIds),
                     spouseIds: links([person.spouseId, ...(person.additionalSpouseIds || [])])
                 };
+            }
+            // Only explicit links may skip a generation. Keep the reverse link
+            // available even if an older export supplied it in just one direction.
+            for (const person of Object.values(records)) {
+                for (const id of person.grandparentIds) {
+                    const reverse = records[id].grandchildIds;
+                    if (!reverse.includes(person.id)) reverse.push(person.id);
+                }
+                for (const id of person.grandchildIds) {
+                    const reverse = records[id].grandparentIds;
+                    if (!reverse.includes(person.id)) reverse.push(person.id);
+                }
             }
             return { people: records, startPerson: records[startPerson] ? startPerson : Object.keys(records)[0] };
         }
@@ -189,7 +204,9 @@
 
             function filterPeople() {
                 const query = normalize(input.value.trim());
-                const matches = people.filter(p => normalize(p.name).includes(query));
+                const matches = people.filter(p => normalize(p.name).includes(query) ||
+                    (p.grandchildIds.length && ['grandparent', 'grandparents'].includes(query)) ||
+                    (p.grandparentIds.length && ['grandchild', 'grandchildren'].includes(query)));
                 select.replaceChildren(...matches.map(p => new Option(p.name, p.id)));
                 select.disabled = submit.disabled = !matches.length;
                 if (!matches.length) select.add(new Option('No matching names', ''));
@@ -303,6 +320,10 @@
                         const distance = Math.floor(i / 2) + 1;
                         place(other, i % 2 ? col + p.spouseIds.length + distance : col - distance, y);
                     });
+                    p.grandparentIds.forEach((other, i) =>
+                        place(other, col + (p.parentIds.length ? -2 - i : i), y - 2));
+                    p.grandchildIds.forEach((other, i) =>
+                        place(other, col + (p.childrenIds.length ? p.childrenIds.length + 1 + i : i), y + 2));
                     p.parentIds.forEach((other, i) => place(other, col + i, y - 1));
                     p.childrenIds.forEach((other, i) =>
                         place(other, col + i - Math.floor(p.childrenIds.length / 2), y + 1));
@@ -321,7 +342,8 @@
                 const person = familyData.people[id];
                 for (const [type, ids] of [
                     ['spouse', person.spouseIds], ['parent', person.parentIds],
-                    ['child', person.childrenIds], ['sibling', person.siblingIds]
+                    ['child', person.childrenIds], ['sibling', person.siblingIds],
+                    ['grandparent', person.grandparentIds], ['grandchild', person.grandchildIds]
                 ]) {
                     for (const other of ids) {
                         const key = JSON.stringify([id, other].sort());
@@ -354,7 +376,8 @@
             const x = from.x + LAYOUT.nodeWidth / 2;
             const y = from.y + LAYOUT.nodeHeight / 2;
             const line = document.createElement('div');
-            line.className = 'connection-line';
+            const skippedGeneration = type === 'grandparent' || type === 'grandchild';
+            line.className = skippedGeneration ? 'connection-line grand' : 'connection-line';
             line.style.width = Math.hypot(dx, dy) + 'px';
             line.style.height = '2px';
             line.style.left = x + 'px';
@@ -366,7 +389,8 @@
             if (visibleNodes.size > 24 || (expandedNodes.size === 1 && expandedNodes.has(selectedId))) return;
             const label = document.createElement('div');
             label.className = 'relationship-label';
-            label.textContent = type === 'parent' || type === 'child' ? 'parent–child' : type;
+            label.textContent = skippedGeneration ? 'grandparent–grandchild' :
+                type === 'parent' || type === 'child' ? 'parent–child' : type;
             label.style.left = x + dx / 2 + 'px';
             label.style.top = y + dy / 2 + 'px';
             label.style.transform = 'translate(-50%, -50%)';
@@ -376,7 +400,8 @@
         function renderPerson(id) {
             const p = familyData.people[id];
             const pos = nodePositions.get(id);
-            const count = p.parentIds.length + p.siblingIds.length + p.childrenIds.length + p.spouseIds.length;
+            const count = p.parentIds.length + p.siblingIds.length + p.childrenIds.length +
+                p.spouseIds.length + p.grandparentIds.length + p.grandchildIds.length;
             const expanded = expandedNodes.has(id);
             const card = document.createElement('button');
             card.type = 'button';
@@ -390,12 +415,17 @@
             name.textContent = p.name;
             const links = document.createElement('small');
             const root = familyData.people[selectedId];
-            const role = root.parentIds.includes(id) ? 'Parent' :
+            const role = root.grandparentIds.includes(id) ? 'Grandparent' :
+                root.grandchildIds.includes(id) ? 'Grandchild' :
+                root.parentIds.includes(id) ? 'Parent' :
                 root.siblingIds.includes(id) ? 'Sibling' :
                 root.spouseIds.includes(id) ? 'Spouse' :
                 root.childrenIds.includes(id) ? 'Child' : '';
             links.textContent = count ? `${count} connection${count === 1 ? '' : 's'}` : 'No connections recorded';
-            if (role) links.textContent = role + ' · ' + links.textContent;
+            if (role.startsWith('Grand')) {
+                links.textContent = role;
+                card.title = 'The parent between these two people is not identified.';
+            } else if (role) links.textContent = role + ' · ' + links.textContent;
             card.append(name, links);
             if (count) {
                 card.setAttribute('aria-expanded', String(expanded));

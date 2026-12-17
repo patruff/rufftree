@@ -9,6 +9,8 @@ from pathlib import Path
 
 INVERSE = {
     "parentIds": "childrenIds",
+    "grandchildIds": "grandparentIds",
+    "grandparentIds": "grandchildIds",
     "childrenIds": "parentIds",
     "siblingIds": "siblingIds",
     "spouseId": "spouseId",
@@ -72,12 +74,14 @@ def validate(data):
                 else:
                     targets.add(other)
                     # Include both directions of data entry, even for unmatched links.
-                    if field == "parentIds":
+                    if field in ("parentIds", "grandparentIds"):
                         ancestry.add(key, other)
-                    elif field == "childrenIds":
+                    elif field in ("childrenIds", "grandchildIds"):
                         ancestry.add(other, key)
 
     for key, fields in links.items():
+        for x in (fields["grandparentIds"] | fields["grandchildIds"]) & (fields["parentIds"] | fields["childrenIds"] | fields["siblingIds"] | fields["spouseId"]):
+            errors.append(f"{key} has conflicting grandparent or grandchild links to {x}")
         for x in fields["siblingIds"] & (fields["parentIds"] | fields["childrenIds"]):
             errors.append(f"{key} is both sibling and parent/child of {x}")
         for x in fields["spouseId"] & (fields["parentIds"] | fields["childrenIds"] | fields["siblingIds"]):

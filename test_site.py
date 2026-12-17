@@ -36,6 +36,18 @@ class SiteTest(unittest.TestCase):
         self.assertTrue({'michael_fischer','andrea_fischer','dennis_ruff','barry_ruff','kristina_wolter'} <= cousins)
         self.assertFalse({'patrick','jessica_ruff','joseph_michael_pichler_fischer','joe_sr'} & cousins)
 
+    def test_confirmed_branches(self):
+        cousins=set(first_cousins(self.people))
+        self.assertTrue({'theresa_thompson','roy_david_thompson','joseph_thompson'} <= cousins)
+        for child in ('brandy_ruff','hunter_ruff'):
+            self.assertEqual(set(self.people[child]['parentIds']),{'tom_ruff','colleen_walker'})
+            self.assertNotIn(child,cousins)
+        self.assertIn('rainer_gunther_wolter', self.people['kristina_wolter']['parentIds'])
+        self.assertEqual(set(self.people['marie_becker']['grandchildIds']),{'karen_ruff','ron_ruff'})
+        self.assertNotIn('marie_becker',self.people['grandfather_ruff']['parentIds'])
+        self.people['ron_ruff']['grandparentIds']=[]
+        self.assertTrue(any('marie_becker' in e for e in validate(self.data)))
+
     def test_reject_cycles(self):
         self.people['joe_sr']['parentIds'].append('patrick')
         self.people['patrick']['childrenIds'].append('joe_sr')

@@ -95,6 +95,7 @@
     .legend-item { display: flex; gap: 10px; align-items: center; margin-top: 8px; color: var(--muted); font-size: 14px }
     .legend-line { width: 28px; height: 0; border-bottom: 2px solid }
     .legend-line.parent { border-color: #45785b }
+    .legend-line.grand { border-color: #78567c; border-bottom-style: dashed }
     .legend-line.spouse { border-color: #ad663f }
     .legend-line.sibling { border-color: #5e7596; border-bottom-style: dashed }
     @media (max-width: 760px) {
@@ -153,6 +154,7 @@
         <div class="legend">
           <h4>Connections</h4>
           <div class="legend-item"><span class="legend-line parent"></span>Parent to child</div>
+          <div class="legend-item" id="grand-legend" hidden><span class="legend-line grand"></span>Grandparent to grandchild</div>
           <div class="legend-item"><span class="legend-line spouse"></span>Spouse</div>
           <div class="legend-item"><span class="legend-line sibling"></span>Sibling</div>
         </div>
@@ -172,9 +174,23 @@
                     name: person.name || id,
                     parentIds: links(person.parentIds),
                     childrenIds: links(person.childrenIds),
+                    grandparentIds: links(person.grandparentIds),
+                    grandchildIds: links(person.grandchildIds),
                     siblingIds: links(person.siblingIds),
                     spouseIds: links([person.spouseId, ...(person.additionalSpouseIds || [])])
                 };
+            }
+            // Only explicit links may skip a generation. Keep the reverse link
+            // available even if an older export supplied it in just one direction.
+            for (const person of Object.values(records)) {
+                for (const id of person.grandparentIds) {
+                    const reverse = records[id].grandchildIds;
+                    if (!reverse.includes(person.id)) reverse.push(person.id);
+                }
+                for (const id of person.grandchildIds) {
+                    const reverse = records[id].grandparentIds;
+                    if (!reverse.includes(person.id)) reverse.push(person.id);
+                }
             }
             return { people: records, startPerson: records[startPerson] ? startPerson : Object.keys(records)[0] };
         }
@@ -188,7 +204,9 @@
 
             function filterPeople() {
                 const query = normalize(input.value.trim());
-                const matches = people.filter(p => normalize(p.name).includes(query));
+                const matches = people.filter(p => normalize(p.name).includes(query) ||
+                    (p.grandchildIds.length && ['grandparent', 'grandparents'].includes(query)) ||
+                    (p.grandparentIds.length && ['grandchild', 'grandchildren'].includes(query)));
                 select.replaceChildren(...matches.map(p => new Option(p.name, p.id)));
                 select.disabled = submit.disabled = !matches.length;
                 if (!matches.length) select.add(new Option('No matching names', ''));
@@ -230,6 +248,8 @@
                 const response = await fetch('family_tree.json');
                 if (!response.ok) throw new Error('Family graph unavailable');
                 familyData = readFamily((await response.json()).family);
+                document.getElementById('grand-legend').hidden =
+                    !Object.values(familyData.people).some(p => p.grandchildIds.length);
                 document.getElementById('stats').textContent = Object.keys(familyData.people).length + ' people';
                 if (!window.vis?.Network) {
                     // Keep every branch accessible if the visualization library fails to load.
@@ -265,7 +285,10 @@
                 const queue = [root];
                 for (const id of queue) {
                     const p = people[id];
-                    const steps = [[p.parentIds, -1], [p.childrenIds, 1], [p.siblingIds, 0], [p.spouseIds, 0]];
+                    const steps = [
+                        [p.parentIds, -1], [p.childrenIds, 1], [p.siblingIds, 0], [p.spouseIds, 0],
+                        [p.grandparentIds, -2], [p.grandchildIds, 2]
+                    ];
                     for (const [ids, step] of steps) {
                         for (const other of ids) {
                             if (levels.has(other)) continue;
@@ -320,6 +343,15 @@
                             });
                             processedEdges.add(edgeId);
                         }
+                    });
+                }
+
+                for (const grandparentId of person.grandparentIds) {
+                    allEdges.push({
+                        from: grandparentId, to: person.id,
+                        color: { color: '#78567c' }, dashes: [10, 4], width: 2,
+                        arrows: { to: { enabled: true, scaleFactor: 0.5 } },
+                        title: 'Grandparent to grandchild'
                     });
                 }
 
@@ -428,11 +460,15 @@
         function renderFamily(person) {
             const board = document.getElementById('mynetwork');
             const compact = board.clientWidth < 520;
-            const colors = { Parent: '#45785b', Spouse: '#ad663f', Child: '#45785b', Sibling: '#5e7596' };
+            const colors = {
+                Parent: '#45785b', Spouse: '#ad663f', Child: '#45785b', Sibling: '#5e7596',
+                Grandparent: '#78567c', Grandchild: '#78567c'
+            };
             const relatives = [];
             for (const [role, ids] of [
-                ['Parent', person.parentIds], ['Spouse', person.spouseIds],
-                ['Child', person.childrenIds], ['Sibling', person.siblingIds]
+                ['Grandparent', person.grandparentIds], ['Parent', person.parentIds],
+                ['Spouse', person.spouseIds], ['Child', person.childrenIds],
+                ['Grandchild', person.grandchildIds], ['Sibling', person.siblingIds]
             ]) {
                 for (const id of ids) relatives.push({ id, role });
             }
@@ -442,7 +478,9 @@
             const count = relatives.length;
             const narrow = compact && count > 4;
             const across = !compact && count > 11 ? 3 : 2;
-            const top = Math.min(across, Math.ceil(count / 2));
+            // When only grandchildren are known, put them together below their grandparent.
+            const top = count <= across && person.grandchildIds.length === count
+                ? 0 : Math.min(across, Math.ceil(count / 2));
             const bottom = Math.min(across, count - top);
             const right = Math.ceil((count - top - bottom) / 2);
             const left = count - top - bottom - right;
@@ -482,14 +520,15 @@
             const nodes = [card(person.id, null, { x: 0, y: 0 })];
             const edges = relatives.map(({ id, role }, i) => {
                 nodes.push(card(id, role, positions[i]));
-                const parent = role === 'Parent';
-                const arrow = parent || role === 'Child';
+                const parent = role === 'Parent' || role === 'Grandparent';
+                const arrow = parent || role === 'Child' || role === 'Grandchild';
                 return {
                     from: parent ? id : person.id, to: parent ? person.id : id,
                     arrows: { to: { enabled: arrow, scaleFactor: 0.5 } },
                     color: { color: colors[role], inherit: false },
-                    dashes: role === 'Sibling' ? [6, 5] : false,
+                    dashes: role.startsWith('Grand') ? [10, 4] : role === 'Sibling' ? [6, 5] : false,
                     label: count <= 4 ? role : '',
+                    title: role,
                     font: { face: 'system-ui', size: compact ? 14 : 15, color: colors[role], background: '#fffef9', strokeWidth: 0 },
                     width: 1.8, smooth: false
                 };
@@ -518,7 +557,9 @@
             const groups = [
                 [person.spouseIds.length > 1 ? 'Spouses' : 'Spouse', person.spouseIds],
                 ['Parents', person.parentIds],
+                ['Grandparents', person.grandparentIds],
                 ['Children', person.childrenIds],
+                ['Grandchildren', person.grandchildIds],
                 ['Siblings', person.siblingIds]
             ];
             for (const [label, ids] of groups) {
@@ -540,6 +581,11 @@
                 }
                 section.append(title, list);
                 panel.appendChild(section);
+            }
+            if (person.grandparentIds.length || person.grandchildIds.length) {
+                const note = document.createElement('small');
+                note.textContent = 'A purple dashed line connects a grandparent and grandchild. The parent between them is unknown.';
+                panel.appendChild(note);
             }
             if (panel.childElementCount === 1) panel.append('No connections recorded yet.');
             document.querySelector('.info-panel').scrollTop = 0;

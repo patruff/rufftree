@@ -8,7 +8,7 @@ from validate_tree import unique_keys, validate
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ('family_tree.json','vis-network.min.js','vis-LICENSE.txt','graph.html','cousins.html','index.html')
-PUBLIC = {'id','name','spouseId','additionalSpouseIds','childrenIds','parentIds','siblingIds'}
+PUBLIC = {'id','name','spouseId','additionalSpouseIds','childrenIds','parentIds','siblingIds','grandparentIds','grandchildIds'}
 
 def check(data):
     errors = validate(data)
