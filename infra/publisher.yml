@@ -1,0 +1,37 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Upload only reviewed site files from the public Rufftree main branch
+Parameters:
+  Bucket:
+    Type: String
+    AllowedPattern: 'rufftreefamilysite-site-[a-z0-9]+'
+Resources:
+  Publisher:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !Sub 'arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com'
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: repo:patruff/rufftree:ref:refs/heads/main
+      Policies:
+        - PolicyName: UploadOnlyWebsiteFiles
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource:
+                  - !Sub 'arn:aws:s3:::${Bucket}/family_tree.json'
+                  - !Sub 'arn:aws:s3:::${Bucket}/graph.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/cousins.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/index.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/vis-network.min.js'
+                  - !Sub 'arn:aws:s3:::${Bucket}/vis-LICENSE.txt'
+Outputs:
+  PublisherArn: {Value: !GetAtt Publisher.Arn}

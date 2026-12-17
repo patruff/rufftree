@@ -40,3 +40,11 @@ Thumbs.db
 # Temporary files
 /tmp/
 *.tmp
+
+# Original directory sources live only in the private archive
+/ruffdirectory.csv
+/ruffoccasions.csv
+/ruffdirectory.xlsx
+/records/
+/ruffdirectory/*.xlsx
+/ruffdirectory/*.csv

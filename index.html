@@ -1,400 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruff Family Tree - Interactive</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Family tree | Ruff Family Archive</title>
+  <style>
+    :root {
+      --paper: #faf8f0;
+      --green: #153f36;
+      --muted: #53635b;
+      --line: #d9d9c9;
+      --ochre: #875327;
+      --serif: Georgia, 'Times New Roman', serif;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--paper); color: var(--green); font: 16px/1.55 system-ui, sans-serif }
+    h1, h2, h3, p, ul, ol { margin: 0 }
+    h1, h2, h3 { line-height: 1.15; font-family: var(--serif); font-weight: normal }
+    ul, ol { list-style: none; padding: 0 }
+    a { color: inherit; text-decoration-color: #93a99b; text-underline-offset: .2em }
+    a:hover { text-decoration-color: currentColor; color: var(--ochre) }
+    button, select, input { font: inherit; color: inherit }
+    button, select { cursor: pointer }
+    button { border: none; background: none; padding: 0 }
+    :focus-visible { outline: 3px solid #ac6e22; outline-offset: 3px }
+    .frame { margin-inline: auto; width: min(1152px, 92%) }
+    header { background: var(--green); color: #fffbef }
+    .bar, .brand, nav, .intro {
+      display: flex; align-items: center;
+    }
+    .bar, .intro { justify-content: space-between }
+    .bar { min-height: 82px; gap: 18px }
+    .brand { font: 23px var(--serif); gap: 12px; text-decoration: none }
+    .brand svg { color: #d8bc84 }
+    nav { gap: 28px; font-size: 14px; font-weight: 500 }
+    nav a { text-decoration: none; padding: 10px 0; border-bottom: 2px solid transparent }
+    nav [aria-current] { border-color: #dec08c; color: #ffe1a7 }
+    header a:hover { color: #ffe1a7 }
+    .intro { padding-block: 36px 28px; gap: 24px }
+    h1 { font-size: clamp(38px, 5vw, 63px); letter-spacing: -.044em }
+    .intro p { margin-top: .6em; color: var(--muted); max-width: 680px }
+    .tools { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; border-block: 1px solid var(--line); gap: 18px; padding: 16px 0 }
+    .search { flex: 1; max-width: 550px; position: relative }
+    .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted) }
+    input, select { width: 100%; border: 1px solid #bdc6b8; background: #fffef9; padding: 10px; min-height: 46px; border-radius: 7px }
+    input { padding-left: 44px }
+    input::placeholder { color: #687469 }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-            color: #333;
-        }
+    [hidden] { display: none !important }
+    .tools select, .tools input { min-width: 0; font-size: 16px }
+    .tools button { color: #fffef9; background: var(--green); padding: 11px 22px; border-radius: 7px }
+    .tools button:hover { background: #215c4d }
+    .tools button:disabled { opacity: .55; cursor: default }
+    .controls { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; margin: 18px 0 }
+    .controls button { font-size: 14px; text-decoration: underline; text-decoration-color: #93a99b; text-underline-offset: .25em }
+    .controls button:hover { color: var(--ochre) }
+    .controls button:last-of-type { color: var(--ochre) }
+    #stats { color: var(--muted); margin-left: auto; font-size: 14px }
+    main { padding-bottom: 36px }
+    .surface { background-color: #fffef9; border: 1px solid #cdd3c3; border-radius: 10px; background-image: radial-gradient(#e7e9df 1px, transparent 1px); background-size: 20px 20px }
+    @media (max-width: 900px) {
+      .intro { padding-block: 24px 20px }
+      .tools { gap: 10px }
+      #stats { flex-basis: 100%; margin: 4px 0 0 }
+    }
+    @media (max-width: 600px) {
+      .bar { flex-direction: column; align-items: flex-start; padding-top: 16px; gap: 6px }
+      .brand { font-size: 20px }
+      .brand svg { width: 34px; height: 34px }
+      nav { gap: 24px }
+      h1 { font-size: clamp(33px, 8.7vw, 45px) }
+      .intro p { font-size: 15px }
+      .tools { grid-template-columns: minmax(0, 1fr) auto; padding-block: 12px }
+      .tools button { padding-inline: 14px }
+      .search { grid-column: 1 / -1; max-width: none }
+      .controls { gap: 8px 15px; margin: 12px 0 }
+    }
 
-        .container {
-            max-width: 1600px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-        }
-
-        h1 {
-            text-align: center;
-            color: #667eea;
-            margin-bottom: 10px;
-            font-size: 2.5em;
-            font-weight: 700;
-        }
-
-        .subtitle {
-            text-align: center;
-            color: #666;
-            margin-bottom: 30px;
-            font-size: 1.1em;
-        }
-
-        nav {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            padding: 10px 20px;
-            background: #f8f9fa;
-            color: #667eea;
-            text-decoration: none;
-            border-radius: 8px;
-            transition: all 0.3s;
-            font-weight: 500;
-        }
-
-        nav a:hover {
-            background: #667eea;
-            color: white;
-        }
-
-        .instructions {
-            background: #f8f9fa;
-            border-left: 4px solid #667eea;
-            padding: 15px 20px;
-            margin-bottom: 30px;
-            border-radius: 5px;
-        }
-
-        .instructions h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-
-        .instructions p {
-            color: #666;
-            line-height: 1.6;
-        }
-
-        .tree-container {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 500px;
-            padding: 40px;
-            position: relative;
-            overflow: hidden;
-            background: #f5f5f5;
-            border-radius: 10px;
-            cursor: grab;
-        }
-
-        .tree-container.grabbing {
-            cursor: grabbing;
-        }
-
-        .tree-canvas {
-            position: relative;
-            min-width: 2400px;
-            min-height: 1800px;
-            transform-origin: 0 0;
-            transition: transform 0.1s ease-out;
-        }
-
-        .person-node {
-            position: absolute;
-            transition: all 0.3s ease;
-        }
-
-        .person-card {
-            border: 2px solid #667eea;
-            padding: 15px 20px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            cursor: pointer;
-            min-width: 180px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s;
-            user-select: none;
-        }
-
-        .person-card:hover {
-            transform: scale(1.05);
-            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-        }
-
-        .person-card.alive {
-            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
-            border-color: #11998e;
-        }
-
-        .person-card.expanded {
-            border-width: 3px;
-            box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
-        }
-
-        .person-card .name {
-            font-weight: bold;
-            font-size: 1.1em;
-            margin-bottom: 8px;
-        }
-
-        .person-card .dates {
-            font-size: 0.9em;
-            opacity: 0.95;
-        }
-
-        .person-card .status {
-            font-size: 0.85em;
-            margin-top: 5px;
-            padding: 3px 10px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 12px;
-            display: inline-block;
-        }
-
-        .person-card .expand-indicator {
-            position: absolute;
-            top: 5px;
-            right: 8px;
-            font-size: 1.2em;
-            opacity: 0.8;
-        }
-
-        .connection-line {
-            position: absolute;
-            background: #667eea;
-            transform-origin: top left;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .relationship-label {
-            position: absolute;
-            background: rgba(255, 255, 255, 0.95);
-            padding: 4px 8px;
-            border-radius: 4px;
-            font-size: 0.75em;
-            color: #667eea;
-            font-weight: 600;
-            pointer-events: none;
-            z-index: 10;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .legend {
-            margin-top: 30px;
-            padding: 20px;
-            background: #f8f9fa;
-            border-radius: 10px;
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-        }
-
-        .legend-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .legend-box {
-            width: 40px;
-            height: 40px;
-            border-radius: 8px;
-            border: 2px solid;
-        }
-
-        .legend-box.deceased {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-color: #667eea;
-        }
-
-        .legend-box.alive {
-            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
-            border-color: #11998e;
-        }
-
-        .stats {
-            margin-top: 20px;
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
-
-        .stat-box {
-            text-align: center;
-            padding: 15px 30px;
-            background: #f8f9fa;
-            border-radius: 10px;
-        }
-
-        .stat-box .number {
-            font-size: 2em;
-            font-weight: bold;
-            color: #667eea;
-        }
-
-        .stat-box .label {
-            color: #666;
-            margin-top: 5px;
-        }
-
-        .controls {
-            text-align: center;
-            margin-bottom: 20px;
-            padding: 15px;
-            background: #f8f9fa;
-            border-radius: 10px;
-        }
-
-        .controls button {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-size: 1em;
-            cursor: pointer;
-            margin: 0 5px;
-            transition: all 0.3s;
-        }
-
-        .controls button:hover {
-            transform: scale(1.05);
-        }
-
-        .zoom-controls {
-            position: absolute;
-            bottom: 20px;
-            right: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            z-index: 100;
-        }
-
-        .zoom-controls button {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            font-size: 1.2em;
-            cursor: pointer;
-            transition: all 0.3s;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .zoom-controls button:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
-        }
-
-        .zoom-level {
-            background: rgba(255, 255, 255, 0.95);
-            color: #667eea;
-            font-size: 0.85em;
-            padding: 4px 8px;
-            border-radius: 12px;
-            font-weight: 600;
-            text-align: center;
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 20px;
-            }
-
-            h1 {
-                font-size: 1.8em;
-            }
-
-            .person-card {
-                min-width: 140px;
-                padding: 12px 15px;
-            }
-
-            .tree-canvas {
-                min-width: 600px;
-            }
-        }
-    </style>
+    .tree-container { height: clamp(420px, 65vh, 760px); position: relative; overflow: hidden; cursor: grab; touch-action: none }
+    .tree-container.grabbing { cursor: grabbing }
+    .tree-canvas { position: absolute; inset: 0; transform-origin: 0 0 }
+    .person-card {
+      position: absolute; z-index: 10; width: 220px; height: 96px; padding: 8px 22px;
+      border: 1px solid #9dac98; border-radius: 8px; background: #fffef9; box-shadow: 0 3px 8px #153f3612;
+      overflow-wrap: anywhere; user-select: none;
+    }
+    .person-card:hover { border-color: var(--green); box-shadow: 0 3px 12px #153f3630 }
+    .person-card.expanded { background: #e3ecdf; border-color: #436355 }
+    .person-card.selected { background: var(--green); color: #fffef9; border-color: var(--green) }
+    .person-card:disabled { cursor: default; opacity: 1 }
+    .person-card .name { display: block; font: 21px/1.08 var(--serif) }
+    .person-card small { display: block; font-size: 13px; margin-top: 5px; color: var(--muted) }
+    .person-card.selected small { color: #ebd8b0 }
+    .expand-indicator { position: absolute; top: 4px; right: 9px; font-size: 18px; opacity: .8 }
+    .connection-line { position: absolute; background: #718873; transform-origin: top left; pointer-events: none }
+    .relationship-label {
+      position: absolute; padding: 1px 6px; background: #fffef9; border-radius: 4px;
+      font-size: 14px; color: var(--ochre); pointer-events: none;
+    }
+    .zoom-controls {
+      position: absolute; bottom: 12px; right: 12px; display: flex; align-items: center; overflow: hidden;
+      background: #fffef9; border: 1px solid #bec9b8; border-radius: 8px; box-shadow: 0 2px 8px #153f3615;
+    }
+    .zoom-controls button { font-size: 21px; width: 40px; height: 40px }
+    .zoom-controls button:hover { background: #e3e9dd }
+    .zoom-level { min-width: 48px; font-size: 14px; text-align: center }
+    .embedded header, .embedded .intro, .embedded .tools, .embedded .controls { display: none }
+    .embedded .tree-container { height: 100vh; border: 0 }
+    .embedded .frame { width: 100%; padding: 0 }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🌳 Ruff Family Tree</h1>
-        <p class="subtitle">Click on any person to expand and explore the family</p>
-
-        <nav>
-            <a href="index.html" style="background: #667eea; color: white;">🌳 Family Tree</a>
-            <a href="graph.html">📊 Family Graph</a>
-            <a href="submit_story.html" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); color: white; font-weight: 600; box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);">📖 Share Your Story</a>
-            <a href="queries.html">💬 Ask Questions</a>
-            <a href="person_generator.html">👤 Add Person</a>
-            <a href="easy_add.html">➕ Easy Add</a>
-            <a href="edit_person.html">✏️ Edit Person</a>
-            <a href="export_minitree.html">📥 Export CSV</a>
-        </nav>
-
-        <div class="instructions">
-            <h3>🎯 How to Use</h3>
-            <p>Click on any person's card to expand and reveal their <strong>spouse</strong>, <strong>siblings</strong>, <strong>parents</strong>, and <strong>children</strong>. Click again to collapse. Continue clicking to explore the entire family tree!</p>
-            <p style="margin-top: 10px;"><strong>Navigation:</strong> Drag to pan, scroll to zoom, or use the zoom controls in the bottom-right corner.</p>
-        </div>
-
-        <div class="controls">
-            <button onclick="collapseAll()">Collapse All</button>
-            <button onclick="expandAll()">Expand All</button>
-            <button onclick="zoomToFit()">Fit to Screen</button>
-            <button onclick="resetView()">Reset View</button>
-        </div>
-
-        <div id="stats" class="stats"></div>
-
-        <div class="tree-container" id="tree-container">
-            <div id="tree-canvas" class="tree-canvas">
-                <!-- Tree nodes will be rendered here -->
-            </div>
-            <div class="zoom-controls">
-                <button onclick="zoomIn()" title="Zoom In">+</button>
-                <div class="zoom-level" id="zoom-level">100%</div>
-                <button onclick="zoomOut()" title="Zoom Out">−</button>
-                <button onclick="zoomToFit()" title="Fit to Screen">⊡</button>
-            </div>
-        </div>
-
-        <div class="legend">
-            <div class="legend-item">
-                <div class="legend-box deceased"></div>
-                <span>Deceased</span>
-            </div>
-            <div class="legend-item">
-                <div class="legend-box alive"></div>
-                <span>Living</span>
-            </div>
-            <div class="legend-item">
-                <span>💡 <strong>Tip:</strong> Click cards to expand/collapse</span>
-            </div>
-        </div>
+  <header>
+    <div class="bar frame">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+          <circle cx="22" cy="22" r="20.5"/>
+          <path d="M22 36V16m0 10L12 16m10 10 10-10M16 36h12M9 24q3 9 13 7-4-8-13-7ZM35 24q-3 9-13 7 4-8 13-7ZM22 18q-6-6 0-12 6 6 0 12ZM18 22q0-9-9-10 0 9 9 10ZM26 22q0-9 9-10 0 9-9 10Z"/>
+        </svg>
+        Ruff Family Archive
+      </a>
+      <nav aria-label="Family archive">
+        <a href="cousins.html">Cousins</a>
+        <a href="index.html#patrick" aria-current="page">Family tree</a>
+        <a href="graph.html#patrick">Graph</a>
+      </nav>
     </div>
+  </header>
+
+  <main class="frame">
+    <div class="intro">
+      <div>
+        <h1>Family tree</h1>
+        <p class="instructions">Select a card to expand or collapse a branch. Drag to pan and scroll to zoom.</p>
+      </div>
+    </div>
+    <form class="tools" role="search">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+        <input type="search" id="person-search" placeholder="Search family names" autocomplete="off" aria-label="Search family names" disabled>
+      </label>
+      <select id="person-results" aria-label="Matching family members" disabled></select>
+      <button type="submit" disabled>Show person</button>
+    </form>
+    <noscript>Enable JavaScript to explore the family tree.</noscript>
+    <div class="controls">
+      <button onclick="collapseAll()">Collapse all</button>
+      <button onclick="expandAll()">Expand all</button>
+      <button onclick="zoomToFit()">Fit to screen</button>
+      <button onclick="resetView()">Reset view</button>
+      <p id="stats" role="status"></p>
+    </div>
+    <div class="tree-container surface" id="tree-container">
+      <div id="tree-canvas" class="tree-canvas"></div>
+      <div class="zoom-controls">
+        <button onclick="zoomOut()" aria-label="Zoom out">−</button>
+        <div class="zoom-level" id="zoom-level">100%</div>
+        <button onclick="zoomIn()" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+  </main>
 
     <script>
+        // Use only names and links, even if a local copy contains additional fields.
+        function readFamily({ people, startPerson }) {
+            const records = Object.create(null);
+            for (const [id, person] of Object.entries(people)) {
+                const links = ids => [...new Set(ids || [])].filter(other =>
+                    other && other !== id && Object.hasOwn(people, other));
+                records[id] = {
+                    id,
+                    name: person.name || id,
+                    parentIds: links(person.parentIds),
+                    childrenIds: links(person.childrenIds),
+                    siblingIds: links(person.siblingIds),
+                    spouseIds: links([person.spouseId, ...(person.additionalSpouseIds || [])])
+                };
+            }
+            return { people: records, startPerson: records[startPerson] ? startPerson : Object.keys(records)[0] };
+        }
+
+        function setupSearch(visit) {
+            const input = document.getElementById('person-search');
+            const select = document.getElementById('person-results');
+            const submit = input.form.querySelector('button');
+            const people = Object.values(familyData.people).sort((a, b) => a.name.localeCompare(b.name));
+            const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+            function filterPeople() {
+                const query = normalize(input.value.trim());
+                const matches = people.filter(p => normalize(p.name).includes(query));
+                select.replaceChildren(...matches.map(p => new Option(p.name, p.id)));
+                select.disabled = submit.disabled = !matches.length;
+                if (!matches.length) select.add(new Option('No matching names', ''));
+                const exact = matches.find(p => normalize(p.name) === query);
+                if (exact) select.value = exact.id;
+            }
+
+            input.disabled = false;
+            input.addEventListener('input', filterPeople);
+            input.form.addEventListener('submit', event => {
+                event.preventDefault();
+                if (select.value) visit(select.value);
+            });
+            filterPeople();
+            select.value = familyData.startPerson;
+
+            // Fragment links allow the other family views to open a particular branch.
+            function followFragment() {
+                let id;
+                try { id = decodeURIComponent(location.hash.slice(1)); }
+                catch { return; }
+                if (!familyData.people[id]) return;
+                input.value = '';
+                filterPeople();
+                select.value = id;
+                visit(id);
+            }
+            window.addEventListener('hashchange', followFragment);
+            followFragment();
+        }
+
         let familyData = null;
         let expandedNodes = new Set();
         let visibleNodes = new Set();
@@ -408,726 +234,197 @@
         let startX = 0;
         let startY = 0;
 
-        // Layout configuration - increased spacing to prevent overlap
-        const LAYOUT = {
-            nodeWidth: 200,
-            nodeHeight: 120,
-            horizontalSpacing: 300,
-            verticalSpacing: 250,
-            spouseSpacing: 350
-        };
+        const LAYOUT = { nodeWidth: 220, nodeHeight: 96, xGap: 290, yGap: 184 };
+        let selectedId;
 
         async function loadFamilyData() {
             try {
                 const response = await fetch('family_tree.json');
-                const data = await response.json();
-                familyData = data.family;
-
-                // Start with the designated start person
-                const startPerson = familyData.startPerson || 'patrick';
-                visibleNodes.add(startPerson);
-
-                renderTree();
-                updateStats();
+                if (!response.ok) throw new Error('Family tree unavailable');
+                familyData = readFamily((await response.json()).family);
+                showBranch(familyData.startPerson);
+                setupSearch(showBranch);
+                setupPanning();
+                window.addEventListener('resize', zoomToFit);
             } catch (error) {
-                console.error('Error loading family tree:', error);
-                document.getElementById('tree-canvas').innerHTML =
-                    '<div style="color: red; padding: 20px;">Error loading family tree data</div>';
+                console.error(error);
+                document.getElementById('stats').textContent = 'Could not load the family tree. Please reload the page.';
             }
         }
 
-        function getPerson(id) {
-            return familyData.people[id];
-        }
-
-        function toggleNode(personId) {
-            if (expandedNodes.has(personId)) {
-                collapseNode(personId);
-            } else {
-                expandNode(personId);
-            }
-        }
-
-        function expandNode(personId) {
-            const person = getPerson(personId);
-            if (!person) return;
-
-            expandedNodes.add(personId);
-
-            // Add related people to visible set
-            if (person.spouseId) {
-                visibleNodes.add(person.spouseId);
-            }
-
-            person.siblingIds.forEach(id => visibleNodes.add(id));
-            person.parentIds.forEach(id => visibleNodes.add(id));
-            person.childrenIds.forEach(id => visibleNodes.add(id));
-
+        function showBranch(id) {
+            selectedId = id;
+            document.querySelector('nav a[href^="graph.html"]').href = 'graph.html#' + encodeURIComponent(id);
+            expandedNodes = new Set([id]);
             renderTree();
-            setTimeout(zoomToFit, 50);
         }
 
-        function collapseNode(personId) {
-            expandedNodes.delete(personId);
-
-            // Remove related people from visible set (but keep if they're expanded or referenced by others)
-            const person = getPerson(personId);
-            if (!person) return;
-
-            const toCheck = [
-                person.spouseId,
-                ...person.siblingIds,
-                ...person.parentIds,
-                ...person.childrenIds
-            ].filter(id => id);
-
-            toCheck.forEach(id => {
-                if (!isNodeNeeded(id)) {
-                    visibleNodes.delete(id);
-                }
-            });
-
+        function toggleNode(id) {
+            if (expandedNodes.has(id)) expandedNodes.delete(id);
+            else expandedNodes.add(id);
             renderTree();
-            setTimeout(zoomToFit, 50);
         }
 
-        function isNodeNeeded(personId) {
-            if (expandedNodes.has(personId)) return true;
-            if (personId === familyData.startPerson) return true;
-
-            // Check if any expanded node references this person
-            for (const expandedId of expandedNodes) {
-                const expanded = getPerson(expandedId);
-                if (!expanded) continue;
-
-                if (expanded.spouseId === personId) return true;
-                if (expanded.siblingIds.includes(personId)) return true;
-                if (expanded.parentIds.includes(personId)) return true;
-                if (expanded.childrenIds.includes(personId)) return true;
-            }
-
-            return false;
-        }
-
+        // A breadth-first walk keeps each expanded branch together. Reserve one spot
+        // per card and start disconnected branches in their own space on Expand All.
         function calculateLayout() {
+            visibleNodes = new Set([selectedId, ...expandedNodes]);
             nodePositions.clear();
+            const occupied = new Map();
+            let rightEdge = -1;
+            const queue = [];
 
-            // Simple force-directed-ish layout
-            const nodes = Array.from(visibleNodes);
-            const centerX = 400;
-            const centerY = 300;
-
-            // Start person in center
-            const startPerson = familyData.startPerson;
-            nodePositions.set(startPerson, { x: centerX, y: centerY });
-
-            // Position relatives around each expanded node
-            expandedNodes.forEach(expandedId => {
-                const person = getPerson(expandedId);
-                if (!person) return;
-
-                const basePos = nodePositions.get(expandedId) || { x: centerX, y: centerY };
-
-                // Position spouse to the right
-                if (person.spouseId && visibleNodes.has(person.spouseId)) {
-                    if (!nodePositions.has(person.spouseId)) {
-                        nodePositions.set(person.spouseId, {
-                            x: basePos.x + LAYOUT.spouseSpacing,
-                            y: basePos.y
-                        });
-                    }
+            function place(id, x, y) {
+                if (nodePositions.has(id)) return;
+                if (!occupied.has(y)) occupied.set(y, new Set());
+                const row = occupied.get(y);
+                let col = x;
+                for (let step = 1; row.has(col); step++) {
+                    col = x + (step % 2 ? 1 : -1) * Math.ceil(step / 2);
                 }
+                rightEdge = Math.max(rightEdge, col);
+                row.add(col);
+                nodePositions.set(id, { x: col * LAYOUT.xGap, y: y * LAYOUT.yGap });
+                visibleNodes.add(id);
+                if (expandedNodes.has(id)) queue.push({ id, col, y });
+            }
 
-                // Position parents above
-                person.parentIds.forEach((parentId, index) => {
-                    if (visibleNodes.has(parentId) && !nodePositions.has(parentId)) {
-                        nodePositions.set(parentId, {
-                            x: basePos.x + (index - 0.5) * LAYOUT.spouseSpacing,
-                            y: basePos.y - LAYOUT.verticalSpacing
-                        });
-                    }
-                });
-
-                // Position children below
-                person.childrenIds.forEach((childId, index) => {
-                    if (visibleNodes.has(childId) && !nodePositions.has(childId)) {
-                        const offset = (index - (person.childrenIds.length - 1) / 2) * LAYOUT.horizontalSpacing;
-                        nodePositions.set(childId, {
-                            x: basePos.x + offset,
-                            y: basePos.y + LAYOUT.verticalSpacing
-                        });
-                    }
-                });
-
-                // Position siblings to the left/right
-                person.siblingIds.forEach((siblingId, index) => {
-                    if (visibleNodes.has(siblingId) && !nodePositions.has(siblingId)) {
-                        nodePositions.set(siblingId, {
-                            x: basePos.x - LAYOUT.horizontalSpacing * (index + 1),
-                            y: basePos.y
-                        });
-                    }
-                });
-            });
-
-            // Position any remaining nodes
-            visibleNodes.forEach(nodeId => {
-                if (!nodePositions.has(nodeId)) {
-                    nodePositions.set(nodeId, {
-                        x: centerX + (Math.random() - 0.5) * 400,
-                        y: centerY + (Math.random() - 0.5) * 400
+            for (const root of visibleNodes) {
+                if (nodePositions.has(root)) continue;
+                place(root, rightEdge + 1, 0);
+                while (queue.length) {
+                    const { id, col, y } = queue.shift();
+                    const p = familyData.people[id];
+                    p.spouseIds.forEach((other, i) => place(other, col + 1 + i, y));
+                    p.siblingIds.forEach((other, i) => {
+                        const distance = Math.floor(i / 2) + 1;
+                        place(other, i % 2 ? col + p.spouseIds.length + distance : col - distance, y);
                     });
+                    p.parentIds.forEach((other, i) => place(other, col + i, y - 1));
+                    p.childrenIds.forEach((other, i) =>
+                        place(other, col + i - Math.floor(p.childrenIds.length / 2), y + 1));
                 }
-            });
+            }
         }
 
         function renderTree() {
+            if (!familyData) return;
             calculateLayout();
-
             const canvas = document.getElementById('tree-canvas');
-            canvas.innerHTML = '';
+            canvas.replaceChildren();
 
-            // Draw connections first (behind nodes)
-            expandedNodes.forEach(expandedId => {
-                const person = getPerson(expandedId);
-                if (!person) return;
-
-                const fromPos = nodePositions.get(expandedId);
-                if (!fromPos) return;
-
-                // Draw line to spouse
-                if (person.spouseId && visibleNodes.has(person.spouseId)) {
-                    const toPos = nodePositions.get(person.spouseId);
-                    if (toPos) {
-                        drawConnection(fromPos, toPos, '♥');
+            const drawn = new Set();
+            for (const id of expandedNodes) {
+                const person = familyData.people[id];
+                for (const [type, ids] of [
+                    ['spouse', person.spouseIds], ['parent', person.parentIds],
+                    ['child', person.childrenIds], ['sibling', person.siblingIds]
+                ]) {
+                    for (const other of ids) {
+                        const key = JSON.stringify([id, other].sort());
+                        if (drawn.has(key)) continue;
+                        drawn.add(key);
+                        drawConnection(nodePositions.get(id), nodePositions.get(other), type);
                     }
                 }
+            }
 
-                // Draw lines to parents
-                person.parentIds.forEach(parentId => {
-                    if (visibleNodes.has(parentId)) {
-                        const toPos = nodePositions.get(parentId);
-                        if (toPos) {
-                            drawConnection(fromPos, toPos, 'parent');
-                        }
-                    }
-                });
-
-                // Draw lines to children
-                person.childrenIds.forEach(childId => {
-                    if (visibleNodes.has(childId)) {
-                        const toPos = nodePositions.get(childId);
-                        if (toPos) {
-                            drawConnection(fromPos, toPos, 'child');
-                        }
-                    }
-                });
-
-                // Draw lines to siblings
-                person.siblingIds.forEach(siblingId => {
-                    if (visibleNodes.has(siblingId)) {
-                        const toPos = nodePositions.get(siblingId);
-                        if (toPos) {
-                            drawConnection(fromPos, toPos, 'sibling');
-                        }
-                    }
-                });
-            });
-
-            // Draw nodes
-            visibleNodes.forEach(personId => {
-                renderPerson(personId);
-            });
+            visibleNodes.forEach(renderPerson);
+            const total = Object.keys(familyData.people).length;
+            document.getElementById('stats').textContent =
+                `${familyData.people[selectedId].name} · Showing ${visibleNodes.size} of ${total} people`;
+            zoomToFit();
+            // On narrow screens start close enough to read the selected card.
+            if (zoom < 0.6 && expandedNodes.size === 1 && expandedNodes.has(selectedId)) {
+                const frame = document.getElementById('tree-container');
+                const p = nodePositions.get(selectedId);
+                zoom = 0.7;
+                panX = frame.clientWidth / 2 - (p.x + LAYOUT.nodeWidth / 2) * zoom;
+                panY = frame.clientHeight / 2 - (p.y + LAYOUT.nodeHeight / 2) * zoom;
+                updateTransform();
+            }
         }
 
         function drawConnection(from, to, type) {
             const canvas = document.getElementById('tree-canvas');
-
-            const dx = to.x - from.x;
-            const dy = to.y - from.y;
-            const length = Math.sqrt(dx * dx + dy * dy);
-            const angle = Math.atan2(dy, dx) * 180 / Math.PI;
-
+            const dx = to.x - from.x, dy = to.y - from.y;
+            const x = from.x + LAYOUT.nodeWidth / 2;
+            const y = from.y + LAYOUT.nodeHeight / 2;
             const line = document.createElement('div');
             line.className = 'connection-line';
-            line.style.width = length + 'px';
+            line.style.width = Math.hypot(dx, dy) + 'px';
             line.style.height = '2px';
-            line.style.left = from.x + 'px';
-            line.style.top = from.y + 60 + 'px';
-            line.style.transform = `rotate(${angle}deg)`;
-            line.style.opacity = '0.3';
-
+            line.style.left = x + 'px';
+            line.style.top = y + 'px';
+            line.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`;
+            line.style.opacity = '0.5';
             canvas.appendChild(line);
 
-            // Add label if needed
-            if (type && type !== 'child') {
-                const label = document.createElement('div');
-                label.className = 'relationship-label';
-                label.textContent = type === '♥' ? '♥' : type;
-                label.style.left = (from.x + to.x) / 2 + 'px';
-                label.style.top = (from.y + to.y) / 2 + 50 + 'px';
-                canvas.appendChild(label);
-            }
+            if (visibleNodes.size > 24 || (expandedNodes.size === 1 && expandedNodes.has(selectedId))) return;
+            const label = document.createElement('div');
+            label.className = 'relationship-label';
+            label.textContent = type === 'parent' || type === 'child' ? 'parent–child' : type;
+            label.style.left = x + dx / 2 + 'px';
+            label.style.top = y + dy / 2 + 'px';
+            label.style.transform = 'translate(-50%, -50%)';
+            canvas.appendChild(label);
         }
 
-        function renderPerson(personId) {
-            const person = getPerson(personId);
-            if (!person) return;
-
-            const pos = nodePositions.get(personId);
-            if (!pos) return;
-
-            const isAlive = person.dod === 'alive';
-            const isExpanded = expandedNodes.has(personId);
-            const lifespan = isAlive ? `${person.dob} - Present` : `${person.dob} - ${person.dod}`;
-            const age = isAlive
-                ? `Age ${new Date().getFullYear() - parseInt(person.dob)}`
-                : `Lived ${parseInt(person.dod) - parseInt(person.dob)} years`;
-            const generation = person.generation ? person.generation : '';
-
-            const hasRelatives = person.spouseId ||
-                                person.siblingIds.length > 0 ||
-                                person.parentIds.length > 0 ||
-                                person.childrenIds.length > 0;
-
-            // Format tooltip with ethnicity and heritable risk
-            let tooltip = '';
-
-            // Add ethnicity
-            if (person.ethnicity && Object.keys(person.ethnicity).length > 0) {
-                const ethnicityStr = Object.entries(person.ethnicity)
-                    .sort((a, b) => b[1] - a[1])
-                    .map(([country, pct]) => `${country}: ${pct}%`)
-                    .join(', ');
-                tooltip += `Ethnicity: ${ethnicityStr}`;
+        function renderPerson(id) {
+            const p = familyData.people[id];
+            const pos = nodePositions.get(id);
+            const count = p.parentIds.length + p.siblingIds.length + p.childrenIds.length + p.spouseIds.length;
+            const expanded = expandedNodes.has(id);
+            const card = document.createElement('button');
+            card.type = 'button';
+            card.className = 'person-card';
+            card.classList.toggle('selected', id === selectedId);
+            card.classList.toggle('expanded', expanded);
+            card.style.left = pos.x + 'px';
+            card.style.top = pos.y + 'px';
+            const name = document.createElement('span');
+            name.className = 'name';
+            name.textContent = p.name;
+            const links = document.createElement('small');
+            const root = familyData.people[selectedId];
+            const role = root.parentIds.includes(id) ? 'Parent' :
+                root.siblingIds.includes(id) ? 'Sibling' :
+                root.spouseIds.includes(id) ? 'Spouse' :
+                root.childrenIds.includes(id) ? 'Child' : '';
+            links.textContent = count ? `${count} connection${count === 1 ? '' : 's'}` : 'No connections recorded';
+            if (role) links.textContent = role + ' · ' + links.textContent;
+            card.append(name, links);
+            if (count) {
+                card.setAttribute('aria-expanded', String(expanded));
+                const indicator = document.createElement('span');
+                indicator.className = 'expand-indicator';
+                indicator.textContent = expanded ? '−' : '+';
+                card.appendChild(indicator);
+                card.addEventListener('click', () => toggleNode(id));
+            } else {
+                card.disabled = true;
             }
-
-            // Add home location
-            if (person.home_city || person.home_state) {
-                const homeLocation = [person.home_city, person.home_state].filter(Boolean).join(', ');
-                if (tooltip) tooltip += '\n';
-                tooltip += `Home: ${homeLocation}`;
-            }
-
-            // Add health conditions
-            if (person.health_condition && person.health_condition.length > 0) {
-                const conditionsStr = person.health_condition
-                    .map(condition => {
-                        return condition.split('-')
-                            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-                            .join(' ');
-                    })
-                    .join(', ');
-
-                if (tooltip) tooltip += '\n';
-                tooltip += `Health Conditions: ${conditionsStr}`;
-            }
-
-            // Add heritable risk
-            if (person.heritable_risk && Object.keys(person.heritable_risk).length > 0) {
-                const riskStr = Object.entries(person.heritable_risk)
-                    .sort((a, b) => {
-                        const order = { 'very-high': 0, 'high': 1, 'moderate': 2, 'low': 3 };
-                        return order[a[1]] - order[b[1]];
-                    })
-                    .map(([condition, level]) => {
-                        const conditionFormatted = condition
-                            .split('-')
-                            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-                            .join(' ');
-                        const levelFormatted = level.split('-')
-                            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-                            .join(' ');
-                        return `${conditionFormatted}: ${levelFormatted}`;
-                    })
-                    .join(', ');
-
-                if (tooltip) tooltip += '\n';
-                tooltip += `Health Risks: ${riskStr}`;
-            }
-
-            // Add cemetery information (for deceased only)
-            if (!isAlive && (person.cemetery_name || person.cemetery_city || person.cemetery_state)) {
-                let cemeteryInfo = '';
-                if (person.cemetery_name) {
-                    cemeteryInfo = person.cemetery_name;
-                }
-                if (person.cemetery_city || person.cemetery_state) {
-                    const location = [person.cemetery_city, person.cemetery_state].filter(Boolean).join(', ');
-                    if (cemeteryInfo) {
-                        cemeteryInfo += ` (${location})`;
-                    } else {
-                        cemeteryInfo = location;
-                    }
-                }
-
-                if (tooltip) tooltip += '\n';
-                tooltip += `Cemetery: ${cemeteryInfo}`;
-            }
-
-            // Add genetic traits
-            if (person.heritable_traits && Object.keys(person.heritable_traits).length > 0) {
-                const traitsStr = Object.entries(person.heritable_traits)
-                    .map(([traitName, traitData]) => {
-                        const traitLabel = traitName.split('_')
-                            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-                            .join(' ');
-                        const genotype = traitData.genotype || '';
-                        const phenotype = traitData.phenotype || '';
-                        return `${traitLabel}: ${genotype} (${phenotype})`;
-                    })
-                    .join(', ');
-
-                if (tooltip) tooltip += '\n';
-                tooltip += `Traits: ${traitsStr}`;
-            }
-
-            const nodeDiv = document.createElement('div');
-            nodeDiv.className = 'person-node';
-            nodeDiv.style.left = pos.x + 'px';
-            nodeDiv.style.top = pos.y + 'px';
-            nodeDiv.style.zIndex = '10';
-
-            nodeDiv.innerHTML = `
-                <div class="person-card ${isAlive ? 'alive' : ''} ${isExpanded ? 'expanded' : ''}"
-                     onclick="toggleNode('${personId}')"
-                     ${tooltip ? `title="${tooltip}"` : ''}>
-                    ${hasRelatives ? `<div class="expand-indicator">${isExpanded ? '−' : '+'}</div>` : ''}
-                    <div class="name">${person.name}</div>
-                    <div class="dates">${lifespan}</div>
-                    <div class="status">${age}</div>
-                    ${generation ? `<div class="status" style="font-size: 11px; opacity: 0.8;">${generation}</div>` : ''}
-                </div>
-            `;
-
-            document.getElementById('tree-canvas').appendChild(nodeDiv);
-        }
-
-        function updateStats() {
-            const total = Object.keys(familyData.people).length;
-            const living = Object.values(familyData.people).filter(p => p.dod === 'alive').length;
-            const deceased = total - living;
-            const visible = visibleNodes.size;
-
-            // Calculate generation breakdown
-            const generationCounts = {};
-            const generationOrder = [
-                'Generation Alpha',
-                'Generation Z',
-                'Millennial',
-                'Generation X',
-                'Baby Boomer',
-                'Silent Generation',
-                'Greatest Generation'
-            ];
-
-            Object.values(familyData.people).forEach(person => {
-                const gen = person.generation || 'Unknown';
-                generationCounts[gen] = (generationCounts[gen] || 0) + 1;
-            });
-
-            // Track Y chromosome and mtDNA lineages
-            const yLineages = {};
-            const mtdnaLineages = {};
-
-            Object.values(familyData.people).forEach(person => {
-                // Track Y chromosome lines
-                if (person.y_chromosome_line) {
-                    if (!yLineages[person.y_chromosome_line]) {
-                        yLineages[person.y_chromosome_line] = {total: 0, finals: 0, finalPeople: []};
-                    }
-                    yLineages[person.y_chromosome_line].total++;
-                    if (person.y_chromosome_final) {
-                        yLineages[person.y_chromosome_line].finals++;
-                        yLineages[person.y_chromosome_line].finalPeople.push(person.name);
-                    }
-                }
-
-                // Track mtDNA lines
-                if (person.mtdna_line) {
-                    if (!mtdnaLineages[person.mtdna_line]) {
-                        mtdnaLineages[person.mtdna_line] = {total: 0, finals: 0, finalPeople: []};
-                    }
-                    mtdnaLineages[person.mtdna_line].total++;
-                    if (person.mtdna_final) {
-                        mtdnaLineages[person.mtdna_line].finals++;
-                        mtdnaLineages[person.mtdna_line].finalPeople.push(person.name);
-                    }
-                }
-            });
-
-            const totalYChromosomes = Object.keys(yLineages).length;
-            const totalMtDNA = Object.keys(mtdnaLineages).length;
-            const totalYFinals = Object.values(yLineages).reduce((sum, line) => sum + line.finals, 0);
-            const totalMtDNAFinals = Object.values(mtdnaLineages).reduce((sum, line) => sum + line.finals, 0);
-
-            // Track data coverage
-            let dataCoverage = {
-                wellDocumented: 0,
-                insufficient: 0,
-                noData: 0,
-                notAnalyzed: 0
-            };
-
-            Object.values(familyData.people).forEach(person => {
-                if (typeof person.rag_chunks === 'number') {
-                    if (person.rag_chunks === 0) {
-                        dataCoverage.noData++;
-                    } else if (person.lacks_data === true) {
-                        dataCoverage.insufficient++;
-                    } else {
-                        dataCoverage.wellDocumented++;
-                    }
-                } else {
-                    dataCoverage.notAnalyzed++;
-                }
-            });
-
-            // Track profile completion
-            let profileCompletion = {
-                excellent: 0,  // >= 80%
-                good: 0,       // >= 60%
-                fair: 0,       // >= 40%
-                minimal: 0,    // >= 20%
-                incomplete: 0, // < 20%
-                notCalculated: 0,
-                totalCompletion: 0
-            };
-
-            Object.values(familyData.people).forEach(person => {
-                if (typeof person.completion_percentage === 'number') {
-                    const pct = person.completion_percentage;
-                    profileCompletion.totalCompletion += pct;
-
-                    if (pct >= 80) {
-                        profileCompletion.excellent++;
-                    } else if (pct >= 60) {
-                        profileCompletion.good++;
-                    } else if (pct >= 40) {
-                        profileCompletion.fair++;
-                    } else if (pct >= 20) {
-                        profileCompletion.minimal++;
-                    } else {
-                        profileCompletion.incomplete++;
-                    }
-                } else {
-                    profileCompletion.notCalculated++;
-                }
-            });
-
-            const avgCompletion = profileCompletion.notCalculated < total
-                ? (profileCompletion.totalCompletion / (total - profileCompletion.notCalculated)).toFixed(1)
-                : 0;
-
-            // Build generation breakdown HTML
-            let genBreakdown = '';
-            generationOrder.forEach(gen => {
-                if (generationCounts[gen]) {
-                    const count = generationCounts[gen];
-                    const barWidth = (count / total * 100);
-                    genBreakdown += `
-                        <div style="margin: 8px 0; padding: 6px 12px; background: rgba(255,255,255,0.05); border-radius: 6px;">
-                            <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
-                                <span style="font-weight: 500;">${gen}</span>
-                                <span style="color: #a0a0a0;">${count} ${count === 1 ? 'person' : 'people'}</span>
-                            </div>
-                            <div style="background: rgba(255,255,255,0.1); height: 8px; border-radius: 4px; overflow: hidden;">
-                                <div style="background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); height: 100%; width: ${barWidth}%; transition: width 0.3s;"></div>
-                            </div>
-                        </div>
-                    `;
-                }
-            });
-
-            // Build detailed lineage breakdown HTML
-            let lineageBreakdown = '';
-
-            if (totalYChromosomes > 0 || totalMtDNA > 0) {
-                lineageBreakdown += '<div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">';
-
-                // Y Chromosome lineages
-                if (totalYChromosomes > 0) {
-                    lineageBreakdown += '<div style="margin-bottom: 15px;">';
-                    lineageBreakdown += '<div style="font-size: 14px; font-weight: 600; color: #4A90E2; margin-bottom: 8px;">🔵 Y Chromosome Lineages</div>';
-
-                    Object.entries(yLineages).sort().forEach(([lineName, data]) => {
-                        const status = data.finals > 0 ? `<strong>${data.finals} of ${data.total}</strong> ending` : `All ${data.total} continuing`;
-                        const statusColor = data.finals > 0 ? '#E94B3C' : '#4CAF50';
-                        lineageBreakdown += `
-                            <div style="margin: 6px 0; padding: 6px 10px; background: rgba(255,255,255,0.03); border-radius: 4px; font-size: 13px;">
-                                <span style="font-weight: 500;">${lineName}:</span>
-                                <span style="color: ${statusColor};">${status}</span>
-                            </div>
-                        `;
-                    });
-                    lineageBreakdown += '</div>';
-                }
-
-                // mtDNA lineages
-                if (totalMtDNA > 0) {
-                    lineageBreakdown += '<div>';
-                    lineageBreakdown += '<div style="font-size: 14px; font-weight: 600; color: #E94B3C; margin-bottom: 8px;">🔴 Mitochondrial DNA Lineages</div>';
-
-                    Object.entries(mtdnaLineages).sort().forEach(([lineName, data]) => {
-                        const status = data.finals > 0 ? `<strong>${data.finals} of ${data.total}</strong> ending` : `All ${data.total} continuing`;
-                        const statusColor = data.finals > 0 ? '#E94B3C' : '#4CAF50';
-                        lineageBreakdown += `
-                            <div style="margin: 6px 0; padding: 6px 10px; background: rgba(255,255,255,0.03); border-radius: 4px; font-size: 13px;">
-                                <span style="font-weight: 500;">${lineName}:</span>
-                                <span style="color: ${statusColor};">${status}</span>
-                            </div>
-                        `;
-                    });
-                    lineageBreakdown += '</div>';
-                }
-
-                lineageBreakdown += '</div>';
-            }
-
-            const statsDiv = document.getElementById('stats');
-            statsDiv.innerHTML = `
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px; margin-bottom: 30px;">
-                    <div class="stat-box">
-                        <div class="number">${visible}</div>
-                        <div class="label">Visible</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">${total}</div>
-                        <div class="label">Total Members</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">${living}</div>
-                        <div class="label">Living</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">${deceased}</div>
-                        <div class="label">Deceased</div>
-                    </div>
-                    <div class="stat-box" style="border: 2px solid #4A90E2;">
-                        <div class="number" style="color: #4A90E2;">${totalYFinals}</div>
-                        <div class="label">Final Males<br><span style="font-size: 10px; opacity: 0.7;">(Y chromosome)</span></div>
-                    </div>
-                    <div class="stat-box" style="border: 2px solid #E94B3C;">
-                        <div class="number" style="color: #E94B3C;">${totalMtDNAFinals}</div>
-                        <div class="label">Final Females<br><span style="font-size: 10px; opacity: 0.7;">(mtDNA)</span></div>
-                    </div>
-                </div>
-
-                <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; margin-top: 20px;">
-                    <h3 style="margin: 0 0 15px 0; font-size: 20px; font-weight: 600;">📊 Ruff Family Summary</h3>
-                    <div style="color: #e0e0e0; font-size: 14px;">
-                        ${genBreakdown}
-                    </div>
-                    ${lineageBreakdown}
-                    ${dataCoverage.notAnalyzed < total ? `
-                        <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">
-                            <div style="font-size: 14px; font-weight: 600; color: #a0a0a0; margin-bottom: 8px;">📚 Documentation Coverage</div>
-                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 8px;">
-                                ${dataCoverage.wellDocumented > 0 ? `
-                                    <div style="padding: 8px 12px; background: rgba(76, 175, 80, 0.1); border-radius: 6px; border: 1px solid rgba(76, 175, 80, 0.3);">
-                                        <div style="font-size: 20px; font-weight: 600; color: #4CAF50;">${dataCoverage.wellDocumented}</div>
-                                        <div style="font-size: 11px; color: #a0a0a0;">Well Documented</div>
-                                    </div>
-                                ` : ''}
-                                ${dataCoverage.insufficient > 0 ? `
-                                    <div style="padding: 8px 12px; background: rgba(255, 165, 0, 0.1); border-radius: 6px; border: 1px solid rgba(255, 165, 0, 0.3);">
-                                        <div style="font-size: 20px; font-weight: 600; color: #FFA500;">${dataCoverage.insufficient}</div>
-                                        <div style="font-size: 11px; color: #a0a0a0;">Insufficient Data</div>
-                                    </div>
-                                ` : ''}
-                                ${dataCoverage.noData > 0 ? `
-                                    <div style="padding: 8px 12px; background: rgba(233, 75, 60, 0.1); border-radius: 6px; border: 1px solid rgba(233, 75, 60, 0.3);">
-                                        <div style="font-size: 20px; font-weight: 600; color: #E94B3C;">${dataCoverage.noData}</div>
-                                        <div style="font-size: 11px; color: #a0a0a0;">No Documentation</div>
-                                    </div>
-                                ` : ''}
-                            </div>
-                            ${dataCoverage.noData + dataCoverage.insufficient > 0 ? `
-                                <div style="margin-top: 10px; padding: 8px 12px; background: rgba(255,255,255,0.03); border-radius: 4px; font-size: 12px; color: #b0b0b0;">
-                                    ℹ️  ${dataCoverage.noData + dataCoverage.insufficient} people need more documentation in the RAG system
-                                </div>
-                            ` : ''}
-                        </div>
-                    ` : ''}
-                    ${profileCompletion.notCalculated < total ? `
-                        <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">
-                            <div style="font-size: 14px; font-weight: 600; color: #a0a0a0; margin-bottom: 8px;">📝 Profile Completion</div>
-                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
-                                <div style="font-size: 32px; font-weight: 700; color: ${avgCompletion >= 80 ? '#4CAF50' : avgCompletion >= 60 ? '#8BC34A' : avgCompletion >= 40 ? '#FFC107' : '#FF9800'};">
-                                    ${avgCompletion}%
-                                </div>
-                                <div style="font-size: 13px; color: #b0b0b0;">
-                                    Average profile completion across ${total - profileCompletion.notCalculated} people
-                                </div>
-                            </div>
-                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-top: 8px;">
-                                ${profileCompletion.excellent > 0 ? `
-                                    <div style="padding: 6px 10px; background: rgba(76, 175, 80, 0.1); border-radius: 6px; border: 1px solid rgba(76, 175, 80, 0.3);">
-                                        <div style="font-size: 18px; font-weight: 600; color: #4CAF50;">${profileCompletion.excellent}</div>
-                                        <div style="font-size: 10px; color: #a0a0a0;">Excellent (≥80%)</div>
-                                    </div>
-                                ` : ''}
-                                ${profileCompletion.good > 0 ? `
-                                    <div style="padding: 6px 10px; background: rgba(139, 195, 74, 0.1); border-radius: 6px; border: 1px solid rgba(139, 195, 74, 0.3);">
-                                        <div style="font-size: 18px; font-weight: 600; color: #8BC34A;">${profileCompletion.good}</div>
-                                        <div style="font-size: 10px; color: #a0a0a0;">Good (60-79%)</div>
-                                    </div>
-                                ` : ''}
-                                ${profileCompletion.fair > 0 ? `
-                                    <div style="padding: 6px 10px; background: rgba(255, 193, 7, 0.1); border-radius: 6px; border: 1px solid rgba(255, 193, 7, 0.3);">
-                                        <div style="font-size: 18px; font-weight: 600; color: #FFC107;">${profileCompletion.fair}</div>
-                                        <div style="font-size: 10px; color: #a0a0a0;">Fair (40-59%)</div>
-                                    </div>
-                                ` : ''}
-                                ${profileCompletion.minimal > 0 ? `
-                                    <div style="padding: 6px 10px; background: rgba(255, 152, 0, 0.1); border-radius: 6px; border: 1px solid rgba(255, 152, 0, 0.3);">
-                                        <div style="font-size: 18px; font-weight: 600; color: #FF9800;">${profileCompletion.minimal}</div>
-                                        <div style="font-size: 10px; color: #a0a0a0;">Minimal (20-39%)</div>
-                                    </div>
-                                ` : ''}
-                                ${profileCompletion.incomplete > 0 ? `
-                                    <div style="padding: 6px 10px; background: rgba(233, 75, 60, 0.1); border-radius: 6px; border: 1px solid rgba(233, 75, 60, 0.3);">
-                                        <div style="font-size: 18px; font-weight: 600; color: #E94B3C;">${profileCompletion.incomplete}</div>
-                                        <div style="font-size: 10px; color: #a0a0a0;">Incomplete (<20%)</div>
-                                    </div>
-                                ` : ''}
-                            </div>
-                            ${profileCompletion.fair + profileCompletion.minimal + profileCompletion.incomplete > 0 ? `
-                                <div style="margin-top: 10px; padding: 8px 12px; background: rgba(255,255,255,0.03); border-radius: 4px; font-size: 12px; color: #b0b0b0;">
-                                    ℹ️  ${profileCompletion.fair + profileCompletion.minimal + profileCompletion.incomplete} people have incomplete profiles
-                                </div>
-                            ` : ''}
-                        </div>
-                    ` : ''}
-                </div>
-            `;
+            document.getElementById('tree-canvas').appendChild(card);
         }
 
         function collapseAll() {
             expandedNodes.clear();
-            visibleNodes.clear();
-            visibleNodes.add(familyData.startPerson);
             renderTree();
-            updateStats();
-            setTimeout(zoomToFit, 50);
         }
 
         function expandAll() {
-            Object.keys(familyData.people).forEach(id => {
-                expandedNodes.add(id);
-                visibleNodes.add(id);
-            });
+            if (!familyData) return;
+            expandedNodes = new Set(Object.keys(familyData.people));
             renderTree();
-            updateStats();
-            setTimeout(zoomToFit, 50);
         }
 
         function resetView() {
-            collapseAll();
-            zoom = 0.5;
-            panX = 0;
-            panY = 0;
-            updateTransform();
+            if (!familyData) return;
+            const input = document.getElementById('person-search');
+            input.value = '';
+            input.dispatchEvent(new Event('input'));
+            document.getElementById('person-results').value = familyData.startPerson;
+            showBranch(familyData.startPerson);
         }
 
         // Zoom and pan functions
@@ -1137,15 +434,19 @@
             document.getElementById('zoom-level').textContent = `${Math.round(zoom * 100)}%`;
         }
 
-        function zoomIn() {
-            zoom = Math.min(zoom * 1.2, 3);
+        function zoomAt(factor, x, y) {
+            const container = document.getElementById('tree-container');
+            x ??= container.clientWidth / 2;
+            y ??= container.clientHeight / 2;
+            const next = Math.max(0.005, Math.min(3, zoom * factor));
+            panX = x - (x - panX) * (next / zoom);
+            panY = y - (y - panY) * (next / zoom);
+            zoom = next;
             updateTransform();
         }
 
-        function zoomOut() {
-            zoom = Math.max(zoom / 1.2, 0.1);
-            updateTransform();
-        }
+        function zoomIn() { zoomAt(1.2); }
+        function zoomOut() { zoomAt(1 / 1.2); }
 
         function zoomToFit() {
             if (nodePositions.size === 0) return;
@@ -1163,8 +464,8 @@
             const containerWidth = container.clientWidth;
             const containerHeight = container.clientHeight;
 
-            const treeWidth = maxX - minX + 100;
-            const treeHeight = maxY - minY + 100;
+            const treeWidth = maxX - minX;
+            const treeHeight = maxY - minY;
 
             // Calculate zoom to fit
             const zoomX = containerWidth / treeWidth;
@@ -1182,60 +483,33 @@
         function setupPanning() {
             const container = document.getElementById('tree-container');
 
-            container.addEventListener('mousedown', (e) => {
-                if (e.target === container || e.target.id === 'tree-canvas' || e.target.classList.contains('connection-line')) {
-                    isPanning = true;
-                    startX = e.clientX - panX;
-                    startY = e.clientY - panY;
-                    container.classList.add('grabbing');
-                    e.preventDefault();
-                }
+            container.addEventListener('pointerdown', e => {
+                if (e.target.closest('button, .zoom-controls')) return;
+                container.setPointerCapture(e.pointerId);
+                isPanning = true;
+                startX = e.clientX - panX;
+                startY = e.clientY - panY;
+                container.classList.add('grabbing');
             });
-
-            container.addEventListener('mousemove', (e) => {
-                if (isPanning) {
-                    panX = e.clientX - startX;
-                    panY = e.clientY - startY;
-                    updateTransform();
-                    e.preventDefault();
-                }
-            });
-
-            container.addEventListener('mouseup', () => {
-                isPanning = false;
-                container.classList.remove('grabbing');
-            });
-
-            container.addEventListener('mouseleave', () => {
-                isPanning = false;
-                container.classList.remove('grabbing');
-            });
-
-            // Mouse wheel zoom
-            container.addEventListener('wheel', (e) => {
-                e.preventDefault();
-                const delta = e.deltaY > 0 ? 0.9 : 1.1;
-                const newZoom = Math.max(0.1, Math.min(3, zoom * delta));
-
-                // Zoom towards mouse position
-                const rect = container.getBoundingClientRect();
-                const mouseX = e.clientX - rect.left;
-                const mouseY = e.clientY - rect.top;
-
-                panX = mouseX - (mouseX - panX) * (newZoom / zoom);
-                panY = mouseY - (mouseY - panY) * (newZoom / zoom);
-
-                zoom = newZoom;
+            container.addEventListener('pointermove', e => {
+                if (!isPanning) return;
+                panX = e.clientX - startX;
+                panY = e.clientY - startY;
                 updateTransform();
+            });
+            container.addEventListener('lostpointercapture', () => {
+                isPanning = false;
+                container.classList.remove('grabbing');
+            });
+            container.addEventListener('wheel', e => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                zoomAt(e.deltaY > 0 ? 0.9 : 1.1, e.clientX - rect.left, e.clientY - rect.top);
             }, { passive: false });
         }
 
-        // Load the tree on page load
-        loadFamilyData().then(() => {
-            setupPanning();
-            updateTransform();
-            setTimeout(zoomToFit, 100);
-        });
+        if (window.self !== window.top) document.body.classList.add('embedded');
+        loadFamilyData();
     </script>
 </body>
 </html>

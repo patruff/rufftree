@@ -6,80 +6,39 @@
       "patrick": {
         "id": "patrick",
         "name": "Patrick Ruff",
-        "dob": "1985",
-        "dod": "alive",
-        "occupation": "Developer/Scientist",
         "spouseId": "jenny",
         "parentIds": [
           "joe_sr",
-          "debbie",
-          "jessica_ruff"
+          "debbie"
         ],
         "siblingIds": [
           "joe_jr",
           "sarah",
-          "phil"
+          "phil",
+          "jessica_ruff"
         ],
         "childrenIds": [
           "patrick_child1",
           "patrick_child2"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "German": 34,
-          "Irish": 32,
-          "English": 18,
-          "Scottish": 8,
-          "Polish": 8
-        },
-        "completion_percentage": 85.7,
-        "phone": "302 353-8986",
-        "email": "patruff@gmail.com",
-        "address": "442 W 57th St",
-        "address2": "Apt 3B",
-        "city": "New York",
-        "home_city": "New York",
-        "state": "NY",
-        "home_state": "NY",
-        "zip": "10019",
-        "notes": "Jenny's email - jenny727@gmail.com",
-        "_calculated_age": 40
+        ]
       },
       "jenny": {
         "id": "jenny",
         "name": "Jenny Wang",
-        "dob": "1986",
-        "dod": "alive",
-        "occupation": "Lawyer",
-        "phone": "302-463-1675",
         "spouseId": "patrick",
         "parentIds": [
           "jenny_father",
-          "jenny_mother",
-          "john_blackwood",
-          "karen_ruff"
+          "jenny_mother"
         ],
         "siblingIds": [],
         "childrenIds": [
           "patrick_child1",
           "patrick_child2"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "Chinese": 100
-        },
-        "completion_percentage": 64.3,
-        "notes": "Jenny's email - jenny727@gmail.com",
-        "maidenName": "Wang",
-        "_calculated_age": 39
+        ]
       },
       "patrick_child1": {
         "id": "patrick_child1",
         "name": "Oliver Haoning Ruff",
-        "dob": "2020",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "patrick",
@@ -88,25 +47,11 @@
         "siblingIds": [
           "patrick_child2"
         ],
-        "childrenIds": [],
-        "generation": "Gen Alpha",
-        "from_pat": 2,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 16,
-          "English": 9,
-          "Scottish": 4,
-          "Polish": 4,
-          "Chinese": 50
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 5
+        "childrenIds": []
       },
       "patrick_child2": {
         "id": "patrick_child2",
         "name": "Ocean Daining Ruff",
-        "dob": "2012",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "patrick",
@@ -115,27 +60,11 @@
         "siblingIds": [
           "patrick_child1"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 16,
-          "English": 9,
-          "Scottish": 4,
-          "Polish": 4,
-          "Chinese": 50
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 13
+        "childrenIds": []
       },
       "joe_jr": {
         "id": "joe_jr",
-        "name": "Joe Ruff Jr.",
-        "dob": "1983",
-        "dod": "alive",
-        "occupation": "Facilities",
-        "phone": "302-845-3736",
+        "name": "Joseph B. Ruff",
         "spouseId": "katie",
         "parentIds": [
           "joe_sr",
@@ -144,33 +73,18 @@
         "siblingIds": [
           "patrick",
           "sarah",
-          "phil"
+          "phil",
+          "jessica_ruff"
         ],
         "childrenIds": [
           "kaylin",
           "cameron",
           "benjamin"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "German": 34,
-          "Irish": 32,
-          "English": 18,
-          "Scottish": 8,
-          "Polish": 8
-        },
-        "completion_percentage": 64.3,
-        "lineage": 2,
-        "suffix": "Jr",
-        "_calculated_age": 42
+        ]
       },
       "katie": {
         "id": "katie",
         "name": "Katie Ruff",
-        "dob": "1984",
-        "dod": "alive",
-        "phone": "302-893-1328",
         "spouseId": "joe_jr",
         "parentIds": [],
         "siblingIds": [],
@@ -178,22 +92,11 @@
           "kaylin",
           "cameron",
           "benjamin"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "Irish": 40,
-          "German": 30,
-          "English": 30
-        },
-        "completion_percentage": 50.0,
-        "_calculated_age": 41
+        ]
       },
       "kaylin": {
         "id": "kaylin",
         "name": "Kaylin Ruff",
-        "dob": "2008",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "joe_jr",
@@ -203,24 +106,11 @@
           "cameron",
           "benjamin"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 32,
-          "Irish": 36,
-          "English": 24,
-          "Scottish": 4,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 17
+        "childrenIds": []
       },
       "cameron": {
         "id": "cameron",
         "name": "Cameron Ruff",
-        "dob": "2010",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "joe_jr",
@@ -230,24 +120,11 @@
           "kaylin",
           "benjamin"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 32,
-          "Irish": 36,
-          "English": 24,
-          "Scottish": 4,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 15
+        "childrenIds": []
       },
       "benjamin": {
         "id": "benjamin",
         "name": "Benjamin Ruff",
-        "dob": "2013",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "joe_jr",
@@ -257,83 +134,41 @@
           "kaylin",
           "cameron"
         ],
-        "childrenIds": [],
-        "generation": "Gen Alpha",
-        "from_pat": 2,
-        "ethnicity": {
-          "German": 32,
-          "Irish": 36,
-          "English": 24,
-          "Scottish": 4,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 12
+        "childrenIds": []
       },
       "sarah": {
         "id": "sarah",
-        "name": "Sarah Boilon",
-        "dob": "1987",
-        "dod": "alive",
-        "occupation": "Nurse",
-        "phone": "302-750-3828",
-        "maidenName": "Ruff",
-        "notes": "Baby of the family, was a graduate student in lab with Lorraine Symington",
+        "name": "Sarah Ruff Boilon",
         "spouseId": "kevin_boilon",
         "parentIds": [
           "joe_sr",
-          "debbie",
-          "jessica_ruff"
+          "debbie"
         ],
         "siblingIds": [
           "joe_jr",
           "patrick",
-          "phil"
+          "phil",
+          "jessica_ruff"
         ],
         "childrenIds": [
           "eloise",
           "darcy"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "German": 34,
-          "Irish": 32,
-          "English": 18,
-          "Scottish": 8,
-          "Polish": 8
-        },
-        "completion_percentage": 64.3,
-        "_calculated_age": 38
+        ]
       },
       "kevin_boilon": {
         "id": "kevin_boilon",
         "name": "Kevin Boilon",
-        "dob": "1986",
-        "dod": "alive",
-        "occupation": "Bartender",
-        "phone": "443-547-7056",
         "spouseId": "sarah",
         "parentIds": [],
         "siblingIds": [],
         "childrenIds": [
           "eloise",
           "darcy"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "French": 60,
-          "Irish": 40
-        },
-        "completion_percentage": 57.1,
-        "_calculated_age": 39
+        ]
       },
       "eloise": {
         "id": "eloise",
         "name": "Eloise Boilon",
-        "dob": "2012",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "sarah",
@@ -342,25 +177,11 @@
         "siblingIds": [
           "darcy"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 36,
-          "English": 9,
-          "Scottish": 4,
-          "Polish": 4,
-          "French": 30
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 13
+        "childrenIds": []
       },
       "darcy": {
         "id": "darcy",
         "name": "Darcy Lynn Boilon",
-        "dob": "2015",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "sarah",
@@ -369,27 +190,11 @@
         "siblingIds": [
           "eloise"
         ],
-        "childrenIds": [],
-        "generation": "Gen Alpha",
-        "from_pat": 2,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 36,
-          "English": 9,
-          "Scottish": 4,
-          "Polish": 4,
-          "French": 30
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 10
+        "childrenIds": []
       },
       "phil": {
         "id": "phil",
-        "name": "Phil Ruff",
-        "dob": "1989",
-        "dod": "alive",
-        "occupation": "Electrician",
-        "phone": "302-397-4048",
+        "name": "Philip Ruff",
         "spouseId": "ashley",
         "parentIds": [
           "joe_sr",
@@ -398,32 +203,19 @@
         "siblingIds": [
           "joe_jr",
           "patrick",
-          "sarah"
+          "sarah",
+          "jessica_ruff"
         ],
         "childrenIds": [
           "logan",
           "aiden",
           "tripp",
           "scout"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "German": 34,
-          "Irish": 32,
-          "English": 18,
-          "Scottish": 8,
-          "Polish": 8
-        },
-        "completion_percentage": 64.3,
-        "_calculated_age": 36
+        ]
       },
       "ashley": {
         "id": "ashley",
-        "name": "Ashley Ruff",
-        "dob": "1991",
-        "dod": "alive",
-        "phone": "302-542-6144",
+        "name": "Ashley Hamstead Ruff",
         "spouseId": "phil",
         "parentIds": [],
         "siblingIds": [],
@@ -432,22 +224,11 @@
           "aiden",
           "tripp",
           "scout"
-        ],
-        "generation": "Millennial",
-        "from_pat": 0,
-        "ethnicity": {
-          "English": 40,
-          "Scottish": 30,
-          "Irish": 30
-        },
-        "completion_percentage": 50.0,
-        "_calculated_age": 34
+        ]
       },
       "logan": {
         "id": "logan",
         "name": "Logan Ruff",
-        "dob": "2010",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "phil",
@@ -458,24 +239,11 @@
           "tripp",
           "scout"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 31,
-          "English": 29,
-          "Scottish": 19,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 15
+        "childrenIds": []
       },
       "aiden": {
         "id": "aiden",
         "name": "Aiden Ruff",
-        "dob": "2012",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "phil",
@@ -486,24 +254,11 @@
           "tripp",
           "scout"
         ],
-        "childrenIds": [],
-        "generation": "Gen Z",
-        "from_pat": 1,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 31,
-          "English": 29,
-          "Scottish": 19,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 13
+        "childrenIds": []
       },
       "tripp": {
         "id": "tripp",
         "name": "Tripp Ruff",
-        "dob": "2015",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "phil",
@@ -514,24 +269,11 @@
           "aiden",
           "scout"
         ],
-        "childrenIds": [],
-        "generation": "Gen Alpha",
-        "from_pat": 2,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 31,
-          "English": 29,
-          "Scottish": 19,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 10
+        "childrenIds": []
       },
       "scout": {
         "id": "scout",
         "name": "Scout Ruff",
-        "dob": "2018",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "phil",
@@ -542,25 +284,11 @@
           "aiden",
           "tripp"
         ],
-        "childrenIds": [],
-        "generation": "Gen Alpha",
-        "from_pat": 2,
-        "ethnicity": {
-          "German": 17,
-          "Irish": 31,
-          "English": 29,
-          "Scottish": 19,
-          "Polish": 4
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 7
+        "childrenIds": []
       },
       "joe_sr": {
         "id": "joe_sr",
-        "name": "Joe Ruff Sr.",
-        "dob": "1952",
-        "dod": "alive",
-        "occupation": "Laborer",
+        "name": "Joseph T. Ruff",
         "spouseId": "debbie",
         "parentIds": [
           "grandfather_ruff",
@@ -581,28 +309,13 @@
           "joe_jr",
           "patrick",
           "sarah",
-          "phil"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 57.1,
-        "lineage": 1,
-        "suffix": "Sr",
-        "_calculated_age": 73
+          "phil",
+          "jessica_ruff"
+        ]
       },
       "debbie": {
         "id": "debbie",
         "name": "Debbie Miller",
-        "dob": "1962",
-        "dod": "alive",
-        "maidenName": "Miller",
-        "occupation": "Teacher",
-        "phone": "302-530-1232",
         "spouseId": "joe_sr",
         "parentIds": [
           "stan_sr",
@@ -618,55 +331,24 @@
           "patrick",
           "sarah",
           "phil"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 45,
-          "English": 15,
-          "Scottish": 15,
-          "Polish": 15,
-          "Irish": 10
-        },
-        "completion_percentage": 64.3,
-        "marriedName": "Ruff",
-        "notes": "son Logan; Ashley - ashleyruff60@gmail.com",
-        "_calculated_age": 63
+        ]
       },
       "annette": {
         "id": "annette",
-        "name": "Annette Ludke",
-        "dob": "1935",
-        "dod": "alive",
-        "phone": "443-941-4280",
+        "name": "Annette Luedtke Stevenson",
         "spouseId": "stan_sr",
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
+        "parentIds": [],
         "siblingIds": [],
         "childrenIds": [
           "debbie",
           "stan_miller",
           "beth_bradley",
           "lynn_miller"
-        ],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 50,
-          "Polish": 30,
-          "Irish": 20
-        },
-        "completion_percentage": 57.1,
-        "_calculated_age": 90
+        ]
       },
       "stan_sr": {
         "id": "stan_sr",
         "name": "Stan Miller Sr.",
-        "dob": "1933",
-        "dod": "1995",
-        "occupation": "Carpenter",
         "spouseId": "annette",
         "parentIds": [],
         "siblingIds": [],
@@ -675,24 +357,11 @@
           "stan_miller",
           "beth_bradley",
           "lynn_miller"
-        ],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 40,
-          "English": 30,
-          "Scottish": 30
-        },
-        "completion_percentage": 57.1,
-        "lineage": 1,
-        "suffix": "Sr",
-        "_calculated_age": 92
+        ]
       },
       "grandfather_ruff": {
         "id": "grandfather_ruff",
-        "name": "Grandfather Ruff (name unknown)",
-        "dob": "1930",
-        "dod": "1990",
+        "name": "Eugene Frank Ruff",
         "spouseId": "grandmother_ruff",
         "parentIds": [],
         "siblingIds": [],
@@ -708,20 +377,13 @@
           "anita",
           "winifred"
         ],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 50,
-          "Irish": 50
-        },
-        "completion_percentage": 50.0,
-        "_calculated_age": 95
+        "additionalSpouseIds": [
+          "mary_maloney"
+        ]
       },
       "grandmother_ruff": {
         "id": "grandmother_ruff",
-        "name": "Grandmother Ruff (name unknown)",
-        "dob": "1932",
-        "dod": "1992",
+        "name": "Nora McLaughlin Ruff",
         "spouseId": "grandfather_ruff",
         "parentIds": [],
         "siblingIds": [],
@@ -736,26 +398,15 @@
           "anne_ruff",
           "anita",
           "winifred"
-        ],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "Irish": 60,
-          "English": 40
-        },
-        "completion_percentage": 50.0,
-        "_calculated_age": 93
+        ]
       },
       "yogi": {
         "id": "yogi",
-        "name": "Eugene 'Yogi' Ruff",
-        "dob": "1936",
-        "dod": "alive",
+        "name": "Eugene Martin “Yogi” Ruff",
         "spouseId": null,
         "parentIds": [
           "grandfather_ruff",
-          "grandmother_ruff",
-          "mary_ruff"
+          "grandmother_ruff"
         ],
         "siblingIds": [
           "freddie",
@@ -768,25 +419,15 @@
           "anita",
           "winifred"
         ],
-        "childrenIds": [],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 35.7,
-        "lineage": 1,
-        "suffix": "Sr",
-        "_calculated_age": 89
+        "childrenIds": [
+          "barry_ruff",
+          "eric_ruff"
+        ]
       },
       "freddie": {
         "id": "freddie",
-        "name": "Freddie 'Beaver' Ruff",
-        "dob": "1940",
-        "dod": "alive",
-        "spouseId": null,
+        "name": "Frederick “Beaver” Ruff",
+        "spouseId": "andy_greismeyer",
         "parentIds": [
           "grandfather_ruff",
           "grandmother_ruff"
@@ -802,29 +443,20 @@
           "anita",
           "winifred"
         ],
-        "childrenIds": [],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 85
+        "childrenIds": [
+          "chris_ruff",
+          "freddy_ruff",
+          "dennis_ruff",
+          "tom_ruff"
+        ]
       },
       "tommy": {
         "id": "tommy",
-        "name": "Tommy Ruff",
-        "dob": "1942",
-        "dod": "alive",
-        "spouseId": "colleen_walker",
+        "name": "Thomas Ruff",
+        "spouseId": "janeen_brown",
         "parentIds": [
           "grandfather_ruff",
-          "grandmother_ruff",
-          "annemarie_thompson",
-          "fred_ruff",
-          "andy_greismeyer"
+          "grandmother_ruff"
         ],
         "siblingIds": [
           "yogi",
@@ -837,31 +469,14 @@
           "anita",
           "winifred"
         ],
-        "childrenIds": [],
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 71.4,
-        "phone": "302 397-4048",
-        "email": "ruffcol17@comcast",
-        "address": "122 Champlain Av",
-        "address2": "Richardson Park",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19804",
-        "generation": "Silent Generation",
-        "_calculated_age": 83
+        "childrenIds": [
+          "brandy_ruff",
+          "hunter_ruff"
+        ]
       },
       "john": {
         "id": "john",
-        "name": "John Ruff",
-        "dob": "1938",
-        "dod": "alive",
+        "name": "John Francis Ruff Sr.",
         "spouseId": "emmalea_haber",
         "parentIds": [
           "grandfather_ruff",
@@ -883,33 +498,11 @@
           "michelle_1765851094851",
           "johnny_ruff",
           "jason_ruff"
-        ],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 78.6,
-        "phone": "302 227-4045",
-        "email": "emmalearuff@gmail.com",
-        "address": "303 Sandalwood St",
-        "city": "Rehoboth Beach",
-        "home_city": "Rehoboth Beach",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19971",
-        "notes": "Children: Michelle, Johnny, Cheri, Jason, Em - 302 897-9815",
-        "lineage": 1,
-        "suffix": "Sr",
-        "_calculated_age": 87
+        ]
       },
       "mary_ruff": {
         "id": "mary_ruff",
         "name": "Mary Ruff",
-        "dob": "1946",
-        "dod": "alive",
         "spouseId": "bob_cathell",
         "parentIds": [
           "grandfather_ruff",
@@ -931,33 +524,11 @@
           "curtis_cathell",
           "gene_cathell",
           "bobby_cathell_jr"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 71.4,
-        "marriedName": "Cathell",
-        "maidenName": "Ruff",
-        "phone": "302 998-5325",
-        "address": "4502 Sharon Dr",
-        "address2": "Klair Estates",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Bobby, Gene, Scott, Curtis",
-        "_calculated_age": 79
+        ]
       },
       "bridget": {
         "id": "bridget",
         "name": "Bridget Ruff",
-        "dob": "1948",
-        "dod": "alive",
         "spouseId": "rick_napolski",
         "parentIds": [
           "grandfather_ruff",
@@ -977,24 +548,11 @@
         "childrenIds": [
           "noreen_napolski",
           "ricky_napolski"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 50.0,
-        "notes": "Children: Noreen, Ricky",
-        "maidenName": "Ruff",
-        "_calculated_age": 77
+        ]
       },
       "anne_ruff": {
         "id": "anne_ruff",
         "name": "Anne Ruff",
-        "dob": "1954",
-        "dod": "alive",
         "spouseId": "horst_fischer",
         "parentIds": [
           "grandfather_ruff",
@@ -1013,26 +571,13 @@
         ],
         "childrenIds": [
           "andrea_fischer",
-          "joseph_michael_pichler_fischer"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 50.0,
-        "notes": "Children: Andrea, Michael",
-        "maidenName": "Ruff",
-        "_calculated_age": 71
+          "michael_fischer"
+        ]
       },
       "anita": {
         "id": "anita",
         "name": "Anita Ruff",
-        "dob": "1950",
-        "dod": "alive",
-        "spouseId": null,
+        "spouseId": "rainer_gunther_wolter",
         "parentIds": [
           "grandfather_ruff",
           "grandmother_ruff"
@@ -1049,25 +594,14 @@
           "winifred"
         ],
         "childrenIds": [
-          "kristina_wolter",
           "brigitte_wolter",
+          "kristina_wolter",
           "rainer_richard_wolter"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 42.9,
-        "_calculated_age": 75
+        ]
       },
       "winifred": {
         "id": "winifred",
         "name": "Winifred Ruff",
-        "dob": "1944",
-        "dod": "alive",
         "spouseId": "roy_thompson",
         "parentIds": [
           "grandfather_ruff",
@@ -1084,25 +618,11 @@
           "anne_ruff",
           "anita"
         ],
-        "childrenIds": [],
-        "generation": "Silent Generation",
-        "from_pat": -3,
-        "ethnicity": {
-          "German": 25,
-          "Irish": 55,
-          "English": 20
-        },
-        "completion_percentage": 42.9,
-        "notes": "Children: Alexandria Nicole, Gabriella Marie",
-        "maidenName": "Ruff",
-        "_calculated_age": 81
+        "childrenIds": []
       },
       "stan_miller": {
         "id": "stan_miller",
         "name": "Stan Miller Jr.",
-        "dob": "1964",
-        "dod": "alive",
-        "occupation": "Architect",
         "spouseId": null,
         "parentIds": [
           "stan_sr",
@@ -1113,28 +633,11 @@
           "beth_bradley",
           "lynn_miller"
         ],
-        "childrenIds": [],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 45,
-          "English": 15,
-          "Scottish": 15,
-          "Polish": 15,
-          "Irish": 10
-        },
-        "completion_percentage": 42.9,
-        "lineage": 2,
-        "suffix": "Jr",
-        "_calculated_age": 61
+        "childrenIds": []
       },
       "beth_bradley": {
         "id": "beth_bradley",
         "name": "Beth Miller",
-        "dob": "1958",
-        "dod": "alive",
-        "maidenName": "Miller",
-        "notes": "Known as the best aunt in the world, very youthful, healthy and fun to be around",
         "spouseId": "bryan_bradley",
         "parentIds": [
           "stan_sr",
@@ -1145,47 +648,19 @@
           "stan_miller",
           "lynn_miller"
         ],
-        "childrenIds": [],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 45,
-          "English": 15,
-          "Scottish": 15,
-          "Polish": 15,
-          "Irish": 10
-        },
-        "completion_percentage": 42.9,
-        "marriedName": "Bradley",
-        "_calculated_age": 67
+        "childrenIds": []
       },
       "bryan_bradley": {
         "id": "bryan_bradley",
         "name": "Bryan Bradley",
-        "dob": "1956",
-        "dod": "alive",
         "spouseId": "beth_bradley",
-        "parentIds": [
-          "michael_fischer",
-          "christina_gibson"
-        ],
+        "parentIds": [],
         "siblingIds": [],
-        "childrenIds": [],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "English": 50,
-          "Welsh": 30,
-          "Irish": 20
-        },
-        "completion_percentage": 42.9,
-        "_calculated_age": 69
+        "childrenIds": []
       },
       "lynn_miller": {
         "id": "lynn_miller",
         "name": "Lynn Miller",
-        "dob": "1960",
-        "dod": "alive",
         "spouseId": null,
         "parentIds": [
           "stan_sr",
@@ -1196,2037 +671,1132 @@
           "stan_miller",
           "beth_bradley"
         ],
-        "childrenIds": [],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "German": 45,
-          "English": 15,
-          "Scottish": 15,
-          "Polish": 15,
-          "Irish": 10
-        },
-        "completion_percentage": 35.7,
-        "_calculated_age": 65
+        "childrenIds": []
       },
       "jenny_father": {
         "id": "jenny_father",
         "name": "Jenny's Father (name unknown)",
-        "dob": "1960",
-        "dod": "alive",
         "spouseId": "jenny_mother",
         "parentIds": [],
         "siblingIds": [],
         "childrenIds": [
           "jenny"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "Chinese": 100
-        },
-        "completion_percentage": 42.9,
-        "lineage": 1,
-        "suffix": "Sr",
-        "_calculated_age": 65
+        ]
       },
       "jenny_mother": {
         "id": "jenny_mother",
         "name": "Jenny's Mother (name unknown)",
-        "dob": "1962",
-        "dod": "alive",
         "spouseId": "jenny_father",
         "parentIds": [],
         "siblingIds": [],
         "childrenIds": [
           "jenny"
-        ],
-        "generation": "Baby Boomer",
-        "from_pat": -2,
-        "ethnicity": {
-          "Chinese": 100
-        },
-        "completion_percentage": 42.9,
-        "lineage": 2,
-        "suffix": "Jr",
-        "_calculated_age": 63
+        ]
       },
       "kristina_wolter": {
         "id": "kristina_wolter",
         "name": "Kristina Wolter",
-        "dob": "1975",
-        "dod": "alive",
+        "spouseId": "stephen_zippe",
         "parentIds": [
           "anita"
         ],
-        "childrenIds": [],
-        "siblingIds": [],
-        "spouseId": "stephen_zippe",
-        "completion_percentage": 64.3,
-        "notes": "Children: selling Farm Spring '19; Children: Sublet 2 yr contract Save the Children North Laos thru 420",
-        "phone": "610 914-9393",
-        "email": "kristina.wolter@gmail.com",
-        "address": "1301 Delaware Av SW",
-        "address2": "Unit N703",
-        "city": "Washington",
-        "home_city": "Washington",
-        "state": "DC",
-        "home_state": "DC",
-        "zip": "20024",
-        "generation": "Gen X",
-        "_calculated_age": 50,
-        "from_pat": -1
+        "siblingIds": [
+          "brigitte_wolter",
+          "rainer_richard_wolter"
+        ],
+        "childrenIds": []
       },
       "sherry_1765783551198": {
         "id": "sherry_1765783551198",
         "name": "Cheri Ruff",
-        "firstName": "Cheri",
-        "lastName": "Ruff",
-        "decadeBorn": "1960s",
-        "dob": "1963",
-        "dod": "alive",
-        "hairColor": "blonde",
-        "height": "tall",
-        "education": "college",
-        "attributes": [
-          "Funny"
-        ],
-        "personality": {
-          "openness": 50,
-          "conscientiousness": 50,
-          "extraversion": 70,
-          "agreeableness": 65,
-          "neuroticism": 50
-        },
         "spouseId": "israel_1765786476687",
         "parentIds": [
           "john",
-          "emily_ruff",
           "emmalea_haber"
         ],
         "siblingIds": [
-          "michelle_1765851094851"
+          "michelle_1765851094851",
+          "johnny_ruff",
+          "jason_ruff"
         ],
-        "childrenIds": [
-          "tristan_thompson"
-        ],
-        "_relationshipUpdates": {},
-        "completion_percentage": 42.9,
-        "notes": "Children: Miles, Bella, Skyler, Tristan, Kailea Taylor",
-        "maidenName": "Ruff",
-        "generation": "Baby Boomer",
-        "_calculated_age": 62,
-        "from_pat": -2
+        "childrenIds": []
       },
       "israel_1765786476687": {
         "id": "israel_1765786476687",
         "name": "Israel Eleazar",
-        "firstName": "Israel",
-        "lastName": "Eleazar",
-        "decadeBorn": "1960s",
-        "dob": "1960",
-        "dod": "alive",
-        "hairColor": "black",
-        "height": "medium",
-        "education": "college",
-        "attributes": [
-          "Funny",
-          "Smart",
-          "Energetic",
-          "Charismatic"
-        ],
-        "personality": {
-          "openness": 75,
-          "conscientiousness": 50,
-          "extraversion": 78,
-          "agreeableness": 65,
-          "neuroticism": 50
-        },
         "spouseId": "sherry_1765783551198",
         "parentIds": [],
         "siblingIds": [],
-        "childrenIds": [
-          "tristan_thompson"
-        ],
-        "completion_percentage": 64.3,
-        "phone": "302 449-2455",
-        "email": "eleazar.ic@verizon.net",
-        "address": "20 Palmer Dr",
-        "address2": "Legends",
-        "city": "Middletown",
-        "home_city": "Middletown",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19709",
-        "notes": "Children: Miles, Bella, Skyler, Tristan, Kailea Taylor",
-        "generation": "Baby Boomer",
-        "_calculated_age": 65,
-        "from_pat": -2
+        "childrenIds": []
       },
       "michelle_1765851094851": {
         "id": "michelle_1765851094851",
         "name": "Michelle Ruff",
-        "firstName": "Michelle",
-        "lastName": "Ruff",
-        "decadeBorn": "1960s",
-        "dob": "1965",
-        "dod": "alive",
-        "hairColor": "brunette",
-        "height": "tall",
-        "attributes": [
-          "Funny",
-          "Friendly"
-        ],
-        "personality": {
-          "openness": 50,
-          "conscientiousness": 50,
-          "extraversion": 73,
-          "agreeableness": 50,
-          "neuroticism": 50
-        },
         "spouseId": "scott_varner",
         "parentIds": [
           "john",
-          "emily_ruff",
           "emmalea_haber"
         ],
         "siblingIds": [
-          "sherry_1765783551198"
-        ],
-        "childrenIds": [],
-        "_relationshipUpdates": {},
-        "completion_percentage": 35.7,
-        "notes": "Joshua/Stella - UD, Nic - Full Sails U FL",
-        "maidenName": "Ruff",
-        "generation": "Gen X",
-        "_calculated_age": 60,
-        "from_pat": -1
-      },
-      "emily_ruff": {
-        "id": "emily_ruff",
-        "name": "Emily Ruff",
-        "dob": "1940",
-        "dod": "alive",
-        "parentIds": [
-          "gene_cathell"
-        ],
-        "childrenIds": [
           "sherry_1765783551198",
-          "michelle_1765851094851"
+          "johnny_ruff",
+          "jason_ruff"
         ],
-        "siblingIds": [],
-        "spouseId": "john",
-        "completion_percentage": 42.9,
-        "generation": "Silent Generation",
-        "_calculated_age": 85,
-        "from_pat": -3
+        "childrenIds": []
       },
       "tom_abbott": {
         "id": "tom_abbott",
         "name": "Tom Abbott",
-        "dod": "alive",
-        "dob": "1969-08-19",
-        "phone": "302 995-1365",
-        "email": "annlea302@aol.com",
-        "address": "4604 Springers Ln",
-        "address2": "Limestone Acres",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Mary Elizabeth, Tommy, Khristina, Gianni Thompson",
         "spouseId": "annemarie_thompson",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "mary_elizabeth_abbott",
-          "khristina_abbott",
-          "gianni_gola",
-          "tommy_abbott"
-        ],
-        "generation": "Gen X",
-        "lineageFounder": "Abbott",
-        "marriedIntoFamily": "Thompson",
-        "_calculated_age": 56,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+          "tommy_abbott",
+          "khristina_abbott"
+        ]
       },
       "annemarie_thompson": {
         "id": "annemarie_thompson",
         "name": "Annemarie Thompson",
-        "dod": "alive",
-        "dob": "1970-10-02",
-        "notes": "Children: Mary Elizabeth, Tommy, Khristina, Gianni Thompson",
-        "maidenName": "Thompson",
         "spouseId": "tom_abbott",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "mary_elizabeth_abbott",
-          "tommy",
-          "khristina_abbott",
-          "gianni_gola"
-        ],
-        "parentIds": [
-          "tommy_abbott"
-        ],
-        "generation": "Gen X",
-        "marriedName": "Abbott",
-        "_calculated_age": 55,
-        "completion_percentage": 42.9,
-        "from_pat": -1
+          "tommy_abbott",
+          "khristina_abbott"
+        ]
       },
       "mary_elizabeth_abbott": {
         "id": "mary_elizabeth_abbott",
         "name": "Mary Elizabeth Abbott",
-        "dod": "alive",
-        "dob": "1997-03-19",
-        "phone": "302 893-3729",
-        "email": "mabbott6262@gmail.com",
-        "address": "2631 Newell Dr",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Physical Therapist",
+        "spouseId": null,
         "parentIds": [
           "tom_abbott",
           "annemarie_thompson"
         ],
-        "generation": "Gen Z",
-        "_calculated_age": 28,
-        "completion_percentage": 57.1,
-        "from_pat": 1
+        "siblingIds": [
+          "tommy_abbott",
+          "khristina_abbott"
+        ],
+        "childrenIds": []
       },
       "khristina_abbott": {
         "id": "khristina_abbott",
         "name": "Khristina Abbott",
-        "dod": "alive",
-        "dob": "1997-07-01",
-        "phone": "302 893-5593",
-        "email": "Khristinaelle@gmail.com",
-        "address": "1502 Bartleson Rd",
-        "city": "Lake Crystal",
-        "home_city": "Lake Crystal",
-        "state": "MN",
-        "home_state": "MN",
-        "zip": "56055",
-        "notes": "Social Work",
+        "spouseId": null,
         "parentIds": [
           "tom_abbott",
           "annemarie_thompson"
         ],
-        "generation": "Gen Z",
-        "_calculated_age": 28,
-        "completion_percentage": 57.1,
-        "from_pat": 1
+        "siblingIds": [
+          "mary_elizabeth_abbott",
+          "tommy_abbott"
+        ],
+        "childrenIds": []
       },
       "tommy_abbott": {
         "id": "tommy_abbott",
         "name": "Tommy Abbott",
-        "dod": "alive",
-        "dob": "1997",
-        "phone": "302 388-0589",
-        "email": "Tabbott302@gmail.com",
-        "address": "222 W Humphrey St",
-        "city": "Freeport",
-        "home_city": "Freeport",
-        "state": "FL",
-        "home_state": "FL",
-        "zip": "32439",
-        "notes": "Children: son Trey",
-        "childrenIds": [],
+        "spouseId": null,
         "parentIds": [
           "tom_abbott",
           "annemarie_thompson"
         ],
-        "generation": "Gen Z",
-        "_calculated_age": 28,
-        "completion_percentage": 57.1,
-        "from_pat": 1
+        "siblingIds": [
+          "mary_elizabeth_abbott",
+          "khristina_abbott"
+        ],
+        "childrenIds": []
       },
       "john_blackwood": {
         "id": "john_blackwood",
         "name": "John Blackwood",
-        "dod": "alive",
-        "dob": "1958-04-04",
-        "phone": "850 835-0257",
-        "email": "kruff726@aol.com",
-        "address": "282 Whispering Way",
-        "address2": "Middle Run Crossing II",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19711",
-        "notes": "Children: N /A; Grandmom Becker's grand daughter",
         "spouseId": "karen_ruff",
-        "childrenIds": [
-          "jenny"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 67,
-        "completion_percentage": 64.3,
-        "from_pat": -2
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "karen_ruff": {
         "id": "karen_ruff",
         "name": "Karen Ruff",
-        "dod": "alive",
-        "dob": "1958-07-22",
-        "notes": "Children: N /A; Grandmom Becker's grand daughter",
-        "maidenName": "Ruff",
         "spouseId": "john_blackwood",
-        "childrenIds": [
-          "jenny"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 67,
-        "completion_percentage": 35.7,
-        "from_pat": -2
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "bob_cathell": {
         "id": "bob_cathell",
-        "name": "Bob Cathell Sr",
-        "dod": "alive",
-        "dob": "1943-08-20",
-        "phone": "302 276-5351",
-        "email": "Rcathell@ldrdfifth.com",
-        "address": "12 Hummingbird Ln",
-        "city": "New Castle",
-        "home_city": "New Castle",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19720",
-        "notes": "Bobby III UD medicine; Paddi - lpaddi66@gmail.com",
+        "name": "Robert J. Cathell Sr.",
         "spouseId": "mary_ruff",
-        "marriedIntoFamily": "Ruff",
-        "lineageFounder": "Cathell",
-        "suffix": "Sr",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
+          "scott_cathell",
+          "curtis_cathell",
+          "gene_cathell",
           "bobby_cathell_jr"
-        ],
-        "lineage": 1,
-        "generation": "Silent Generation",
-        "_calculated_age": 82,
-        "completion_percentage": 64.3,
-        "from_pat": -3
+        ]
       },
       "paddi_h": {
         "id": "paddi_h",
         "name": "Paddi Haley Cathell",
-        "dod": "alive",
-        "dob": "1943-02-02",
-        "notes": "Bobby III UD medicine; Paddi - lpaddi66@gmail.com",
-        "maidenName": "Haley",
         "spouseId": "bobby_cathell_jr",
-        "generation": "Silent Generation",
-        "_calculated_age": 82,
-        "completion_percentage": 28.6,
-        "from_pat": -3
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "curtis_cathell": {
         "id": "curtis_cathell",
         "name": "Curtis Cathell",
-        "dod": "alive",
-        "dob": "1936-06-05",
-        "phone": "302 312-8474",
-        "address": "1 Fordham Av",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19804",
         "spouseId": "meredith_chakales",
-        "parentIds": [
-          "mary_ruff"
-        ],
-        "siblingIds": [
-          "bobby_cathell_jr"
-        ],
-        "generation": "Silent Generation",
-        "_calculated_age": 89,
-        "completion_percentage": 57.1,
-        "from_pat": -3
-      },
-      "meredith_chakales": {
-        "id": "meredith_chakales",
-        "name": "Meredith Chakales",
-        "dod": "alive",
-        "dob": "1936-06-08",
-        "maidenName": "Chakales",
-        "spouseId": "curtis_cathell",
-        "generation": "Silent Generation",
-        "_calculated_age": 89,
-        "completion_percentage": 28.6,
-        "from_pat": -3
-      },
-      "emily_jean_cathell": {
-        "id": "emily_jean_cathell",
-        "name": "Emily Jean Cathell",
-        "dod": "alive",
-        "dob": "06-11",
-        "phone": "302 593-0727",
-        "email": "emcathell@gmail.com",
-        "address": "21 North Av",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "School Counselor; Cora Jean, Sean, Elias Molitor",
-        "completion_percentage": 42.9
-      },
-      "gene_cathell": {
-        "id": "gene_cathell",
-        "name": "Gene Cathell",
-        "dod": "alive",
-        "dob": "1972-02-29",
-        "phone": "302 998-5325",
-        "email": "bluegenesefc1@gmail.com",
-        "address": "4502 Sharon Dr",
-        "address2": "Klair Estates",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Emily",
-        "childrenIds": [
-          "emily_ruff"
-        ],
         "parentIds": [
           "mary_ruff",
           "bob_cathell"
         ],
         "siblingIds": [
+          "scott_cathell",
+          "gene_cathell",
           "bobby_cathell_jr"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 53,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "childrenIds": []
+      },
+      "meredith_chakales": {
+        "id": "meredith_chakales",
+        "name": "Meredith Chakales",
+        "spouseId": "curtis_cathell",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "emily_jean_cathell": {
+        "id": "emily_jean_cathell",
+        "name": "Emily Jean Cathell",
+        "spouseId": null,
+        "parentIds": [
+          "gene_cathell",
+          "teresa_celano"
+        ],
+        "siblingIds": [
+          "rachel_marie_cathell"
+        ],
+        "childrenIds": []
+      },
+      "gene_cathell": {
+        "id": "gene_cathell",
+        "name": "Eugene “Gene” Cathell",
+        "spouseId": null,
+        "parentIds": [
+          "mary_ruff",
+          "bob_cathell"
+        ],
+        "siblingIds": [
+          "scott_cathell",
+          "curtis_cathell",
+          "bobby_cathell_jr"
+        ],
+        "childrenIds": [
+          "emily_jean_cathell",
+          "rachel_marie_cathell"
+        ]
       },
       "rachel_marie_cathell": {
         "id": "rachel_marie_cathell",
         "name": "Rachel Marie Cathell",
-        "dod": "alive",
-        "dob": "Unknown",
-        "phone": "302 685-4055",
-        "email": "rachelcathellmedia@gmail.com",
-        "address": "519 Middle Rd",
-        "city": "Elkton",
-        "home_city": "Elkton",
-        "state": "MD",
-        "home_state": "MD",
-        "zip": "21921",
-        "notes": "son - Louis Joseph",
-        "completion_percentage": 35.7
+        "spouseId": null,
+        "parentIds": [
+          "gene_cathell",
+          "teresa_celano"
+        ],
+        "siblingIds": [
+          "emily_jean_cathell"
+        ],
+        "childrenIds": []
       },
       "scott_cathell": {
         "id": "scott_cathell",
-        "name": "Scott Cathell",
-        "dod": "alive",
-        "dob": "1936-02-07",
-        "phone": "302 994-9448",
-        "email": "scathell@gmail.com",
-        "address": "613 Greenbank Rd",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Karli UDmarketing, Linda- lcathell27@comcast.net L740-0162",
+        "name": "Scott M. Cathell",
         "spouseId": "linda_dibiaso",
         "parentIds": [
-          "mary_ruff"
+          "mary_ruff",
+          "bob_cathell"
         ],
         "siblingIds": [
+          "curtis_cathell",
+          "gene_cathell",
           "bobby_cathell_jr"
         ],
-        "generation": "Silent Generation",
-        "_calculated_age": 89,
-        "completion_percentage": 64.3,
-        "from_pat": -3
+        "childrenIds": [
+          "karli_cathell"
+        ]
       },
       "linda_dibiaso": {
         "id": "linda_dibiaso",
         "name": "Linda DiBiaso",
-        "dod": "alive",
-        "dob": "1936-11-29",
-        "notes": "Karli UDmarketing, Linda- lcathell27@comcast.net L740-0162",
-        "maidenName": "DiBiaso",
         "spouseId": "scott_cathell",
-        "generation": "Silent Generation",
-        "_calculated_age": 89,
-        "completion_percentage": 28.6,
-        "from_pat": -3
+        "parentIds": [
+          "nicholas_dibiaso",
+          "alice_dibiaso"
+        ],
+        "siblingIds": [],
+        "childrenIds": [
+          "karli_cathell"
+        ]
       },
       "chris_dilbeck": {
         "id": "chris_dilbeck",
         "name": "Chris Dilbeck",
-        "dod": "alive",
-        "dob": "1978-01-03",
-        "phone": "610 329-8656C",
-        "email": "gitta2t@gmail.com",
-        "address": "436 Liberty Dr",
-        "city": "Blandon",
-        "home_city": "Blandon",
-        "state": "PA",
-        "home_state": "PA",
-        "zip": "19510",
-        "notes": "Children: Zachary, Tyler",
         "spouseId": "brigitte_wolter",
-        "childrenIds": [
-          "justin_tyler_ruff"
-        ],
-        "parentIds": [
-          "fred_ruff",
-          "andy_greismeyer"
-        ],
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 71.4,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "brigitte_wolter": {
         "id": "brigitte_wolter",
         "name": "Brigitte Wolter",
-        "dod": "alive",
-        "dob": "1978-12-13",
-        "notes": "Children: Zachary, Tyler; Children: selling Farm Spring '19",
-        "maidenName": "Wolter",
         "spouseId": "chris_dilbeck",
-        "phone": "610 779-3038",
-        "email": "awolter@fusemail.com",
-        "address": "25 Wolters Ln",
-        "address2": "80 SqCamblg Lft Hill Rd Apt. 1108",
-        "city": "RitzARDSTAW #N",
-        "home_city": "RitzARDSTAW #N",
-        "state": "PA",
-        "home_state": "PA",
-        "zip": "19608",
         "parentIds": [
           "anita"
         ],
-        "childrenIds": [
-          "justin_tyler_ruff"
+        "siblingIds": [
+          "kristina_wolter",
+          "rainer_richard_wolter"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 71.4,
-        "from_pat": -1
+        "childrenIds": []
       },
       "bob_esposito": {
         "id": "bob_esposito",
         "name": "Bob Esposito",
-        "dod": "alive",
-        "dob": "1976-08-20",
-        "phone": "302 559-2118",
-        "email": "nmmrn@comcast.net",
-        "address": "30 Crimson King Dr",
-        "address2": "Rose Hill",
-        "city": "Bear",
-        "home_city": "Bear",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19701",
-        "notes": "Children: Derek Anthony, Vincent Michael",
         "spouseId": "noreen_napolski",
-        "generation": "Gen X",
-        "_calculated_age": 49,
-        "completion_percentage": 57.1,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "noreen_napolski": {
         "id": "noreen_napolski",
         "name": "Noreen Napolski",
-        "dod": "alive",
-        "dob": "1976-07-15",
-        "notes": "Children: Derek Anthony, Vincent Michael",
-        "maidenName": "Napolski",
         "spouseId": "bob_esposito",
         "parentIds": [
           "bridget",
           "rick_napolski"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 49,
-        "completion_percentage": 35.7,
-        "from_pat": -1
+        "siblingIds": [
+          "ricky_napolski"
+        ],
+        "childrenIds": []
       },
       "horst_fischer": {
         "id": "horst_fischer",
         "name": "Horst Fischer",
-        "dod": "alive",
-        "dob": "1934-07-01",
-        "phone": "302 999-8888",
-        "address": "4403 Sharon Dr",
-        "address2": "Klair Estates",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Andrea, Michael",
         "spouseId": "anne_ruff",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "andrea_fischer",
-          "joseph_michael_pichler_fischer"
-        ],
-        "marriedIntoFamily": "Ruff",
-        "lineageFounder": "Fischer",
-        "generation": "Silent Generation",
-        "_calculated_age": 91,
-        "completion_percentage": 57.1,
-        "from_pat": -3
+          "michael_fischer"
+        ]
       },
       "andrea_fischer": {
         "id": "andrea_fischer",
         "name": "Andrea Fischer",
-        "dod": "alive",
-        "dob": "1982-07-24",
-        "address": "13 Taylor Dr",
-        "city": "Reading",
-        "home_city": "Reading",
-        "state": "PA",
-        "home_state": "PA",
-        "zip": "19606",
+        "spouseId": null,
         "parentIds": [
           "anne_ruff",
           "horst_fischer"
         ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 42.9,
-        "from_pat": 0
+        "siblingIds": [
+          "michael_fischer"
+        ],
+        "childrenIds": [
+          "joseph_michael_pichler_fischer"
+        ]
       },
       "joseph_michael_pichler_fischer": {
         "id": "joseph_michael_pichler_fischer",
-        "name": "Joseph Michael Pichler Fischer",
-        "dod": "alive",
-        "dob": "1982-10-20",
-        "phone": "610 334-5171",
-        "email": "amf7605@gmail.com",
+        "name": "Joseph Michael Pichler",
+        "spouseId": null,
         "parentIds": [
-          "anne_ruff",
-          "horst_fischer",
-          "jessica_ruff",
-          "paul_thompson",
-          "shannon_haughey"
+          "andrea_fischer"
         ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 42.9,
-        "from_pat": 0
+        "siblingIds": [],
+        "childrenIds": []
       },
       "michael_fischer": {
         "id": "michael_fischer",
         "name": "Michael Fischer",
-        "dod": "alive",
-        "dob": "1928-07-22",
-        "phone": "302 545-4118",
-        "email": "mefischer80@gmail.com",
-        "address": "900 Bray Road",
-        "address2": "Shannon Cove",
-        "city": "Middletown",
-        "home_city": "Middletown",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19709",
-        "notes": "Children: Nathan, Ryan",
         "spouseId": "christina_gibson",
-        "childrenIds": [
-          "bryan_bradley"
+        "parentIds": [
+          "anne_ruff",
+          "horst_fischer"
         ],
-        "generation": "Silent Generation",
-        "_calculated_age": 97,
-        "completion_percentage": 64.3,
-        "from_pat": -3
+        "siblingIds": [
+          "andrea_fischer"
+        ],
+        "childrenIds": []
       },
       "christina_gibson": {
         "id": "christina_gibson",
         "name": "Christina Gibson",
-        "dod": "alive",
-        "dob": "1928-07-26",
-        "notes": "Children: Nathan, Ryan",
-        "maidenName": "Gibson",
         "spouseId": "michael_fischer",
-        "childrenIds": [
-          "bryan_bradley"
-        ],
-        "generation": "Silent Generation",
-        "_calculated_age": 97,
-        "completion_percentage": 35.7,
-        "from_pat": -3
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "patricia_thompson_gavin": {
         "id": "patricia_thompson_gavin",
         "name": "Patricia Thompson Gavin",
-        "dod": "alive",
-        "dob": "1982",
-        "phone": "302 235-8443",
-        "email": "pgavin10@verizon.net",
-        "address": "542 Dawson Dr Tract",
-        "city": "Hockessin",
-        "home_city": "Hockessin",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19707",
-        "notes": "Children: Richard Julian Thompson, Lily, Ava",
-        "childrenIds": [
-          "richard_julian_gola"
-        ],
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 64.3,
-        "from_pat": 0
-      },
-      "jordan_molitor_gola": {
-        "id": "jordan_molitor_gola",
-        "name": "Jordan Molitor Gola",
-        "dod": "alive",
-        "dob": "10-25",
-        "phone": "302 510-3848",
-        "email": "rosemariethompson239@gmail.com",
-        "completion_percentage": 28.6
-      },
-      "richard_julian_gola": {
-        "id": "richard_julian_gola",
-        "name": "Richard Julian Gola",
-        "dod": "alive",
-        "dob": "2010-07-14",
-        "parentIds": [
-          "patricia_thompson_gavin"
-        ],
-        "generation": "Gen Z",
-        "_calculated_age": 15,
-        "completion_percentage": 28.6,
-        "from_pat": 1
-      },
-      "gianni_gola": {
-        "id": "gianni_gola",
-        "name": "Gianni Gola",
-        "dod": "alive",
-        "dob": "1997-04-19",
-        "parentIds": [
-          "tom_abbott",
-          "annemarie_thompson"
-        ],
-        "generation": "Gen Z",
-        "_calculated_age": 28,
-        "completion_percentage": 28.6,
-        "from_pat": 1
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "tim_gola_sr": {
         "id": "tim_gola_sr",
         "name": "Tim Gola Sr",
-        "dod": "alive",
-        "dob": "1982-01-14",
-        "address": "815 Hastings Ct",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19702",
         "spouseId": "rose_marie_thompson",
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 42.9,
-        "from_pat": 0
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "rose_marie_thompson": {
         "id": "rose_marie_thompson",
         "name": "Rose Marie Thompson",
-        "dod": "alive",
-        "dob": "1982",
-        "maidenName": "Thompson",
         "spouseId": "tim_gola_sr",
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 35.7,
-        "from_pat": 0
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "jordan_molitor"
+        ]
       },
       "scott_mahoney": {
         "id": "scott_mahoney",
         "name": "Scott Mahoney",
-        "dod": "alive",
-        "dob": "1982-02-07",
-        "phone": "302 595-2781",
-        "email": "Tmahoney@christinacare.org",
-        "address": "67 E Violette Dr",
-        "city": "New Castle",
-        "home_city": "New Castle",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19720",
-        "notes": "Children: Sam Oldham - Dad Gene; Scott's - Cameron, Cole, Scott",
         "spouseId": "theresa_thompson",
-        "childrenIds": [
-          "sam_oldham"
-        ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 64.3,
-        "from_pat": 0
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "theresa_thompson": {
         "id": "theresa_thompson",
         "name": "Theresa Thompson",
-        "dod": "alive",
-        "dob": "1982",
-        "notes": "Children: Sam Oldham - Dad Gene; Scott's - Cameron, Cole, Scott",
-        "maidenName": "Thompson",
         "spouseId": "scott_mahoney",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "sam_oldham"
-        ],
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 42.9,
-        "from_pat": 0
+        ]
       },
       "jordan_molitor": {
         "id": "jordan_molitor",
         "name": "Jordan Molitor",
-        "dod": "alive",
-        "dob": "10-25",
-        "phone": "302 893-1215",
-        "email": "moliter935@gmail.com",
-        "address": "19 Harvard Rd",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Mom - Rose Thompson Gola",
-        "completion_percentage": 42.9
+        "spouseId": null,
+        "parentIds": [
+          "rose_marie_thompson"
+        ],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "rick_napolski": {
         "id": "rick_napolski",
         "name": "Rick Napolski",
-        "dod": "alive",
-        "dob": "1948",
-        "phone": "302 998-5667",
-        "address": "2440 Hartley Pl",
-        "address2": "Maplecrest",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Noreen, Ricky",
         "spouseId": "bridget",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "noreen_napolski",
           "ricky_napolski"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 77,
-        "completion_percentage": 57.1,
-        "from_pat": -2
+        ]
       },
       "ricky_napolski": {
         "id": "ricky_napolski",
         "name": "Ricky Napolski",
-        "dod": "alive",
-        "dob": "1976",
-        "phone": "302 283-0531",
-        "address": "50 E Stephen Dr",
-        "address2": "Chestnut Hill Estates",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19713",
-        "notes": "Children: Nicholas",
         "spouseId": "tara_gagnon",
         "parentIds": [
           "bridget",
           "rick_napolski"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 49,
-        "completion_percentage": 57.1,
-        "from_pat": -1
+        "siblingIds": [
+          "noreen_napolski"
+        ],
+        "childrenIds": []
       },
       "tara_gagnon": {
         "id": "tara_gagnon",
         "name": "Tara Gagnon",
-        "dod": "alive",
-        "dob": "1976-04-22",
-        "notes": "Children: Nicholas",
-        "maidenName": "Gagnon",
         "spouseId": "ricky_napolski",
-        "generation": "Gen X",
-        "_calculated_age": 49,
-        "completion_percentage": 28.6,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "sam_oldham": {
         "id": "sam_oldham",
         "name": "Sam Oldham",
-        "dod": "alive",
-        "dob": "2010-03-06",
-        "phone": "302 668-5727",
-        "address": "922 Dover Av",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Mom - Theresa Thompson; Dad - Gene Oldham",
+        "spouseId": null,
         "parentIds": [
-          "scott_mahoney",
-          "theresa_thompson"
+          "theresa_thompson",
+          "gene_oldham"
         ],
-        "generation": "Gen Z",
-        "_calculated_age": 15,
-        "completion_percentage": 50.0,
-        "from_pat": 1
+        "siblingIds": [],
+        "childrenIds": []
       },
       "barry_ruff": {
         "id": "barry_ruff",
         "name": "Barry Ruff",
-        "dod": "alive",
-        "dob": "12-01",
-        "phone": "503 222-1137",
-        "email": "biffolxel@hotmail.com",
-        "address": "73-4397 Nehiwa St",
-        "address2": "Kahilua, Kailua-",
-        "city": "Kona Hawaii",
-        "home_city": "Kona Hawaii",
-        "state": "HI",
-        "home_state": "HI",
-        "zip": "96740",
-        "notes": "Children: Alexandra Emily",
         "spouseId": "olga_musarsky",
         "parentIds": [
-          "eric_ruff",
-          "pam_king"
+          "yogi"
         ],
-        "completion_percentage": 57.1
+        "siblingIds": [
+          "eric_ruff"
+        ],
+        "childrenIds": []
       },
       "olga_musarsky": {
         "id": "olga_musarsky",
         "name": "Olga Musarsky",
-        "dod": "alive",
-        "dob": "05-31",
-        "notes": "Children: Alexandra Emily",
-        "maidenName": "Musarsky",
         "spouseId": "barry_ruff",
-        "completion_percentage": 21.4
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "dennis_ruff": {
         "id": "dennis_ruff",
-        "name": "Dennis Ruff",
-        "dod": "alive",
-        "dob": "1978-08-14",
-        "phone": "401 529-7106",
-        "email": "ironhead76er@aol.com",
-        "address": "104 Sweet Bay Ln",
-        "address2": "Rutledge",
-        "city": "New Castle",
-        "home_city": "New Castle",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19720",
-        "notes": "Pam's: Alex & Jay; Pam - googilboo7@aol.com",
+        "name": "Dennis Martin Ruff",
         "spouseId": "lisa_amoriso",
         "parentIds": [
-          "fred_ruff",
+          "freddie",
           "andy_greismeyer"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "siblingIds": [
+          "chris_ruff",
+          "freddy_ruff",
+          "tom_ruff"
+        ],
+        "childrenIds": []
       },
       "lisa_amoriso": {
         "id": "lisa_amoriso",
         "name": "Lisa Amoriso",
-        "dod": "alive",
-        "dob": "1978-10-19",
-        "notes": "Pam's: Alex & Jay; Pam - googilboo7@aol.com",
-        "maidenName": "Amoriso",
         "spouseId": "dennis_ruff",
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 28.6,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "eric_ruff": {
         "id": "eric_ruff",
         "name": "Eric Ruff",
-        "dod": "alive",
-        "dob": "07-07",
-        "address": "31 Putnam Pl",
-        "city": "Chepachet",
-        "home_city": "Chepachet",
-        "state": "RI",
-        "home_state": "RI",
-        "zip": "2814",
-        "notes": "Children: Barry, Eric - Marlene Helms +",
         "spouseId": "pam_king",
-        "childrenIds": [
-          "barry_ruff",
-          "eric_ruff"
-        ],
         "parentIds": [
-          "eric_ruff",
-          "pam_king"
+          "yogi"
         ],
-        "completion_percentage": 50.0
+        "siblingIds": [
+          "barry_ruff"
+        ],
+        "childrenIds": []
       },
       "pam_king": {
         "id": "pam_king",
         "name": "Pam King",
-        "dod": "alive",
-        "dob": "05-27",
-        "notes": "Children: Barry, Eric - Marlene Helms +",
-        "maidenName": "King",
         "spouseId": "eric_ruff",
-        "childrenIds": [
-          "barry_ruff",
-          "eric_ruff"
-        ],
-        "completion_percentage": 28.6
-      },
-      "eugene_martin_80_years_ruff": {
-        "id": "eugene_martin_80_years_ruff",
-        "name": "Eugene Martin 80 years Ruff",
-        "dod": "02-01",
-        "dob": "07-10",
-        "address": "5500 Fairmont Dr",
-        "address2": "Woodlea Apts 602",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "lineage": 2,
-        "suffix": "Jr",
-        "completion_percentage": 35.7
-      },
-      "fred_ruff": {
-        "id": "fred_ruff",
-        "name": "Fred Ruff",
-        "dod": "alive",
-        "dob": "1950-06-22",
-        "phone": "302 644-7662",
-        "address": "32612 Sand Dune Dr",
-        "address2": "Sand Dune Village",
-        "city": "Lewes",
-        "home_city": "Lewes",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19958",
-        "notes": "Children: Chris, Freddy, Dennis, Tommy",
-        "spouseId": "andy_greismeyer",
-        "childrenIds": [
-          "chris_dilbeck",
-          "freddy_ruff",
-          "dennis_ruff",
-          "tommy"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 75,
-        "completion_percentage": 57.1,
-        "from_pat": -2
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "andy_greismeyer": {
         "id": "andy_greismeyer",
-        "name": "Andy Greismeyer",
-        "dod": "alive",
-        "dob": "1950-07-20",
-        "notes": "Children: Chris, Freddy, Dennis, Tommy",
-        "maidenName": "Greismeyer",
-        "spouseId": "fred_ruff",
+        "name": "Andrea “Andy” Ruff",
+        "spouseId": "freddie",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
-          "chris_dilbeck",
+          "chris_ruff",
           "freddy_ruff",
           "dennis_ruff",
-          "tommy"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 75,
-        "completion_percentage": 35.7,
-        "from_pat": -2
+          "tom_ruff"
+        ]
       },
       "freddy_ruff": {
         "id": "freddy_ruff",
         "name": "Freddy Ruff",
-        "dod": "alive",
-        "dob": "1978-08-06",
-        "phone": "302 542-1424",
-        "email": "nickykath@aol.com",
-        "address": "32665 Minnesota St",
-        "address2": "Sand Dune Village",
-        "city": "Lewes",
-        "home_city": "Lewes",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19958",
-        "notes": "Children: Kathy's: Jillian & Chelsea Nichols",
         "spouseId": "kathy_nichols",
         "parentIds": [
-          "fred_ruff",
+          "freddie",
           "andy_greismeyer"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "siblingIds": [
+          "chris_ruff",
+          "dennis_ruff",
+          "tom_ruff"
+        ],
+        "childrenIds": []
       },
       "kathy_nichols": {
         "id": "kathy_nichols",
         "name": "Kathy Nichols",
-        "dod": "alive",
-        "dob": "1978-08-29",
-        "notes": "Children: Kathy's: Jillian & Chelsea Nichols",
-        "maidenName": "Nichols",
         "spouseId": "freddy_ruff",
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 28.6,
-        "from_pat": -1
-      },
-      "jade_ruff": {
-        "id": "jade_ruff",
-        "name": "Jade Ruff",
-        "dod": "alive",
-        "dob": "05-27",
-        "phone": "302 750-7778",
-        "address": "#6 Albert Av",
-        "address2": "Villone Village",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Children: Jeremy, Jade, Jagger",
-        "childrenIds": [
-          "jeremy_ruff",
-          "jade_ruff",
-          "jagger_ruff"
-        ],
-        "parentIds": [
-          "jade_ruff"
-        ],
-        "completion_percentage": 50.0
-      },
-      "jagger_ruff": {
-        "id": "jagger_ruff",
-        "name": "Jagger Ruff",
-        "dod": "alive",
-        "dob": "06-27",
-        "email": "ruffdebbie@hotmail.com",
-        "address": "15 Conrad Dr",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19804",
-        "parentIds": [
-          "jade_ruff"
-        ],
-        "completion_percentage": 42.9
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "jason_ruff": {
         "id": "jason_ruff",
         "name": "Jason Ruff",
-        "dod": "alive",
-        "dob": "1966-06-08",
-        "phone": "201 674-8082",
-        "email": "jasonruff@gmail.com",
-        "address": "103 W 86th St",
-        "address2": "Apt 4B",
-        "city": "New York",
-        "home_city": "New York",
-        "state": "NY",
-        "home_state": "NY",
-        "zip": "10024",
-        "notes": "Children: engaged 901118 wedding Aug '19 Colorado",
         "spouseId": "joella_jones",
         "parentIds": [
           "john",
           "emmalea_haber"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 59,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "siblingIds": [
+          "sherry_1765783551198",
+          "michelle_1765851094851",
+          "johnny_ruff"
+        ],
+        "childrenIds": []
       },
       "joella_jones": {
         "id": "joella_jones",
         "name": "Joella Jones",
-        "dod": "alive",
-        "dob": "1966-02-27",
-        "notes": "Children: engaged 901118 wedding Aug '19 Colorado",
-        "maidenName": "Jones",
         "spouseId": "jason_ruff",
-        "generation": "Gen X",
-        "_calculated_age": 59,
-        "completion_percentage": 28.6,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "jeremy_ruff": {
         "id": "jeremy_ruff",
-        "name": "Jeremy Ruff",
-        "dod": "alive",
-        "dob": "03-21",
-        "phone": "302 388-6260",
-        "email": "nrt0401@aol.com",
-        "address": "148 Hutchinson Rd",
-        "address2": "Ashley",
-        "city": "West Grove",
-        "home_city": "West Grove",
-        "state": "PA",
-        "home_state": "PA",
-        "zip": "19390",
-        "notes": "Children: Jeremy David Ruff, Jr - moving to PA Jan '19",
-        "spouseId": "natale_thompson_2019",
-        "parentIds": [
-          "jade_ruff",
-          "jeremy_ruff",
-          "natale_thompson"
-        ],
-        "childrenIds": [
-          "jeremy_ruff"
-        ],
-        "completion_percentage": 64.3
+        "name": "Jeremy David Ruff Sr.",
+        "spouseId": "natale_thompson",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "natale_thompson": {
         "id": "natale_thompson",
         "name": "Natale Thompson",
-        "dod": "alive",
-        "dob": "04-01",
-        "notes": "Children: Jeremy David Ruff, Jr - moving to PA Jan '19",
-        "maidenName": "Thompson",
         "spouseId": "jeremy_ruff",
-        "childrenIds": [
-          "jeremy_ruff"
-        ],
-        "completion_percentage": 28.6
-      },
-      "natale_thompson_2019": {
-        "id": "natale_thompson_2019",
-        "name": "Natale Thompson 2019",
-        "dod": "alive",
-        "dob": "04-01",
-        "maidenName": "2019",
-        "spouseId": "jeremy_ruff",
-        "completion_percentage": 21.4
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "jessica_ruff": {
         "id": "jessica_ruff",
-        "name": "Jessica Ruff",
-        "dod": "Unknown",
-        "dob": "1959-07-09",
-        "phone": "302 376-1660",
-        "email": "ruffdebbie@hotmail.com",
-        "notes": "Children: Joseph, Patrick, Sarah, Philip; Children: Joshua Ruff",
-        "maidenName": "Ruff",
-        "spouseId": "chuck_slavin",
-        "childrenIds": [
-          "joseph_michael_pichler_fischer",
+        "name": "Jessica Lee Ruff",
+        "spouseId": null,
+        "parentIds": [
+          "joe_sr",
+          "christine_windsor"
+        ],
+        "siblingIds": [
+          "joe_jr",
           "patrick",
           "sarah",
-          "philip_ruff"
+          "phil"
         ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 66,
-        "completion_percentage": 50.0,
-        "from_pat": -2
+        "childrenIds": [
+          "joshua_ruff"
+        ]
       },
       "emmalea_haber": {
         "id": "emmalea_haber",
         "name": "Emmalea Haber",
-        "dod": "alive",
-        "dob": "1938-05-30",
-        "notes": "Children: Michelle, Johnny, Cheri, Jason, Em - 302 897-9815",
-        "maidenName": "Haber",
         "spouseId": "john",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
+          "sherry_1765783551198",
           "michelle_1765851094851",
           "johnny_ruff",
-          "sherry_1765783551198",
           "jason_ruff"
-        ],
-        "generation": "Silent Generation",
-        "_calculated_age": 87,
-        "completion_percentage": 35.7,
-        "from_pat": -3
-      },
-      "john_colin_ruff": {
-        "id": "john_colin_ruff",
-        "name": "John Colin Ruff",
-        "dod": "alive",
-        "dob": "2006-04-04",
-        "phone": "302 376-6329",
-        "email": "ruffnit914@aol.com",
-        "spouseId": "justin_tyler_ruff",
-        "lineage": 2,
-        "suffix": "Jr",
-        "generation": "Gen Z",
-        "_calculated_age": 19,
-        "completion_percentage": 42.9,
-        "from_pat": 1
-      },
-      "justin_tyler_ruff": {
-        "id": "justin_tyler_ruff",
-        "name": "Justin Tyler Ruff",
-        "dod": "alive",
-        "dob": "2006-08-17",
-        "spouseId": "john_colin_ruff",
-        "parentIds": [
-          "chris_dilbeck",
-          "brigitte_wolter"
-        ],
-        "generation": "Gen Z",
-        "_calculated_age": 19,
-        "completion_percentage": 35.7,
-        "from_pat": 1
+        ]
       },
       "johnny_ruff": {
         "id": "johnny_ruff",
-        "name": "Johnny Ruff",
-        "dod": "alive",
-        "dob": "1966-04-04",
-        "phone": "302 345-3736",
-        "email": "orieffoush@gmail.com",
-        "address": "1177 Lorewood Grove Rd",
-        "address2": "Lorewood Estates",
-        "city": "Middletown",
-        "home_city": "Middletown",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19709",
+        "name": "John Francis Ruff II",
         "spouseId": "jamie_dyer",
         "parentIds": [
           "john",
           "emmalea_haber"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 59,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "siblingIds": [
+          "sherry_1765783551198",
+          "michelle_1765851094851",
+          "jason_ruff"
+        ],
+        "childrenIds": []
       },
       "jamie_dyer": {
         "id": "jamie_dyer",
         "name": "Jamie Dyer",
-        "dod": "alive",
-        "dob": "1966-08-02",
-        "maidenName": "Dyer",
         "spouseId": "johnny_ruff",
-        "generation": "Gen X",
-        "_calculated_age": 59,
-        "completion_percentage": 28.6,
-        "from_pat": -1
-      },
-      "joseph_ruff": {
-        "id": "joseph_ruff",
-        "name": "Joseph Ruff",
-        "dod": "alive",
-        "dob": "10-20",
-        "phone": "302 542-6144",
-        "email": "philloruff60@gmail.com",
-        "address": "784 Taylor Bridge Rd",
-        "address2": "off Rte 9 S",
-        "city": "Townsend",
-        "home_city": "Townsend",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19734",
-        "notes": "son Logan; Ashley - ashleyruff60@gmail.com",
-        "spouseId": "debbie",
-        "lineage": 1,
-        "suffix": "Sr",
-        "completion_percentage": 50.0
-      },
-      "joseph_jr_ruff": {
-        "id": "joseph_jr_ruff",
-        "name": "Joseph Jr Ruff",
-        "dod": "alive",
-        "dob": "10-20",
-        "phone": "302 345-3736",
-        "email": "orieffoush@gmail.com",
-        "address": "304 Brookland Av",
-        "address2": "Brookland Terrace",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "lineage": 2,
-        "suffix": "Jr",
-        "completion_percentage": 42.9
-      },
-      "philip_ruff": {
-        "id": "philip_ruff",
-        "name": "Philip Ruff",
-        "dod": "alive",
-        "dob": "1987-02-20",
-        "phone": "302 542-6144",
-        "email": "philloruff60@gmail.com",
-        "address": "294 Massey Church Rd",
-        "city": "Smyrna",
-        "home_city": "Smyrna",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19977",
-        "spouseId": "ashley_hamstead",
-        "parentIds": [
-          "jessica_ruff"
-        ],
-        "generation": "Millennial",
-        "_calculated_age": 38,
-        "completion_percentage": 64.3,
-        "from_pat": 0
-      },
-      "ashley_hamstead": {
-        "id": "ashley_hamstead",
-        "name": "Ashley Hamstead",
-        "dod": "alive",
-        "dob": "1987-10-22",
-        "maidenName": "Hamstead",
-        "spouseId": "philip_ruff",
-        "generation": "Millennial",
-        "_calculated_age": 38,
-        "completion_percentage": 28.6,
-        "from_pat": 0
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "ron_ruff": {
         "id": "ron_ruff",
         "name": "Ron Ruff",
-        "dod": "alive",
-        "dob": "08-16",
-        "phone": "302 738-6033",
-        "email": "RRuff16601@aol.com",
-        "address": "15 W Kampania Ln",
-        "city": "Farmingdale",
-        "home_city": "Farmingdale",
-        "state": "NJ",
-        "home_state": "NJ",
-        "zip": "7727",
-        "notes": "Children: Dolores sons - Dan & Chris; Grandmom Becker's grandson",
         "spouseId": "dolores_fetchko",
-        "childrenIds": [
-          "dolores_fetchko"
-        ],
-        "completion_percentage": 57.1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "dolores_fetchko": {
         "id": "dolores_fetchko",
         "name": "Dolores Fetchko",
-        "dod": "alive",
-        "dob": "04-13",
-        "notes": "Children: Dolores sons - Dan & Chris; Grandmom Becker's grandson",
-        "maidenName": "Fetchko",
         "spouseId": "ron_ruff",
-        "parentIds": [
-          "ron_ruff",
-          "dolores_fetchko"
-        ],
-        "childrenIds": [
-          "dolores_fetchko"
-        ],
-        "completion_percentage": 35.7
-      },
-      "sarah_ruff": {
-        "id": "sarah_ruff",
-        "name": "Sarah Ruff",
-        "dod": "alive",
-        "dob": "01-20",
-        "phone": "302 750-3828",
-        "email": "s.ruff.rn@gmail.com",
-        "address": "504 S Lakewood Av",
-        "city": "Baltimore",
-        "home_city": "Baltimore",
-        "state": "MD",
-        "home_state": "MD",
-        "zip": "21224",
-        "notes": "RN, studying Physician's Assistant graduate 6/19",
-        "completion_percentage": 42.9
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "tom_ruff": {
         "id": "tom_ruff",
-        "name": "Tom Ruff",
-        "dod": "alive",
-        "dob": "08-19",
-        "phone": "302 275-3442",
-        "email": "jruff244@aol.com",
-        "address": "244 W Main St",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19711",
-        "notes": "Children: Brandy Leigh, Hunter Thomas",
-        "spouseId": "janeen_brown",
-        "completion_percentage": 50.0
+        "name": "Tommy Ruff",
+        "spouseId": "colleen_walker",
+        "parentIds": [
+          "freddie",
+          "andy_greismeyer"
+        ],
+        "siblingIds": [
+          "chris_ruff",
+          "freddy_ruff",
+          "dennis_ruff"
+        ],
+        "childrenIds": []
       },
       "janeen_brown": {
         "id": "janeen_brown",
         "name": "Janeen Brown",
-        "dod": "alive",
-        "dob": "05-31",
-        "notes": "Children: Brandy Leigh, Hunter Thomas",
-        "maidenName": "Brown",
-        "spouseId": "tom_ruff",
-        "completion_percentage": 21.4
+        "spouseId": "tommy",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "brandy_ruff",
+          "hunter_ruff"
+        ]
       },
       "colleen_walker": {
         "id": "colleen_walker",
         "name": "Colleen Walker",
-        "dod": "alive",
-        "dob": "1942-03-17",
-        "maidenName": "Walker",
-        "spouseId": "tommy",
-        "generation": "Silent Generation",
-        "_calculated_age": 83,
-        "completion_percentage": 28.6,
-        "from_pat": -3
+        "spouseId": "tom_ruff",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "jack_schnatterer": {
         "id": "jack_schnatterer",
         "name": "Jack Schnatterer",
-        "dod": "alive",
-        "dob": "06-10",
-        "phone": "302 733-7679",
-        "email": "jackschnatterer@gmail.com",
-        "address": "202 S Ogle Av",
-        "address2": "Colonial Heights",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19804",
-        "notes": "Banking - Special Accounts",
+        "spouseId": null,
         "parentIds": [
-          "john_schnatterer",
-          "chris_ruff"
+          "chris_ruff",
+          "john_schnatterer"
         ],
-        "completion_percentage": 50.0
+        "siblingIds": [
+          "lacy_schnatterer",
+          "jesse_schnatterer"
+        ],
+        "childrenIds": []
       },
       "jesse_schnatterer": {
         "id": "jesse_schnatterer",
         "name": "Jesse Schnatterer",
-        "dod": "alive",
-        "dob": "04-13",
-        "phone": "302 353-7490",
-        "email": "jesseschnatterer@gmail.com",
-        "address": "8 Wink Dr",
-        "address2": "Salem Woods",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Wilmington Universary Customer Service; Yoga Instructor",
-        "completion_percentage": 42.9
+        "spouseId": null,
+        "parentIds": [
+          "chris_ruff",
+          "john_schnatterer"
+        ],
+        "siblingIds": [
+          "lacy_schnatterer",
+          "jack_schnatterer"
+        ],
+        "childrenIds": []
       },
       "john_schnatterer": {
         "id": "john_schnatterer",
         "name": "John Schnatterer",
-        "dod": "alive",
-        "dob": "04-04",
-        "phone": "302 733-7679",
-        "email": "srschnat@comcast.net",
-        "address": "8 Wink Dr",
-        "address2": "Salem Woods",
-        "city": "Newark",
-        "home_city": "Newark",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19702",
-        "notes": "Children: Lacy Marie +, Jack & Jesse",
         "spouseId": "chris_ruff",
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
-          "jack_schnatterer"
-        ],
-        "completion_percentage": 57.1
+          "lacy_schnatterer",
+          "jack_schnatterer",
+          "jesse_schnatterer"
+        ]
       },
       "chris_ruff": {
         "id": "chris_ruff",
-        "name": "Chris Ruff",
-        "dod": "alive",
-        "dob": "01-03",
-        "notes": "Children: Lacy Marie +, Jack & Jesse",
-        "maidenName": "Ruff",
+        "name": "Christine “Chrissy” Ruff",
         "spouseId": "john_schnatterer",
-        "childrenIds": [
-          "jack_schnatterer"
+        "parentIds": [
+          "freddie",
+          "andy_greismeyer"
         ],
-        "completion_percentage": 28.6
+        "siblingIds": [
+          "freddy_ruff",
+          "dennis_ruff",
+          "tom_ruff"
+        ],
+        "childrenIds": [
+          "lacy_schnatterer",
+          "jack_schnatterer",
+          "jesse_schnatterer"
+        ]
       },
       "chuck_slavin": {
         "id": "chuck_slavin",
         "name": "Chuck Slavin",
-        "dod": "Unknown",
-        "dob": "1959-12-26",
-        "phone": "302 463-3234",
-        "email": "Joshanimals@icloud.com",
-        "address": "2506 Marion Av",
-        "address2": "Elsmere",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Children: Joshua Ruff",
-        "spouseId": "jessica_ruff",
-        "generation": "Baby Boomer",
-        "_calculated_age": 66,
-        "completion_percentage": 57.1,
-        "from_pat": -2
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "joshua_ruff"
+        ]
       },
       "james_jim_stretch_thompson": {
         "id": "james_jim_stretch_thompson",
         "name": "James Jim Stretch Thompson",
-        "dod": "alive",
-        "dob": "1982-01-28",
-        "phone": "302 229-6025",
-        "address": "406 S Connell St",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Children: James Lee, Tristan",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
         "childrenIds": [
           "james_lee_thompson",
           "tristan_thompson"
-        ],
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "lineage": 1,
-        "suffix": "Sr",
-        "generation": "Millennial",
-        "_calculated_age": 43,
-        "completion_percentage": 57.1,
-        "from_pat": 0
+        ]
       },
       "james_lee_thompson": {
         "id": "james_lee_thompson",
         "name": "James Lee Thompson",
-        "dod": "alive",
-        "dob": "2010-01-28",
-        "phone": "302 367-4401",
-        "email": "jlat0128@gmail.com",
-        "address": "406 S Connell St",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "fund raising for non-profit organization",
+        "spouseId": null,
         "parentIds": [
           "james_jim_stretch_thompson"
         ],
-        "lineage": 2,
-        "suffix": "Jr",
-        "generation": "Gen Z",
-        "_calculated_age": 15,
-        "completion_percentage": 57.1,
-        "from_pat": 1
-      },
-      "jack_thompson": {
-        "id": "jack_thompson",
-        "name": "Jack Thompson",
-        "dod": "alive",
-        "dob": "06-10",
-        "phone": "302 668-8580",
-        "email": "babyhaughey6@comcast.net",
-        "spouseId": "joseph_arthur_thompson",
-        "completion_percentage": 35.7
-      },
-      "joseph_arthur_thompson": {
-        "id": "joseph_arthur_thompson",
-        "name": "Joseph Arthur Thompson",
-        "dod": "alive",
-        "dob": "10-20",
-        "spouseId": "jack_thompson",
-        "completion_percentage": 21.4
+        "siblingIds": [
+          "tristan_thompson"
+        ],
+        "childrenIds": []
       },
       "paul_thompson": {
         "id": "paul_thompson",
         "name": "Paul Thompson",
-        "dod": "alive",
-        "dob": "1954-07-09",
-        "phone": "302 998-5211",
-        "email": "royall1229@aol.com",
-        "notes": "Children: Theresa, Rose, Roy David +, Jim, Anne, Joseph +, Paul, Patricia",
         "spouseId": "shannon_haughey",
-        "childrenIds": [
-          "theresa_thompson",
-          "rose_marie_thompson",
-          "roy_thompson",
-          "james_jim_stretch_thompson",
-          "annette",
-          "joseph_michael_pichler_fischer",
-          "paul_thompson",
-          "patricia_thompson_gavin"
-        ],
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 71,
-        "completion_percentage": 57.1,
-        "from_pat": -2
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "shannon_haughey": {
         "id": "shannon_haughey",
         "name": "Shannon Haughey",
-        "dod": "alive",
-        "dob": "1954-11-21",
-        "notes": "Children: Theresa, Rose, Roy David +, Jim, Anne, Joseph +, Paul, Patricia",
-        "maidenName": "Haughey",
         "spouseId": "paul_thompson",
-        "childrenIds": [
-          "theresa_thompson",
-          "rose_marie_thompson",
-          "roy_thompson",
-          "james_jim_stretch_thompson",
-          "annette",
-          "joseph_michael_pichler_fischer",
-          "paul_thompson",
-          "patricia_thompson_gavin"
-        ],
-        "generation": "Baby Boomer",
-        "_calculated_age": 71,
-        "completion_percentage": 35.7,
-        "from_pat": -2
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "roy_thompson": {
         "id": "roy_thompson",
-        "name": "Roy Thompson",
-        "dod": "alive",
-        "dob": "1944-06-30",
-        "phone": "951 303-8164",
-        "email": "sabreana@sbcglobal.net",
-        "address": "1213 New St",
-        "address2": "Marshallton",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19808",
-        "notes": "Children: Alexandria Nicole, Gabriella Marie",
+        "name": "Royall Thompson",
         "spouseId": "winifred",
-        "parentIds": [
-          "paul_thompson",
-          "shannon_haughey"
-        ],
-        "lineage": 1,
-        "suffix": "Sr",
-        "generation": "Silent Generation",
-        "lineageFounder": "Thompson",
-        "marriedIntoFamily": "Ruff",
-        "_calculated_age": 81,
-        "completion_percentage": 64.3,
-        "from_pat": -3
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "roy_david_thompson": {
         "id": "roy_david_thompson",
         "name": "Roy David Thompson",
-        "dod": "Unknown",
-        "dob": "06-30",
-        "phone": "302 661-0191",
-        "email": "lt1504@aol.com",
-        "address": "32883 Adelante St",
-        "city": "Temecula",
-        "home_city": "Temecula",
-        "state": "CA",
-        "home_state": "CA",
-        "zip": "92592",
-        "notes": "Mom -Liana Dash",
         "spouseId": "sabreana_beard",
-        "lineage": 2,
-        "suffix": "Jr",
-        "completion_percentage": 50.0
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "sabreana_beard": {
         "id": "sabreana_beard",
         "name": "Sabreana Beard",
-        "dod": "Unknown",
-        "dob": "11-06",
-        "notes": "Mom -Liana Dash",
-        "maidenName": "Beard",
         "spouseId": "roy_david_thompson",
-        "completion_percentage": 21.4
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "tristan_thompson": {
         "id": "tristan_thompson",
         "name": "Tristan Thompson",
-        "dod": "alive",
-        "dob": "1989-11-09",
-        "address": "1504 W 6th St",
-        "city": "Wilmington",
-        "home_city": "Wilmington",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
+        "spouseId": null,
         "parentIds": [
-          "sherry_1765783551198",
-          "israel_1765786476687",
           "james_jim_stretch_thompson"
         ],
-        "generation": "Millennial",
-        "_calculated_age": 36,
-        "completion_percentage": 42.9,
-        "from_pat": 0
+        "siblingIds": [
+          "james_lee_thompson"
+        ],
+        "childrenIds": []
       },
       "scott_varner": {
         "id": "scott_varner",
         "name": "Scott Varner",
-        "dod": "alive",
-        "dob": "1965-02-07",
-        "phone": "302 376-6528",
-        "email": "michelle.varner@verizon.net",
-        "address": "2 Obsidian Way",
-        "address2": "Stonefield",
-        "state": "DE",
-        "home_state": "DE",
-        "zip": "19805",
-        "notes": "Joshua/Stella - UD, Nic - Full Sails U FL",
         "spouseId": "michelle_1765851094851",
-        "generation": "Gen X",
-        "_calculated_age": 60,
-        "completion_percentage": 50.0,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "rainer_richard_wolter": {
         "id": "rainer_richard_wolter",
         "name": "Rainer Richard Wolter",
-        "dod": "alive",
-        "dob": "1978-07-03",
-        "notes": "Children: selling Farm Spring '19; engaged wedding 70619 WI; Joe \u2013 josephbaker@gmail.com",
-        "phone": "917 528-0878",
-        "email": "wolterrainer@gmail.com",
-        "address": "2434 S Woodward St",
-        "city": "Milwaukee",
-        "home_city": "Milwaukee",
-        "state": "WI",
-        "home_state": "WI",
-        "zip": "53207",
         "spouseId": "joe_baker",
         "parentIds": [
           "anita"
         ],
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 64.3,
-        "from_pat": -1
+        "siblingIds": [
+          "brigitte_wolter",
+          "kristina_wolter"
+        ],
+        "childrenIds": []
       },
       "stephen_zippe": {
         "id": "stephen_zippe",
         "name": "Stephen Zippe",
-        "dod": "alive",
-        "dob": "1975-01-05",
-        "notes": "Children: Sublet 2 yr contract Save the Children North Laos thru 420",
-        "maidenName": "Zippe",
         "spouseId": "kristina_wolter",
-        "generation": "Gen X",
-        "_calculated_age": 50,
-        "completion_percentage": 28.6,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "joe_baker": {
         "id": "joe_baker",
         "name": "Joe Baker",
-        "dod": "alive",
-        "dob": "1978-02-27",
-        "notes": "engaged wedding 70619 WI; Joe \u2013 josephbaker@gmail.com",
-        "maidenName": "Baker",
         "spouseId": "rainer_richard_wolter",
-        "generation": "Gen X",
-        "_calculated_age": 47,
-        "completion_percentage": 28.6,
-        "from_pat": -1
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
       },
       "bobby_cathell_jr": {
         "id": "bobby_cathell_jr",
-        "name": "Bobby Cathell Jr",
-        "suffix": "Jr",
-        "dob": "1972",
-        "dod": "alive",
+        "name": "Robert J. Cathell Jr.",
+        "spouseId": "paddi_h",
         "parentIds": [
           "mary_ruff",
           "bob_cathell"
         ],
-        "childrenIds": [],
         "siblingIds": [
-          "gene_cathell",
           "scott_cathell",
-          "curtis_cathell"
+          "curtis_cathell",
+          "gene_cathell"
         ],
-        "spouseId": "paddi_h",
-        "lineage": 2,
-        "generation": "Gen X",
-        "_calculated_age": 53,
-        "completion_percentage": 35.7,
-        "from_pat": -1
+        "childrenIds": []
+      },
+      "mary_maloney": {
+        "id": "mary_maloney",
+        "name": "Mary Maloney Ruff",
+        "spouseId": "grandfather_ruff",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "christine_windsor": {
+        "id": "christine_windsor",
+        "name": "Christine Windsor Dougherty",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "jessica_ruff"
+        ]
+      },
+      "rainer_gunther_wolter": {
+        "id": "rainer_gunther_wolter",
+        "name": "Rainer Gunther Wolter",
+        "spouseId": "anita",
+        "parentIds": [
+          "annelis_wolter"
+        ],
+        "siblingIds": [
+          "marlis_pritz",
+          "dieter_wolter"
+        ],
+        "childrenIds": []
+      },
+      "annelis_wolter": {
+        "id": "annelis_wolter",
+        "name": "Annelis B. Mueller Wolter",
+        "spouseId": "guenther_wolter",
+        "parentIds": [
+          "max_mueller",
+          "amanda_galin"
+        ],
+        "siblingIds": [],
+        "childrenIds": [
+          "rainer_gunther_wolter",
+          "marlis_pritz",
+          "dieter_wolter"
+        ]
+      },
+      "guenther_wolter": {
+        "id": "guenther_wolter",
+        "name": "Guenther E. Wolter",
+        "spouseId": "annelis_wolter",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "max_mueller": {
+        "id": "max_mueller",
+        "name": "Max Mueller",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "annelis_wolter"
+        ]
+      },
+      "amanda_galin": {
+        "id": "amanda_galin",
+        "name": "Amanda Galin",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "annelis_wolter"
+        ]
+      },
+      "marlis_pritz": {
+        "id": "marlis_pritz",
+        "name": "Marlis Pritz",
+        "spouseId": "robin_pritz",
+        "parentIds": [
+          "annelis_wolter"
+        ],
+        "siblingIds": [
+          "rainer_gunther_wolter",
+          "dieter_wolter"
+        ],
+        "childrenIds": []
+      },
+      "robin_pritz": {
+        "id": "robin_pritz",
+        "name": "Robin Pritz",
+        "spouseId": "marlis_pritz",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "dieter_wolter": {
+        "id": "dieter_wolter",
+        "name": "Dieter Wolter",
+        "spouseId": "sheila_wolter",
+        "parentIds": [
+          "annelis_wolter"
+        ],
+        "siblingIds": [
+          "rainer_gunther_wolter",
+          "marlis_pritz"
+        ],
+        "childrenIds": []
+      },
+      "sheila_wolter": {
+        "id": "sheila_wolter",
+        "name": "Sheila Wolter",
+        "spouseId": "dieter_wolter",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "brandy_ruff": {
+        "id": "brandy_ruff",
+        "name": "Brandy Leigh Ruff",
+        "spouseId": null,
+        "parentIds": [
+          "tommy",
+          "janeen_brown"
+        ],
+        "siblingIds": [
+          "hunter_ruff"
+        ],
+        "childrenIds": []
+      },
+      "hunter_ruff": {
+        "id": "hunter_ruff",
+        "name": "Hunter Thomas Ruff",
+        "spouseId": null,
+        "parentIds": [
+          "tommy",
+          "janeen_brown"
+        ],
+        "siblingIds": [
+          "brandy_ruff"
+        ],
+        "childrenIds": []
+      },
+      "gene_oldham": {
+        "id": "gene_oldham",
+        "name": "Gene Oldham",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "sam_oldham"
+        ]
+      },
+      "karli_cathell": {
+        "id": "karli_cathell",
+        "name": "Karli Cathell",
+        "spouseId": null,
+        "parentIds": [
+          "scott_cathell",
+          "linda_dibiaso"
+        ],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "joshua_ruff": {
+        "id": "joshua_ruff",
+        "name": "Joshua S. Ruff",
+        "spouseId": null,
+        "parentIds": [
+          "jessica_ruff",
+          "chuck_slavin"
+        ],
+        "siblingIds": [],
+        "childrenIds": []
+      },
+      "teresa_celano": {
+        "id": "teresa_celano",
+        "name": "Teresa Celano",
+        "spouseId": null,
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "emily_jean_cathell",
+          "rachel_marie_cathell"
+        ]
+      },
+      "lacy_schnatterer": {
+        "id": "lacy_schnatterer",
+        "name": "Lacy Marie Schnatterer",
+        "spouseId": null,
+        "parentIds": [
+          "chris_ruff",
+          "john_schnatterer"
+        ],
+        "siblingIds": [
+          "jack_schnatterer",
+          "jesse_schnatterer"
+        ],
+        "childrenIds": []
+      },
+      "nicholas_dibiaso": {
+        "id": "nicholas_dibiaso",
+        "name": "Nicholas A. DiBiaso",
+        "spouseId": "alice_dibiaso",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "linda_dibiaso"
+        ]
+      },
+      "alice_dibiaso": {
+        "id": "alice_dibiaso",
+        "name": "Alice DiBiaso",
+        "spouseId": "nicholas_dibiaso",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "linda_dibiaso"
+        ]
       }
     }
-  },
-  "_instructions": {
-    "format": "This file contains a flat list of all family members with relationship IDs. Edit this to update the expandable family tree.",
-    "fields": {
-      "id": "Unique identifier (string)",
-      "name": "Full name of the person",
-      "dob": "Date of birth in YYYY format",
-      "dod": "Date of death in YYYY format, or 'alive' if still living",
-      "occupation": "Optional occupation/job title",
-      "phone": "Optional phone number",
-      "maidenName": "Optional maiden name for married women",
-      "notes": "Optional notes or interesting facts",
-      "spouseId": "ID of spouse, or null if no spouse",
-      "parentIds": "Array of parent IDs (usually 2, can be 0-2)",
-      "siblingIds": "Array of sibling IDs",
-      "childrenIds": "Array of children IDs",
-      "generation": "Generation label (e.g., 'Millennial', 'Baby Boomer', 'Generation Z')",
-      "from_pat": "Integer showing generations from Patrick Ruff (Millennial = 0, Gen X = -1, Gen Z = +1, etc.)",
-      "ethnicity": "Optional: Object mapping countries to percentages (must sum to 100). Calculated from parents if not manually set.",
-      "home_city": "Optional: String for city where person lives/lived (e.g., 'Philadelphia')",
-      "home_state": "Optional: String for state where person lives/lived (e.g., 'Pennsylvania' or 'PA')",
-      "causeOfDeath": "Optional: String for deceased individuals indicating what they died from (e.g., 'heart-attack', 'pancreatic-cancer')",
-      "health_condition": "Optional: Array of strings for ongoing/chronic health conditions (e.g., ['diabetes', 'heart-disease']). Applies to both living and deceased.",
-      "cemetery_name": "Optional: String for deceased individuals indicating cemetery name (e.g., 'Oak Hill Cemetery')",
-      "cemetery_city": "Optional: String for deceased individuals indicating cemetery city (e.g., 'Philadelphia')",
-      "cemetery_state": "Optional: String for deceased individuals indicating cemetery state (e.g., 'Pennsylvania' or 'PA')",
-      "heritable_risk": "Optional: Object mapping health conditions to risk levels (low/moderate/high/very-high). Auto-calculated from parents' health conditions and causes of death.",
-      "heritable_traits": "Optional: Object mapping trait names to genotype/phenotype info. Auto-calculated from parents for Mendelian traits (eye color, hair texture, dimples, etc.)",
-      "gender": "String: 'male' or 'female'. Auto-inferred from name if not specified.",
-      "final_male": "Boolean: True if this male is the last male descendant in his Y chromosome (paternal) line. Auto-calculated.",
-      "final_female": "Boolean: True if this female is the last female descendant in her mitochondrial DNA (maternal) line. Auto-calculated."
-    },
-    "expandable_tree": {
-      "description": "The tree starts with the person specified in 'startPerson'. Clicking a node expands to show their spouse, siblings, and parents. Clicking parents shows their siblings and parents, etc.",
-      "start_person": "Set 'startPerson' to the ID of the person to start the tree with (e.g., 'patrick')"
-    },
-    "tips": [
-      "All IDs must be unique strings",
-      "Use null for spouseId if person has no spouse",
-      "Empty arrays [] for parentIds, siblingIds, or childrenIds if none exist",
-      "Relationships should be bidirectional (if A is parent of B, B should be in A's childrenIds)",
-      "Use 'alive' for dod if the person is still living",
-      "Years should be 4 digits (YYYY format)",
-      "Optional fields: occupation, phone, maidenName, notes - add as needed"
-    ]
   }
 }

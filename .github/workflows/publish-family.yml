@@ -1,0 +1,47 @@
+name: Publish the family website
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - graph.html
+      - cousins.html
+      - family_tree.json
+      - vis-network.min.js
+      - vis-LICENSE.txt
+      - validate_tree.py
+      - test_site.py
+      - build_site.py
+      - .github/workflows/publish-family.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: rufftree-aws
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'patruff/rufftree' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest test_site
+      - run: python3 build_site.py
+      - uses: aws-actions/configure-aws-credentials@61815dcd50bd041e203e49132bacad1fd04d2708 # v5
+        with:
+          role-to-assume: ${{ vars.RUFFTREE_PUBLISH_ROLE }}
+          aws-region: us-east-1
+          role-duration-seconds: 900
+          retry-max-attempts: 3
+      - name: Publish approved files only
+        env:
+          BUCKET: ${{ vars.RUFFTREE_BUCKET }}
+        run: |
+          set -euo pipefail
+          for file in family_tree.json vis-network.min.js vis-LICENSE.txt graph.html cousins.html index.html; do
+            aws s3 cp "dist/$file" "s3://$BUCKET/$file" --cache-control 'public, max-age=60, must-revalidate' --only-show-errors
+          done

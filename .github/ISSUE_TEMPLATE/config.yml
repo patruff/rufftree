@@ -1,12 +1,11 @@
-# Issue Template Configuration
 blank_issues_enabled: false
 contact_links:
-  - name: View Family Tree
-    url: https://patruff.github.io/rufftree/
-    about: View the interactive family tree online
-  - name: View Family Graph
-    url: https://patruff.github.io/rufftree/graph.html
-    about: View the network visualization of family connections
-  - name: Browse Answered Questions
-    url: https://patruff.github.io/rufftree/queries.html
-    about: See previously answered family questions
+  - name: Explore the family tree
+    url: https://family.patgpt.us/
+    about: Search by name and expand a branch.
+  - name: Browse cousins
+    url: https://family.patgpt.us/cousins.html
+    about: See each cousin's connection to Patrick.
+  - name: Suggest a private correction
+    url: https://github.com/patruff/rufftree-records/issues/new?template=family-note.yml
+    about: For members with private archive access. Please keep personal information out of public issues.

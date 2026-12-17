@@ -1,0 +1,46 @@
+import copy
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from build_site import ASSETS, ROOT, build, check
+from validate_tree import first_cousins, validate
+
+class SiteTest(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads((ROOT / 'family_tree.json').read_text(encoding='utf-8'))
+        self.people = self.data['family']['people']
+
+    def test_export(self):
+        with tempfile.TemporaryDirectory() as name:
+            path = Path(name)
+            build(path)
+            self.assertEqual(set(ASSETS), {item.name for item in path.iterdir()})
+            (path / 'notes.txt').touch()
+            self.assertRaises(ValueError, build, path)
+
+    def test_sensitive_fields_fail_closed(self):
+        for field in ('email','phone','notes','dob','address','public','health_condition'):
+            data=copy.deepcopy(self.data)
+            data['family']['people']['patrick'][field]='placeholder'
+            self.assertRaises(ValueError, check, data)
+
+    def test_links(self):
+        self.assertFalse(validate(self.data))
+        self.assertEqual(set(self.people['patrick']['parentIds']), {'joe_sr','debbie'})
+        self.assertIn('jessica_ruff',self.people['patrick']['siblingIds'])
+        self.assertIn('mary_maloney',self.people['grandfather_ruff']['additionalSpouseIds'])
+        self.assertIn('annelis_wolter',self.people['rainer_gunther_wolter']['parentIds'])
+        self.assertNotIn('rainer_richard_wolter',self.people['annelis_wolter']['childrenIds'])
+        cousins=set(first_cousins(self.people))
+        self.assertTrue({'michael_fischer','andrea_fischer','dennis_ruff','barry_ruff','kristina_wolter'} <= cousins)
+        self.assertFalse({'patrick','jessica_ruff','joseph_michael_pichler_fischer','joe_sr'} & cousins)
+
+    def test_reject_cycles(self):
+        self.people['joe_sr']['parentIds'].append('patrick')
+        self.people['patrick']['childrenIds'].append('joe_sr')
+        self.assertTrue(any('cycle' in s for s in validate(self.data)))
+
+    def test_missing_inverse(self):
+        self.people['grandfather_ruff']['additionalSpouseIds']=[]
+        self.assertTrue(any('mary_maloney' in s for s in validate(self.data)))

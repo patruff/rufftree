@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Patrick’s first cousins | Ruff Family Archive</title>
+  <style>
+    :root {
+      --paper: #faf8f0;
+      --green: #153f36;
+      --muted: #53635b;
+      --line: #d9d9c9;
+      --ochre: #875327;
+      --serif: Georgia, 'Times New Roman', serif;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--paper); color: var(--green); font: 16px/1.55 system-ui, sans-serif }
+    h1, h2, h3, p, ul, ol { margin: 0 }
+    h1, h2, h3 { line-height: 1.15; font-family: var(--serif); font-weight: normal }
+    ul, ol { list-style: none; padding: 0 }
+    a { color: inherit; text-decoration-color: #93a99b; text-underline-offset: .2em }
+    a:hover { text-decoration-color: currentColor; color: var(--ochre) }
+    button, select, input { font: inherit; color: inherit }
+    button, select { cursor: pointer }
+    button { border: none; background: none; padding: 0 }
+    :focus-visible { outline: 3px solid #ac6e22; outline-offset: 3px }
+    .frame { margin-inline: auto; width: min(1152px, 92%) }
+    header { background: var(--green); color: #fffbef }
+    .bar, .brand, nav, .intro, .totals, .tools, .graph, .heading, .entry, .filter {
+      display: flex; align-items: center;
+    }
+    .bar, .intro, .tools, .entry, .filter { justify-content: space-between }
+    .bar { min-height: 82px; gap: 18px }
+    .brand { font: 23px var(--serif); gap: 12px; text-decoration: none }
+    .brand svg { color: #d8bc84 }
+    nav { gap: 28px; font-size: 14px; font-weight: 500 }
+    nav a { text-decoration: none; padding: 10px 0; border-bottom: 2px solid transparent }
+    nav [aria-current] { border-color: #dec08c; color: #ffe1a7 }
+    header a:hover { color: #ffe1a7 }
+    .intro { padding-block: 50px 38px; gap: 24px }
+    h1 { font-size: clamp(38px, 5vw, 63px); letter-spacing: -.044em }
+    .intro p { margin-top: .6em; color: var(--muted) }
+    .totals { flex-shrink: 0; gap: 28px }
+    .total { color: var(--muted); font-size: 14px; line-height: 1.6 }
+    .total + .total { border-left: 1px solid var(--line); padding-left: 28px }
+    .total strong { display: block; font: 40px/1 var(--serif); color: var(--ochre) }
+    .tools { border-block: 1px solid var(--line); gap: 18px; padding: 16px 0 }
+    .search { flex: 1; max-width: 550px; position: relative }
+    .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted) }
+    input, select { width: 100%; border: 1px solid #bdc6b8; background: #fffef9; padding: 10px; min-height: 46px; border-radius: 7px }
+    input { padding-left: 44px }
+    input::placeholder { color: #687469 }
+    #status { color: var(--muted); font-size: 14px }
+    #reset { text-decoration: underline; text-underline-offset: .22em; color: var(--ochre); font-size: 14px; padding-block: 8px }
+    .layout { display: grid; grid-template-columns: minmax(216px, 23%) minmax(0, 1fr); gap: 5%; padding: 32px 0 60px }
+    aside { align-self: start }
+    .label { font: 650 11px/1.4 system-ui, sans-serif; color: var(--ochre); text-transform: uppercase; letter-spacing: .13em }
+    aside .label { margin: 0 0 14px 10px }
+    .family { margin: 24px 0 6px 10px; color: var(--muted); font-size: 13px; font-weight: 600 }
+    .filter { gap: 7px; width: 100%; text-align: left; font-size: 15px; border-radius: 7px; padding: 10px; line-height: 1.5 }
+    .filter:hover, .filter[aria-pressed=false]:focus-visible { background: #edece1 }
+    .filter[aria-pressed=true] { background: var(--green); color: white }
+    .count { min-width: 24px; padding-inline: 5px; font-weight: 600; font-size: 13px; border-radius: 12px; background: #e3e9dd; color: var(--green); text-align: center; line-height: 1.7 }
+    .filter[aria-pressed=true] .count { background: #ffffff24; color: white }
+    .mobile { display: none }
+    .branch { padding: 0 0 42px; overflow-wrap: anywhere }
+    .heading { gap: 12px; margin-bottom: 6px }
+    .heading h2 { font-size: 31px; letter-spacing: -.02em }
+    .heading h2 a { text-decoration: none }
+    .heading h2 a:hover { text-decoration: underline }
+    .route { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 14px; color: var(--muted); margin-bottom: 16px }
+    .route span { display: inline-flex; gap: 6px; align-items: baseline }
+    .route b { font-weight: 500; font-size: 12px; color: var(--ochre) }
+    .route i { color: #818971; font-style: normal }
+    .entries { border-block: 1px solid #bfc9b8; background: #fffef880 }
+    .entry { gap: 12px; padding: 16px 16px 18px; align-items: flex-start }
+    .entry + .entry { border-top: 1px solid var(--line) }
+    .entry h3 { font-size: 22px }
+    .entry h3 a { text-decoration: none }
+    .entry h3 a:hover { text-decoration: underline }
+    .related { margin-top: 7px; font-size: 14px; line-height: 1.65 }
+    .related span { margin-right: 8px; color: var(--muted); font-size: 13px }
+    .kids { padding-left: 12px; border-left: 2px solid #c1ceb8 }
+    .graph { width: max-content; border: 1px solid #ccd5c7; padding: 7px 11px; font-size: 13px; border-radius: 6px; gap: 7px; text-decoration: none; white-space: nowrap }
+    .graph:hover { border-color: currentColor; background: #f7f1e6 }
+    .empty { padding: 24px 0 32px; color: var(--muted) }
+    .empty h2 { color: var(--green); margin-bottom: 10px }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 20px 0 40px }
+    [hidden] { display: none !important }
+    @media (max-width: 900px) {
+      .intro { align-items: flex-start; flex-direction: column; gap: 18px; padding-block: 28px 24px }
+      .total strong { display: inline; font-size: 26px; margin-right: 6px; vertical-align: middle }
+      .totals { gap: 16px }
+      .total + .total { padding-left: 16px }
+      .tools { flex-wrap: wrap; gap: 12px }
+      .mobile { display: block; flex: 1; min-width: 0 }
+      .search { flex: 1.3; min-width: 0; max-width: none }
+      #status { flex-basis: 62% }
+      aside { display: none }
+      .layout { display: block; padding: 22px 0 }
+      .branch { padding-bottom: 34px }
+    }
+    @media (max-width: 600px) {
+      .bar { flex-direction: column; align-items: flex-start; padding-top: 16px; gap: 6px }
+      .brand { font-size: 20px }
+      .brand svg { width: 34px; height: 34px }
+      nav { gap: 24px }
+      h1 { font-size: clamp(33px, 8.7vw, 45px) }
+      .intro p { font-size: 15px }
+      .total { font-size: 13px }
+      .search, .mobile { flex: 1 1 100% }
+      .tools { padding: 14px 0; gap: 10px }
+      .heading h2 { font-size: 27px }
+      .entry { padding: 14px 6px }
+      .entry h3 { font-size: 21px }
+      .route { font-size: 13px }
+      .graph { min-height: 40px; padding: 7px 9px; gap: 5px }
+      .related span { display: block }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar frame">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+          <circle cx="22" cy="22" r="20.5"/>
+          <path d="M22 36V16m0 10L12 16m10 10 10-10M16 36h12M9 24q3 9 13 7-4-8-13-7ZM35 24q-3 9-13 7 4-8 13-7ZM22 18q-6-6 0-12 6 6 0 12ZM18 22q0-9-9-10 0 9 9 10ZM26 22q0-9 9-10 0 9-9 10Z"/>
+        </svg>
+        Ruff Family Archive
+      </a>
+      <nav aria-label="Family archive">
+        <a href="cousins.html" aria-current="page">Cousins</a>
+        <a href="index.html#patrick">Family tree</a>
+        <a href="graph.html#patrick">Graph</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame">
+    <div class="intro">
+      <div>
+        <h1>Patrick’s first cousins</h1>
+        <p>Follow a branch through Patrick’s aunts and uncles. Select any name to open the tree.</p>
+      </div>
+      <div class="totals" id="totals"></div>
+    </div>
+
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+        <input type="search" id="search" placeholder="Search names in these families" autocomplete="off" aria-label="Search cousins, parents, spouses and children" disabled>
+      </label>
+      <div class="mobile">
+        <select id="choose" aria-label="Choose a family branch" disabled></select>
+      </div>
+      <p id="status" role="status">Loading family records…</p>
+      <button id="reset" type="button" hidden>Clear filters</button>
+    </div>
+    <noscript>Enable JavaScript to explore the family tree.</noscript>
+    <div class="layout">
+      <aside aria-label="Filter by aunt or uncle" hidden>
+        <h2 class="label">Family branches</h2>
+        <div id="branches"></div>
+      </aside>
+      <div id="results"></div>
+    </div>
+    <footer>First cousins share a grandparent with Patrick. Their children are his first cousins once removed. This directory shows relationships recorded in the family tree.</footer>
+  </main>
+
+  <script>
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const search = byId('search');
+    const choose = byId('choose');
+    const reset = byId('reset');
+    const results = byId('results');
+    const people = new Map();
+    const parents = ['joe_sr', 'debbie'];
+    const branches = [];
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    function personName(id) {
+      return people.get(id).name;
+    }
+
+    function related(id, field) {
+      const ids = people.get(id)?.[field] || [];
+      return [...new Set(ids)].filter(other => other !== id && people.has(other));
+    }
+
+    function spouses(id) {
+      const record = people.get(id);
+      const ids = [record.spouseId, ...(record.additionalSpouseIds || [])];
+      return [...new Set(ids)].filter(other => other !== id && people.has(other));
+    }
+
+    function siblings(id) {
+      const ids = new Set(related(id, 'siblingIds'));
+      for (const parent of related(id, 'parentIds')) {
+        for (const child of related(parent, 'childrenIds')) ids.add(child);
+      }
+      ids.delete(id);
+      return ids;
+    }
+
+    function alphabetical(a, b) {
+      return personName(a).localeCompare(personName(b), 'en');
+    }
+
+    function buildBranches() {
+      const excluded = new Set(['patrick', ...siblings('patrick'), ...parents]);
+      for (const parent of parents) {
+        for (const relative of [...siblings(parent)].sort(alphabetical)) {
+          if (excluded.has(relative)) continue;
+          const cousins = related(relative, 'childrenIds').filter(id => !excluded.has(id)).sort(alphabetical);
+          branches.push({parent, relative, cousins, key: parent + '/' + relative});
+        }
+      }
+    }
+
+    function cousinCount(groups) {
+      return new Set(groups.flatMap(branch => branch.cousins)).size;
+    }
+
+    function total(value, unit) {
+      const box = el('div', 'total');
+      box.append(el('strong', '', value), ' ' + unit);
+      byId('totals').append(box);
+    }
+
+    function addFilter(key, label, count, group) {
+      const button = el('button', 'filter');
+      button.type = 'button';
+      button.dataset.branch = key;
+      button.append(el('span', '', label), el('span', 'count', count));
+      button.addEventListener('click', () => {
+        choose.value = key;
+        render();
+      });
+      byId('branches').append(button);
+      group.append(new Option(label + ' (' + count + ')', key));
+    }
+
+    function setupFilters() {
+      const count = cousinCount(branches);
+      const children = new Set(branches.flatMap(branch =>
+        branch.cousins.flatMap(id => related(id, 'childrenIds'))));
+      total(count, count === 1 ? 'first cousin' : 'first cousins');
+      total(children.size, children.size === 1 ? 'child' : 'children');
+      addFilter('', 'All branches', count, choose);
+      for (const parent of parents) {
+        const label = 'Through ' + personName(parent);
+        byId('branches').append(el('p', 'family', label));
+        const group = el('optgroup');
+        group.label = label;
+        choose.append(group);
+        for (const branch of branches.filter(b => b.parent === parent)) {
+          addFilter(branch.key, personName(branch.relative), branch.cousins.length, group);
+        }
+      }
+      document.querySelector('aside').hidden = false;
+      search.disabled = choose.disabled = false;
+    }
+
+    function link(id) {
+      const anchor = el('a', '', personName(id));
+      anchor.href = 'index.html#' + encodeURIComponent(id);
+      return anchor;
+    }
+
+    function graphLink(id) {
+      const anchor = el('a', 'graph');
+      anchor.href = 'graph.html#' + encodeURIComponent(id);
+      anchor.setAttribute('aria-label', 'Open ' + personName(id) + ' in the graph');
+      anchor.innerHTML = '<svg aria-hidden="true" width="15" height="15" viewBox="0 0 18 18" stroke="currentColor" fill="none" stroke-width="1.6"><circle cx="4" cy="9" r="2.5"/><circle cx="14" cy="4" r="2.5"/><circle cx="14" cy="14" r="2.5"/><path d="M6 8 12 5M6 10l6 3"/></svg>Graph';
+      return anchor;
+    }
+
+    function route(parent, relative) {
+      const path = el('p', 'route');
+      path.append(link('patrick'));
+      for (const [id, role] of [[parent, 'Parent'], [relative, 'Parent’s sibling']]) {
+        const step = el('span');
+        const arrow = el('i', '', '→');
+        arrow.setAttribute('aria-hidden', 'true');
+        step.append(arrow, el('b', '', role), link(id));
+        path.append(step);
+      }
+      return path;
+    }
+
+    function relativesLine(ids, single, multiple, className = '') {
+      const line = el('p', 'related ' + className);
+      line.append(el('span', '', ids.length === 1 ? single : multiple));
+      ids.forEach((id, index) => {
+        if (index) line.append(', ');
+        line.append(link(id));
+      });
+      return line;
+    }
+
+    function member(id) {
+      const row = el('li', 'entry');
+      const info = el('div');
+      const heading = el('h3');
+      heading.append(link(id));
+      info.append(heading);
+      const partners = spouses(id);
+      if (partners.length) info.append(relativesLine(partners, 'Spouse', 'Spouses'));
+      const kids = related(id, 'childrenIds').sort(alphabetical);
+      if (kids.length) info.append(relativesLine(kids, 'Child', 'Children', 'kids'));
+      row.append(info, graphLink(id));
+      return row;
+    }
+
+    function normalize(value) {
+      return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    }
+
+    function matches(term, branch, id) {
+      if (!term) return true;
+      const ids = [branch.parent, branch.relative, id, ...spouses(id), ...related(id, 'childrenIds')];
+      return ids.some(key => {
+        const record = people.get(key);
+        if (!record) return false;
+        const fields = [record.name, record.maidenName, ...(Array.isArray(record.aliases) ? record.aliases : [])];
+        return fields.some(field => {
+          if (typeof field !== 'string') return false;
+          const clean = normalize(field);
+          return term.split(' ').every(word => clean.includes(word));
+        });
+      });
+    }
+
+    function render() {
+      const term = normalize(search.value);
+      const key = choose.value;
+      for (const button of document.querySelectorAll('.filter')) {
+        button.setAttribute('aria-pressed', String(button.dataset.branch === key));
+      }
+      reset.hidden = !search.value && !key;
+      const matchesByBranch = branches.filter(b => !key || b.key === key)
+        .map(b => ({...b, cousins: b.cousins.filter(id => matches(term, b, id))}));
+      const count = cousinCount(matchesByBranch);
+      byId('status').textContent = 'Showing ' + count + ' of ' + cousinCount(branches) + ' first cousins';
+      results.replaceChildren();
+      for (const branch of matchesByBranch) {
+        if (!branch.cousins.length && (!key || term)) continue;
+        const group = el('section', 'branch');
+        const top = el('div', 'heading');
+        const heading = el('h2');
+        heading.append(link(branch.relative));
+        top.append(heading, el('span', 'count', branch.cousins.length));
+        group.append(top, route(branch.parent, branch.relative));
+        if (branch.cousins.length) {
+          const list = el('ul', 'entries');
+          for (const id of branch.cousins) list.append(member(id));
+          group.append(list);
+        } else {
+          group.append(el('p', 'empty', 'No children are recorded for this branch yet.'), graphLink(branch.relative));
+        }
+        results.append(group);
+      }
+      if (!results.childElementCount) {
+        const empty = el('div', 'empty');
+        empty.append(el('h2', '', 'No matching cousins'), el('p', '', 'Try a shorter name or choose another family branch.'));
+        results.append(empty);
+      }
+    }
+
+    async function load() {
+      try {
+        const response = await fetch('family_tree.json');
+        if (!response.ok) throw new Error('Family data unavailable');
+        const data = await response.json();
+        for (const [id, person] of Object.entries(data.family.people)) {
+          if (person && typeof person.name === 'string' && person.name.trim()) people.set(id, person);
+        }
+        if (!['patrick', ...parents].every(id => people.has(id))) throw new Error('Missing family members');
+        buildBranches();
+        setupFilters();
+        render();
+      } catch (error) {
+        byId('status').textContent = 'Could not load the family tree.';
+        const message = location.protocol === 'file:'
+          ? 'Open the family archive through a web server to read the family records.'
+          : 'Check that family_tree.json is available, then reload this page.';
+        results.replaceChildren(el('p', 'empty', message));
+        console.error(error);
+      }
+    }
+    search.addEventListener('input', render);
+    choose.addEventListener('change', render);
+    reset.addEventListener('click', () => {
+      search.value = choose.value = '';
+      render();
+      search.focus();
+    });
+    load();
+  </script>
+</body>
+</html>
