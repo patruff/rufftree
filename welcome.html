@@ -25,6 +25,9 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 @media(max-width:790px){.bar{flex-direction:column;align-items:start;padding-top:15px;gap:5px}.brand svg{width:34px;height:34px}nav{gap:22px}.hero{grid-template-columns:1fr;position:relative;padding-top:0}.landscape{grid-row:1;margin:5px auto -10px;width:min(76vw,310px)}.greeting{text-align:center;padding:6px 0 11px}.eyebrow{display:none}.intro,#message{margin-inline:auto}.actions{justify-content:center;margin-top:19px}h1{margin:8px 0 15px;font-size:clamp(30px,7.85vw,46px)}.prompts{grid-template-columns:1fr;gap:9px;margin:16px 0}.prompt{padding:12px 14px;font-size:19px;gap:14px}.panel{padding:22px 0}footer{align-items:start;flex-direction:column;gap:8px}#conversation{padding:14px}.answer{font-size:19px}.heading a{font-size:13px}}
 @media(max-width:420px){nav{gap:15px;font-size:13px}.landscape{width:64vw}.intro{font-size:15px}.actions{gap:13px}.talk{font-size:15px;padding:12px 15px}.listen{font-size:13px}.heading a{display:none}.ask{padding-left:14px}.ask>svg{display:none}.control{font-size:13px}.brand{font-size:21px}.micstate strong{width:80%}}
 @media(min-width:791px){h1{font-size:clamp(33px,3.86vw,53px);text-wrap:balance} h1 em{font-size:1.14em;display:inline-block;margin-top:5px}}
+#sources{margin-top:14px;padding-top:11px;border-top:1px solid #cbd5c4;line-height:1.5;font-size:14px;overflow-wrap:anywhere}
+#sources summary{cursor:pointer;font-weight:600;color:var(--green)}
+#sources article{max-width:78ch;margin:16px 0 4px}#sources p{margin:4px 0}#sources small{color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -58,6 +61,7 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <div class="micstate"><span class="pulse"></span><strong role="status" id="status">Connecting…</strong>
 <button class="control" id="mute" hidden>Mute mic</button><button class="control" id="stop">End session</button></div>
 <p class="last" id="last"></p><p class="answer" id="answer" aria-live="off"></p>
+<details id="sources" hidden></details>
 <button class="more" id="read" hidden>Read aloud</button>
 </div>
 <div class="heading"><h2>Ask about the family</h2><a href="index.html#patrick">Explore the tree →</a></div>
@@ -71,10 +75,10 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <input aria-label="Ask your own question" id="question" placeholder="Or type your own question…" maxlength="500" autocomplete="off" required>
 <button aria-label="Ask question" type="submit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M3 10l7-7 7 7"/></svg></button>
 </form>
-<p class="fine">Our AI guide uses OpenAI. Only “Start talking” turns on your microphone. Questions and live audio go to OpenAI. Please leave out sensitive details.</p>
+<p class="fine">Only “Start talking” turns on your microphone. OpenAI processes your questions, live audio and matching passages. Google File Search receives search terms. Please leave out sensitive details.</p>
 </section>
 </main>
-<footer class="frame"><p>The guide draws on the family tree, published notices and family stories. Some details are still uncertain. Check the records before relying on an answer.</p><a href="cousins.html">Meet the cousins →</a></footer>
+<footer class="frame"><p>The guide searches family stories, letters and journals alongside the tree and published notices. Some details are still uncertain. Check the records before relying on an answer.</p><a href="cousins.html">Meet the cousins →</a></footer>
 <audio id="speaker" autoplay playsinline></audio>
 <script src="voice.js" defer></script>
 </body></html>

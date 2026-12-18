@@ -14,6 +14,7 @@ on:
       - vis-LICENSE.txt
       - validate_tree.py
       - test_site.py
+      - test_voice.js
       - build_site.py
       - .github/workflows/publish-family.yml
   workflow_dispatch:
@@ -33,6 +34,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest test_site
+      - run: node --test test_voice.js
       - run: python3 build_site.py
       - uses: aws-actions/configure-aws-credentials@61815dcd50bd041e203e49132bacad1fd04d2708 # v5
         with:

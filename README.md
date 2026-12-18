@@ -17,6 +17,7 @@ Run these checks in this checkout with Python 3.9 or later.
 ```sh
 python3 validate_tree.py --cousins
 python3 -m unittest test_site
+node --test test_voice.js
 python3 build_site.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
@@ -25,9 +26,11 @@ Open [the local website](http://127.0.0.1:8000/). Review the change to every nam
 
 ## Website and voice
 
-The [family site](https://patgpt.us/) and [original address](https://family.patgpt.us/) use the same AWS distribution. Both require a shared HTTPS login checked on every request. [GitHub Pages](https://patruff.github.io/rufftree/) directs visitors to the sign-in page. **The public Git repository and its history are still readable.** This is a casual family login. Keep personal documents, health records, API keys and passwords out of this project.
+The [family site](https://patgpt.us/) and [original address](https://family.patgpt.us/) use the same AWS distribution. Both require a shared HTTPS login checked on every request. The www address redirects browser visits to the same path on patgpt.us. [GitHub Pages](https://patruff.github.io/rufftree/) directs visitors to the sign-in page. **The public Git repository and its history are still readable.** This is a casual family login. Keep personal documents, health records, API keys and passwords out of this project.
 
-Play greeting uses speech synthesis on the device. A suggested question or the text field can start a voice reply without requesting microphone access. Start talking explicitly requests the microphone. Mute pauses its audio and End session stops the tracks and closes the WebRTC connection. A browser session ends after three minutes. WebRTC carries audio directly to OpenAI. The server authenticates the initial offer and returns an SDP answer. It uses the same public relationships as the website and a small set of reviewed stories. An archive excerpt is available for the three suggestions if the service is unavailable.
+Play greeting uses speech synthesis on the device. A suggested question or the text field can start a voice reply without requesting microphone access. Start talking explicitly requests the microphone. Mute pauses its audio and End session stops the tracks and closes the WebRTC connection. A browser session ends after three minutes. WebRTC carries audio directly to OpenAI. The server authenticates the initial offer and returns an SDP answer. The guide uses a read-only MCP tool to search before answering. Expand **Archive matches** below an answer to see the relevant passages and sources. The three suggested questions have local fallback answers if the voice service is unavailable.
+
+The browser connects OpenAI Realtime function calls to the authenticated MCP route on this site. Google File Search receives search terms. The server combines matching documents with a separate index of reviewed passages and family contributions published by the private records repository. The shared site can show these passages. Personal archives, credentials and the search index stay out of this public build. To contribute a story, use the [shared stories folder](https://github.com/patruff/rufftree-records/tree/main/records/shared) if you have access.
 
 ## Publishing
 
