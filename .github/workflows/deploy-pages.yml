@@ -1,18 +1,8 @@
-name: Publish the same six files on GitHub Pages
+name: Direct GitHub Pages visitors to the family sign-in
 on:
   push:
     branches: [main]
-    paths:
-      - index.html
-      - graph.html
-      - cousins.html
-      - family_tree.json
-      - vis-network.min.js
-      - vis-LICENSE.txt
-      - validate_tree.py
-      - test_site.py
-      - build_site.py
-      - .github/workflows/deploy-pages.yml
+    paths: [.github/workflows/deploy-pages.yml, pages-redirect.html]
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,8 +22,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
-      - run: python3 -m unittest test_site
-      - run: python3 build_site.py
+      - run: mkdir dist && cp pages-redirect.html dist/index.html && cp pages-redirect.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

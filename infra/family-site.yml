@@ -7,7 +7,63 @@ Parameters:
     Type: String
     Default: family.patgpt.us
     AllowedValues: [family.patgpt.us]
+  LoginDigest:
+    Type: String
+    NoEcho: true
+    AllowedPattern: '[0-9a-f]{64}'
+  VoiceOrigin:
+    Type: String
+    AllowedPattern: '[a-z0-9]+\.lambda-url\.us-east-1\.on\.aws'
 Resources:
+  WebCertificate:
+    Type: AWS::CertificateManager::Certificate
+    Properties:
+      DomainName: patgpt.us
+      SubjectAlternativeNames: [!Ref Host]
+      ValidationMethod: DNS
+      DomainValidationOptions:
+        - DomainName: patgpt.us
+          HostedZoneId: !Ref Zone
+        - DomainName: !Ref Host
+          HostedZoneId: !Ref Zone
+  FamilyGate:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub '${AWS::StackName}-login'
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Check the family login before every cache lookup
+        Runtime: cloudfront-js-2.0
+      FunctionCode: !Sub |
+        var crypto = require('crypto');
+        function handler(event) {
+          var req = event.request;
+          var host = req.headers.host.value;
+          if (host !== 'patgpt.us' && host !== '${Host}') {
+            return {statusCode:403, statusDescription:'Forbidden'};
+          }
+          var auth = req.headers.authorization;
+          var h = crypto.createHash('sha256');
+          h.update(auth ? auth.value : '');
+          if (h.digest('hex') !== '${LoginDigest}') {
+            return {statusCode:401, statusDescription:'Unauthorized', headers:{
+              'www-authenticate':{value:'Basic realm="Ruff Family Archive", charset="UTF-8"'},
+              'cache-control':{value:'private, no-store'}
+            }};
+          }
+          delete req.headers.authorization;
+          req.cookies = {};
+          req.querystring = {};
+          return req;
+        }
+  VoiceAccess:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub '${AWS::StackName}-voice'
+        OriginAccessControlOriginType: lambda
+        SigningBehavior: always
+        SigningProtocol: sigv4
   Certificate:
     Type: AWS::CertificateManager::Certificate
     Properties:
@@ -49,6 +105,12 @@ Resources:
             - Header: X-Robots-Tag
               Value: noindex, nofollow, noarchive
               Override: true
+            - Header: Cache-Control
+              Value: private, no-store
+              Override: true
+            - Header: Permissions-Policy
+              Value: 'microphone=(self), camera=(), geolocation=()'
+              Override: true
         SecurityHeadersConfig:
           ContentTypeOptions: {Override: true}
           FrameOptions: {FrameOption: DENY, Override: true}
@@ -58,18 +120,35 @@ Resources:
     Type: AWS::CloudFront::Distribution
     Properties:
       DistributionConfig:
-        Aliases: [!Ref Host]
+        Aliases: [!Ref Host, patgpt.us]
         Comment: Ruff family tree
         Enabled: true
         IPV6Enabled: true
         HttpVersion: http2and3
         PriceClass: PriceClass_100
-        DefaultRootObject: index.html
+        DefaultRootObject: welcome.html
         Origins:
           - Id: Site
             DomainName: !GetAtt Site.RegionalDomainName
             OriginAccessControlId: !Ref Access
             S3OriginConfig: {OriginAccessIdentity: ''}
+          - Id: Voice
+            DomainName: !Ref VoiceOrigin
+            OriginAccessControlId: !Ref VoiceAccess
+            CustomOriginConfig:
+              OriginProtocolPolicy: https-only
+              OriginSSLProtocols: [TLSv1.2]
+        CacheBehaviors:
+          - PathPattern: '/api/*'
+            TargetOriginId: Voice
+            ViewerProtocolPolicy: https-only
+            AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac # AllViewerExceptHostHeader for Lambda URLs
+            ResponseHeadersPolicyId: !Ref Headers
+            FunctionAssociations:
+              - EventType: viewer-request
+                FunctionARN: !GetAtt FamilyGate.FunctionARN
         DefaultCacheBehavior:
           TargetOriginId: Site
           ViewerProtocolPolicy: redirect-to-https
@@ -77,8 +156,11 @@ Resources:
           Compress: true
           CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
           ResponseHeadersPolicyId: !Ref Headers
+          FunctionAssociations:
+            - EventType: viewer-request
+              FunctionARN: !GetAtt FamilyGate.FunctionARN
         ViewerCertificate:
-          AcmCertificateArn: !Ref Certificate
+          AcmCertificateArn: !Ref WebCertificate
           SslSupportMethod: sni-only
           MinimumProtocolVersion: TLSv1.2_2021
   ReadOnlyOrigin:
@@ -101,6 +183,16 @@ Resources:
     Properties:
       HostedZoneId: !Ref Zone
       RecordSets:
+        - Name: patgpt.us
+          Type: A
+          AliasTarget:
+            HostedZoneId: Z2FDTNDATAQYW2
+            DNSName: !GetAtt CDN.DomainName
+        - Name: patgpt.us
+          Type: AAAA
+          AliasTarget:
+            HostedZoneId: Z2FDTNDATAQYW2
+            DNSName: !GetAtt CDN.DomainName
         - Name: !Ref Host
           Type: A
           AliasTarget:
@@ -112,6 +204,7 @@ Resources:
             HostedZoneId: Z2FDTNDATAQYW2
             DNSName: !GetAtt CDN.DomainName
 Outputs:
+  Home: {Value: 'https://patgpt.us/'}
   Bucket: {Value: !Ref Site}
   Distribution: {Value: !Ref CDN}
   URL: {Value: !Sub 'https://${Host}/'}

@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
     paths:
+      - welcome.html
+      - heritage.svg
+      - voice.js
       - index.html
       - graph.html
       - cousins.html
@@ -42,6 +45,6 @@ jobs:
           BUCKET: ${{ vars.RUFFTREE_BUCKET }}
         run: |
           set -euo pipefail
-          for file in family_tree.json vis-network.min.js vis-LICENSE.txt graph.html cousins.html index.html; do
-            aws s3 cp "dist/$file" "s3://$BUCKET/$file" --cache-control 'public, max-age=60, must-revalidate' --only-show-errors
+          for file in family_tree.json vis-network.min.js vis-LICENSE.txt graph.html cousins.html index.html heritage.svg voice.js welcome.html; do
+            aws s3 cp "dist/$file" "s3://$BUCKET/$file" --cache-control 'private, no-store' --only-show-errors
           done

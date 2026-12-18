@@ -31,6 +31,9 @@ Resources:
                   - !Sub 'arn:aws:s3:::${Bucket}/graph.html'
                   - !Sub 'arn:aws:s3:::${Bucket}/cousins.html'
                   - !Sub 'arn:aws:s3:::${Bucket}/index.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/welcome.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/voice.js'
+                  - !Sub 'arn:aws:s3:::${Bucket}/heritage.svg'
                   - !Sub 'arn:aws:s3:::${Bucket}/vis-network.min.js'
                   - !Sub 'arn:aws:s3:::${Bucket}/vis-LICENSE.txt'
 Outputs:

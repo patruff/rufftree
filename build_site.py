@@ -1,4 +1,4 @@
-"""Validate the public tree and create an exact six-file site with no private inputs."""
+"""Validate the public tree and create an exact nine-file site with no private inputs."""
 import argparse
 import json
 import re
@@ -7,7 +7,7 @@ from pathlib import Path
 from validate_tree import unique_keys, validate
 
 ROOT = Path(__file__).resolve().parent
-ASSETS = ('family_tree.json','vis-network.min.js','vis-LICENSE.txt','graph.html','cousins.html','index.html')
+ASSETS = ('welcome.html','voice.js','heritage.svg','family_tree.json','vis-network.min.js','vis-LICENSE.txt','graph.html','cousins.html','index.html')
 PUBLIC = {'id','name','spouseId','additionalSpouseIds','childrenIds','parentIds','siblingIds','grandparentIds','grandchildIds'}
 
 def check(data):

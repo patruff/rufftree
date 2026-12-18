@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20width%3D%2244%22%20height%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%23163f36%22%20stroke-width%3D%221.55%22%20stroke-linecap%3D%22round%22%20aria-hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2220.5%22/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M22%2036V16m0%2010L12%2016m10%2010%2010-10M16%2036h12M9%2024q3%209%2013%207-4-8-13-7ZM35%2024q-3%209-13%207%204-8%2013-7ZM22%2018q-6-6%200-12%206%206%200%2012ZM18%2022q0-9-9-10%200%209%209%2010ZM26%2022q0-9%209-10%200%209-9%2010Z%22/%3E%0A%20%20%20%20%20%20%20%20%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153f36">
+<title>Welcome | Ruff Family Archive</title>
+<style>
+:root{--green:#153f36;--paper:#faf8f0;--ink:#173f35;--muted:#50655d;--line:#d1d8c9;--gold:#925723;--accent:#f3d49c;--book:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body,h1,h2,p,button{margin:0}body{color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,sans-serif}a,button,input{color:inherit;font:inherit}button,a,input{touch-action:manipulation}button{cursor:pointer;background:none;border:none;padding:0}button:disabled{opacity:.6;cursor:wait}a{text-underline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c08739;outline-offset:4px}[hidden]{display:none!important}
+svg{flex-shrink:0;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round;width:23px;height:23px}
+.frame{width:min(1152px,91%);margin:auto}header{background:var(--green);color:#fffcf2}.bar,.brand,nav,.actions,.listen,.ask,.talk,.heading,footer,.control,.micstate{display:flex;align-items:center}
+.bar,footer,.heading{justify-content:space-between}.bar{min-height:82px;gap:18px}.brand{font:23px var(--book);gap:12px;text-decoration:none}.brand svg{color:#d8bc84;width:44px;height:44px}nav{gap:28px;font-size:14px;font-weight:500}nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}nav [aria-current]{border-color:#dec08c;color:#ffe1a7}header a:hover{color:#ffe1a7}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:8px;padding:32px 0 25px}.greeting{padding:23px 0 26px;position:relative;z-index:1}.landscape{width:105%;margin-left:-5%;height:auto;display:block}
+.eyebrow{letter-spacing:.17em;text-transform:uppercase;font-weight:700;font-size:11px;color:var(--gold);display:flex;gap:12px;align-items:center}.eyebrow:before{content:"";width:30px;border-top:1.5px solid #b67b38}
+h1,h2{font-family:var(--book);font-weight:400;line-height:1.1}h1{font-size:clamp(40px,4.45vw,67px);letter-spacing:-.044em;margin:14px 0 21px}h1 em{color:var(--gold)}.intro{max-width:44ch;color:var(--muted);font-size:17px;line-height:1.6}
+.actions{margin:24px 0 0;gap:22px;flex-wrap:wrap}.talk{background:var(--green);color:white;padding:15px 23px;gap:9px;border-radius:50px;font-size:16px;font-weight:600;box-shadow:0 3px 0 #0b211b17}.talk svg{color:var(--accent)}.talk:hover,.ask button:hover{background:#225b4c}.talk.on{background:#863e2c}.listen,.control{font-size:14px;gap:7px;font-weight:600}.listen:hover,.control:hover{color:var(--gold)}.listen svg,.control svg{width:19px;height:19px}
+#message{font-size:14px;color:#70401d;margin-top:12px;max-width:58ch}.panel{padding:25px 0 34px;border-top:1px solid #b8c6b8}
+h2{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.025em}.heading a{color:var(--muted);font-weight:500;font-size:14px;text-decoration-color:#99ae99}
+.prompts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:19px 0}.prompt{border-radius:14px;border:1px solid var(--line);background:#fffdf7;display:grid;grid-template-columns:auto 1fr auto;gap:15px;align-items:center;padding:21px 19px;text-align:left;line-height:1.26;font-size:clamp(18px,1.6vw,23px);font-family:var(--book);transition:background .18s,border-color .18s}.prompt:hover{border-color:#79917d;background:#f7f3e6}.prompt>svg:first-child{width:45px;height:45px;border-radius:50%;padding:10px;color:#805126;background:#f4e7ce}.prompt:nth-child(2)>svg:first-child{background:#e3eddf;color:#356246}.prompt:nth-child(3)>svg:first-child{background:#f6e3d6;color:#934c3e}.arr{width:18px;color:#7a826e}.ask{padding:7px 8px 7px 20px;gap:12px;border-radius:30px;border:1px solid #a7baab;background:#fffef9;min-height:56px}.ask:focus-within{outline:2px solid #3c7259;outline-offset:1px}.ask input{outline:0;flex:1;min-width:0;border:none;background:transparent}.ask input::placeholder{color:#697871}.ask button{display:grid;place-items:center;border-radius:50%;background:var(--green);color:white;width:42px;height:42px}.ask svg{width:20px}
+#conversation{background:#eff1e4;padding:19px 23px;border-radius:14px;margin-bottom:20px;border:1px solid #d0dbc7}.micstate{gap:10px;flex-wrap:wrap}.pulse{background:#357357;width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 4px #448a6226}.micstate strong{margin-right:auto;font-size:14px}.control{border:1px solid #afbcab;border-radius:30px;padding:7px 14px}.last{margin-top:16px;color:var(--muted);font-size:15px}.answer{font-family:var(--book);font-size:21px;line-height:1.5;margin-top:8px;overflow-wrap:anywhere}.answer:empty,.last:empty{display:none}#last{overflow-wrap:anywhere}
+footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}footer p{max-width:84ch}footer a{white-space:nowrap}.fine{color:var(--muted);font-size:13px;margin:13px 0 0}.more{font-size:14px;text-decoration:underline;text-underline-offset:4px;margin-top:10px}
+@media(max-width:970px){.prompt{gap:10px;padding:16px 13px}.prompt>svg:first-child{width:34px;height:34px;padding:6px}.actions{gap:16px}.talk{padding:13px 18px}.intro{font-size:16px}.hero{padding:20px 0}}
+@media(max-width:790px){.bar{flex-direction:column;align-items:start;padding-top:15px;gap:5px}.brand svg{width:34px;height:34px}nav{gap:22px}.hero{grid-template-columns:1fr;position:relative;padding-top:0}.landscape{grid-row:1;margin:5px auto -10px;width:min(76vw,310px)}.greeting{text-align:center;padding:6px 0 11px}.eyebrow{display:none}.intro,#message{margin-inline:auto}.actions{justify-content:center;margin-top:19px}h1{margin:8px 0 15px;font-size:clamp(30px,7.85vw,46px)}.prompts{grid-template-columns:1fr;gap:9px;margin:16px 0}.prompt{padding:12px 14px;font-size:19px;gap:14px}.panel{padding:22px 0}footer{align-items:start;flex-direction:column;gap:8px}#conversation{padding:14px}.answer{font-size:19px}.heading a{font-size:13px}}
+@media(max-width:420px){nav{gap:15px;font-size:13px}.landscape{width:64vw}.intro{font-size:15px}.actions{gap:13px}.talk{font-size:15px;padding:12px 15px}.listen{font-size:13px}.heading a{display:none}.ask{padding-left:14px}.ask>svg{display:none}.control{font-size:13px}.brand{font-size:21px}.micstate strong{width:80%}}
+@media(min-width:791px){h1{font-size:clamp(33px,3.86vw,53px);text-wrap:balance} h1 em{font-size:1.14em;display:inline-block;margin-top:5px}}
+</style>
+</head>
+<body>
+<header><div class="bar frame">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+          <circle cx="22" cy="22" r="20.5"/>
+          <path d="M22 36V16m0 10L12 16m10 10 10-10M16 36h12M9 24q3 9 13 7-4-8-13-7ZM35 24q-3 9-13 7 4-8 13-7ZM22 18q-6-6 0-12 6 6 0 12ZM18 22q0-9-9-10 0 9 9 10ZM26 22q0-9 9-10 0 9-9 10Z"/>
+        </svg>
+        Ruff Family Archive
+      </a>
+
+<nav aria-label="Family archive">
+<a href="/" aria-current="page">Welcome</a><a href="cousins.html">Cousins</a><a href="index.html#patrick">Family tree</a><a href="graph.html#patrick">Graph</a>
+</nav></div></header>
+<main class="frame">
+<section class="hero">
+<div class="greeting">
+<p class="eyebrow">The Ruff family collection</p>
+<h1>Hello, Ruff family member.<br><em>This is our family.</em></h1>
+<p class="intro">Ask about a favorite uncle, follow a branch back to Germany, or hear a story from the Delaware beaches.</p>
+<div class="actions">
+<button id="talk" class="talk" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg><span>Start talking</span></button>
+<button id="greet" class="listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>Play greeting</span></button>
+</div><p id="message" role="status" hidden></p>
+</div>
+<img class="landscape" src="heritage.svg" width="520" height="330" alt="An old oak overlooking a farmhouse and winding river">
+</section>
+<section class="panel" aria-label="Family questions">
+<div id="conversation" hidden>
+<div class="micstate"><span class="pulse"></span><strong role="status" id="status">Connecting…</strong>
+<button class="control" id="mute" hidden>Mute mic</button><button class="control" id="stop">End session</button></div>
+<p class="last" id="last"></p><p class="answer" id="answer" aria-live="off"></p>
+<button class="more" id="read" hidden>Read aloud</button>
+</div>
+<div class="heading"><h2>Ask about the family</h2><a href="index.html#patrick">Explore the tree →</a></div>
+<div class="prompts">
+<button class="prompt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1zm0 0v14M5 9l4 1M5 13l4 1"/></svg><span>Tell me a funny Ruff family story</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
+<button class="prompt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V4m0 12q0-8-10-8 1 9 10 8Zm0 2q1-9 10-9-1 9-10 9ZM12 9q-7-5 0-8 6 4 0 8Z"/></svg><span>How far back does our family go?</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
+<button class="prompt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3 12C-3 4 7-1 12 6c5-7 15-2 9 6ZM4 12h5l2-4 3 8 2-4h4"/></svg><span>What’s a common way that Ruffs die?</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
+</div>
+<form class="ask" id="ask">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 1-2ZM7 9h10M7 13h6"/></svg>
+<input aria-label="Ask your own question" id="question" placeholder="Or type your own question…" maxlength="500" autocomplete="off" required>
+<button aria-label="Ask question" type="submit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M3 10l7-7 7 7"/></svg></button>
+</form>
+<p class="fine">Our AI guide uses OpenAI. Only “Start talking” turns on your microphone. Questions and live audio go to OpenAI. Please leave out sensitive details.</p>
+</section>
+</main>
+<footer class="frame"><p>The guide draws on the family tree, published notices and family stories. Some details are still uncertain. Check the records before relying on an answer.</p><a href="cousins.html">Meet the cousins →</a></footer>
+<audio id="speaker" autoplay playsinline></audio>
+<script src="voice.js" defer></script>
+</body></html>

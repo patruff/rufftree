@@ -363,7 +363,9 @@
         "id": "grandfather_ruff",
         "name": "Eugene Frank Ruff",
         "spouseId": "grandmother_ruff",
-        "parentIds": [],
+        "parentIds": [
+          "marie_becker"
+        ],
         "siblingIds": [],
         "childrenIds": [
           "yogi",
@@ -1694,7 +1696,9 @@
         "spouseId": null,
         "parentIds": [],
         "siblingIds": [],
-        "childrenIds": [],
+        "childrenIds": [
+          "grandfather_ruff"
+        ],
         "grandchildIds": [
           "karen_ruff",
           "ron_ruff"

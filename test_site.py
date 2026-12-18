@@ -44,7 +44,8 @@ class SiteTest(unittest.TestCase):
             self.assertNotIn(child,cousins)
         self.assertIn('rainer_gunther_wolter', self.people['kristina_wolter']['parentIds'])
         self.assertEqual(set(self.people['marie_becker']['grandchildIds']),{'karen_ruff','ron_ruff'})
-        self.assertNotIn('marie_becker',self.people['grandfather_ruff']['parentIds'])
+        self.assertIn('marie_becker',self.people['grandfather_ruff']['parentIds'])
+        self.assertIn('grandfather_ruff', self.people['marie_becker']['childrenIds'])
         self.people['ron_ruff']['grandparentIds']=[]
         self.assertTrue(any('marie_becker' in e for e in validate(self.data)))
 
