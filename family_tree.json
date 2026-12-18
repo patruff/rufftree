@@ -387,7 +387,10 @@
         "id": "grandmother_ruff",
         "name": "Nora McLaughlin Ruff",
         "spouseId": "grandfather_ruff",
-        "parentIds": [],
+        "parentIds": [
+          "martin_mclaughlin",
+          "winifred_mclaughlin"
+        ],
         "siblingIds": [],
         "childrenIds": [
           "yogi",
@@ -1955,6 +1958,26 @@
         "siblingIds": [],
         "childrenIds": [
           "linda_dibiaso"
+        ]
+      },
+      "martin_mclaughlin": {
+        "id": "martin_mclaughlin",
+        "name": "Martin McLaughlin",
+        "spouseId": "winifred_mclaughlin",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "grandmother_ruff"
+        ]
+      },
+      "winifred_mclaughlin": {
+        "id": "winifred_mclaughlin",
+        "name": "Winifred McLaughlin",
+        "spouseId": "martin_mclaughlin",
+        "parentIds": [],
+        "siblingIds": [],
+        "childrenIds": [
+          "grandmother_ruff"
         ]
       }
     }
