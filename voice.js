@@ -463,6 +463,21 @@ function openEditor(type, original = '') {
 byId('share-story').onclick = () => openEditor('story');
 byId('correct-detail').onclick = () => openEditor('correction');
 
+// An archive chapter can offer a starting question. Only the visitor can send it.
+function openIrishLink() {
+  if (window.location?.hash === '#share-irish') {
+    openEditor('story');
+    if (!field('title').value) field('title').placeholder = 'A memory of our Irish family';
+  } else if (window.location?.hash === '#ask-irish') {
+    const input = byId('question');
+    if (!input.value) input.value = 'What do we know about Nora’s family in County Mayo?';
+    input.scrollIntoView({block:'center'});
+    input.focus({preventScroll:true});
+  }
+}
+window.addEventListener('hashchange',openIrishLink);
+openIrishLink();
+
 function currentDraft() {
   const draft = {kind};
   for (const key of fields) draft[key] = field(key).value.trim();

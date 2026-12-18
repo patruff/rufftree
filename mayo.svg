@@ -1,0 +1,1029 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 370" width="1300" height="740" stroke-linecap="round" stroke-linejoin="round">
+<title>Sheep and a whitewashed cottage in the hills of County Mayo</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#faf8f0"/><stop offset="1" stop-color="#f4d18d"/></linearGradient>
+<clipPath id="p"><path d="M9 182Q52 125 74 109T143 51Q226 20 302 30Q499 20 524 68T605 134Q660 218 611 280Q570 339 366 342Q81 345 24 256Z"/></clipPath>
+<g id="bird" fill="#305548"><path d="M0 0q7-1 12 4Q19-3 28-3 18-1 12 8 9 3 0 0"/></g>
+<g id="sheep"><ellipse cx="1" cy="1" rx="16" ry="2.4" fill="#496c4f"/><path d="M-9-9v9h2l1-9m9 0v9h2l1-11m-1 3 4 7h2l-1-9" fill="#213d35"/><path d="M-11-7q-4-5 0-9 3-3 8-2 8-3 12 2 4 2 1 7l-3 2-11 1Z" fill="#ddd7ba"/><path d="M-13-9q-4-4 1-7 3-4 9-3 8-3 12 2l1 4-5 2-6 2Z" fill="#fffae5"/><path fill="#243a31" d="M6-15l-3-3 7 1 6-1-3 3q4 9-3 7Z"/></g>
+<g id="reed"><path fill="#6a9052" d="M0 0q-7-9-6-19 5 5 6 15 0-17 7-21L2-5q3-7 11-8L2 0Z"/></g>
+<g id="sprig"><path d="M0 0Q1-14 8-29M3-13Q1-20-3-22Q-2-14 3-13M2-9Q8-16 13-15Q8-9 2-9" fill="#b1be77" stroke="#b1be77" stroke-width=".8"/><circle cx="8" cy="-29" r="2.7" fill="#efb447"/><circle cx="4" cy="-26" r="2.3" fill="#f2c456"/></g>
+<g id="bush">
+<ellipse cx="0.0" cy="0.0" rx="10.0" ry="6.0" fill="#345d43"/>
+<ellipse cx="-6.0" cy="1.0" rx="6.0" ry="4.0" fill="#173f36"/>
+<ellipse cx="7.0" cy="-2.0" rx="6.0" ry="5.0" fill="#406347"/>
+<ellipse cx="2.0" cy="-5.0" rx="5.0" ry="5.0" fill="#55794c"/>
+<ellipse cx="-5.0" cy="-5.0" rx="4.0" ry="4.0" fill="#74904e"/>
+<ellipse cx="5.0" cy="-7.0" rx="3.0" ry="2.0" fill="#95a664"/>
+</g><g id="ash">
+<path fill="#173f36" d="M-3 1Q1-25-16-40L-3-30 0-50 2-29 12-37Q-2-18 4 1Z"/>
+<use href="#bush" transform="translate(1.0 -41.0) rotate(0.0) scale(1.80)"/>
+<use href="#bush" transform="translate(-16.0 -35.0) rotate(0.0) scale(1.10)"/>
+<use href="#bush" transform="translate(16.0 -33.0) rotate(0.0) scale(1.20)"/>
+<use href="#bush" transform="translate(-7.0 -29.0) rotate(0.0) scale(1.10)"/>
+<use href="#bush" transform="translate(-4.0 -49.0) rotate(0.0) scale(1.10)"/>
+<use href="#bush" transform="translate(10.0 -42.0) rotate(0.0) scale(1.10)"/>
+</g></defs><g clip-path="url(#p)">
+<path fill="url(#sky)" d="M0 0H650V226H0Z"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M378.0 107.0l-32.0 0.0"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M378.2 101.5l-15.9 -1.4"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M379.0 96.1l-31.5 -5.6"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M380.1 90.7l-15.5 -4.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M381.8 85.5l-30.1 -10.9"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M383.9 80.4l-14.5 -6.8"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M386.4 75.5l-27.7 -16.0"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M389.4 70.9l-13.1 -9.2"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M392.7 66.5l-24.5 -20.6"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M396.5 62.5l-11.3 -11.3"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M400.5 58.7l-20.6 -24.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M404.9 55.4l-9.2 -13.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M409.5 52.4l-16.0 -27.7"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M414.4 49.9l-6.8 -14.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M419.5 47.8l-10.9 -30.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M424.7 46.1l-4.1 -15.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M430.1 45.0l-5.6 -31.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M435.5 44.2l-1.4 -15.9"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M441.0 44.0l-0.0 -32.0"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M446.5 44.2l1.4 -15.9"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M451.9 45.0l5.6 -31.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M457.3 46.1l4.1 -15.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M462.5 47.8l10.9 -30.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M467.6 49.9l6.8 -14.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M472.5 52.4l16.0 -27.7"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M477.1 55.4l9.2 -13.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M481.5 58.7l20.6 -24.5"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M485.5 62.5l11.3 -11.3"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M489.3 66.5l24.5 -20.6"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M492.6 70.9l13.1 -9.2"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M495.6 75.5l27.7 -16.0"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M498.1 80.4l14.5 -6.8"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M500.2 85.5l30.1 -10.9"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M501.9 90.7l15.5 -4.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M503.0 96.1l31.5 -5.6"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M503.8 101.5l15.9 -1.4"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M504.0 107.0l32.0 -0.0"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M503.8 112.5l15.9 1.4"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M503.0 117.9l31.5 5.6"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M501.9 123.3l15.5 4.1"/>
+<path fill="none" stroke="#dfba78" stroke-width="0.7" d="M500.2 128.5l30.1 10.9"/>
+<ellipse cx="441.0" cy="107.0" rx="57.0" ry="57.0" fill="#e6b35d"/>
+<g transform="translate(320 91) scale(0.95)">
+<path fill="#fdf9e8" d="M-40 0H85q-20-3-27-2-4-8-16-6-9-25-31-4-12-2-17 8Z"/>
+<path fill="none" stroke="#d6ad70" stroke-width="1" d="M-54 1H89M-9 6H46"/>
+</g>
+<g transform="translate(500 76) scale(0.63)">
+<path fill="#fdf9e8" d="M-40 0H85q-20-3-27-2-4-8-16-6-9-25-31-4-12-2-17 8Z"/>
+<path fill="none" stroke="#d6ad70" stroke-width="1" d="M-54 1H89M-9 6H46"/>
+</g>
+<g transform="translate(107 73) scale(0.78)">
+<path fill="#fdf9e8" d="M-40 0H85q-20-3-27-2-4-8-16-6-9-25-31-4-12-2-17 8Z"/>
+<path fill="none" stroke="#d6ad70" stroke-width="1" d="M-54 1H89M-9 6H46"/>
+</g>
+<path fill="#91a795" d="M0 154l114-34 69 4 48-25 25 2 66-32 16 2 26 13 30 6 55 29 5-3 71 18 75-40 50 20v123H0Z"/>
+<path fill="#c2c4a2" d="M146 140l107-37-43 21 113-54-35 39-21 4-30 16 91-56-21 34 30-22-21 32 46-31 21 7-50 43Z"/>
+<path fill="#658978" d="M0 126L111 80 145 85 202 123 230 126 250 137 329 155 463 112 497 116 541 106 595 66 650 82V216H0Z"/>
+<path fill="#446e61" d="M0 132l101-42 44 9 62 33 19-2 70 28-53-4-63-13-57 7ZM412 152l86-20 39-19 38-16 44-35 31 32v81Z"/>
+<path fill="#acc3b5" d="M43 149H612v65H43Z"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M260.8 185.8h12.9"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M468.5 158.7h11.7"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M238.4 161.5h6.1"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M295.3 151.6h27.5"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M206.2 177.6h12.6"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M245.8 177.7h26.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M330.4 178.1h18.7"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M368.8 169.1h7.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M178.5 166.3h7.2"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M249.3 154.3h28.7"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M202.1 154.9h10.7"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M429.1 157.4h6.2"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M424.8 179.8h17.8"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M292.0 169.0h19.1"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M327.2 167.6h16.8"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M256.9 171.0h18.2"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M391.4 185.7h3.5"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M446.5 169.6h6.5"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M413.9 175.6h7.7"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M271.9 185.3h13.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M162.7 164.7h12.0"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M185.6 162.3h15.2"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M164.6 167.3h26.9"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M283.5 163.6h15.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M231.2 184.2h26.9"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M464.9 157.8h14.0"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M486.7 176.9h20.4"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M219.9 170.8h21.6"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M440.8 170.8h7.4"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M304.0 180.3h21.1"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M406.9 163.4h10.5"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M380.2 170.5h3.6"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M478.4 183.9h27.7"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M462.7 151.3h10.1"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M323.0 155.3h13.2"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M464.6 161.3h5.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M401.9 163.9h24.6"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M250.3 184.1h16.0"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M170.0 172.6h26.9"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M470.4 172.9h6.7"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M461.1 157.8h7.3"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M187.5 160.3h19.3"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M467.5 170.0h7.5"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M181.2 172.6h6.9"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M326.3 177.5h27.0"/>
+<path fill="none" stroke="#fcf1c7" stroke-width="0.85" d="M326.5 174.7h20.7"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M456.5 182.5h13.6"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M327.5 172.7h13.2"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M329.9 174.0h25.6"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M372.7 152.4h18.0"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M393.8 154.3h26.3"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M248.5 179.2h15.8"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M381.5 151.8h8.0"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M194.5 172.6h4.6"/>
+<path fill="none" stroke="#719987" stroke-width="0.85" d="M430.3 152.0h26.7"/>
+<path fill="none" stroke="#d6d9b3" stroke-width="0.85" d="M218.6 165.2h13.5"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M450.1 152.9h13.4"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M414.6 168.9h6.0"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M418.8 166.5h19.9"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M426.0 168.9h17.1"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M448.1 162.4h4.6"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M404.0 168.3h10.6"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M406.4 161.2h20.3"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M449.8 179.6h5.9"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M460.7 176.0h18.4"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M441.2 172.8h10.1"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M402.1 174.1h15.2"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M421.3 173.3h12.5"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M441.6 153.7h21.0"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M416.1 180.6h13.3"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M444.6 167.7h8.8"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M454.8 162.7h16.1"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M444.7 166.9h11.3"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M451.0 162.6h21.9"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M434.8 160.2h4.1"/>
+<path fill="none" stroke="#fdf9e8" stroke-width="0.95" d="M438.9 180.8h15.3"/>
+<path fill="#799b69" d="M0 142Q121 130 239 162L312 166 277 172 77 168 0 184Z"/>
+<path fill="#bfc584" d="M0 155Q117 148 225 177T455 193Q549 186 650 160V306H0Z"/>
+<path fill="#647e4d" d="M0 204Q134 178 256 202T504 205L650 219 600 274 0 258Z"/>
+<path fill="#89a463" d="M0 225Q79 177 212 184T565 243L650 226V309H0Z"/>
+<path fill="#cbd083" d="M12 227Q95 192 201 189L142 227Z"/>
+<path fill="#abb86a" d="M144 229L207 190Q270 189 334 203L301 234Z"/>
+<path fill="#88a065" d="M650 117Q529 147 486 150Q372 170 284 207L320 235 650 226Z"/>
+<path fill="#d1c778" d="M645 141Q507 151 406 176L524 165 493 182 637 173Z"/>
+<path fill="#62865b" d="M652 164Q510 166 382 199L315 223 626 241Z"/>
+<use href="#ash" transform="translate(234.0 170.0) rotate(0.0) scale(0.22)"/>
+<use href="#ash" transform="translate(219.0 168.0) rotate(0.0) scale(0.33)"/>
+<use href="#ash" transform="translate(208.0 166.0) rotate(0.0) scale(0.31)"/>
+<use href="#ash" transform="translate(558.0 167.0) rotate(0.0) scale(0.51)"/>
+<use href="#ash" transform="translate(577.0 174.0) rotate(0.0) scale(0.90)"/>
+<use href="#ash" transform="translate(361.0 192.0) rotate(0.0) scale(0.50)"/>
+<use href="#ash" transform="translate(319.0 198.0) rotate(0.0) scale(0.42)"/>
+<use href="#ash" transform="translate(307.0 199.0) rotate(0.0) scale(0.47)"/>
+<use href="#ash" transform="translate(543.0 178.0) rotate(0.0) scale(0.60)"/>
+<use href="#bush" transform="translate(4.0 215.9) rotate(0.0) scale(0.25)"/>
+<use href="#bush" transform="translate(10.0 214.1) rotate(0.0) scale(0.45)"/>
+<use href="#bush" transform="translate(16.0 211.5) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(22.0 210.3) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(28.0 207.7) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(34.0 205.7) rotate(0.0) scale(0.29)"/>
+<use href="#bush" transform="translate(40.0 204.1) rotate(0.0) scale(0.41)"/>
+<use href="#bush" transform="translate(46.0 203.2) rotate(0.0) scale(0.41)"/>
+<use href="#bush" transform="translate(52.0 200.9) rotate(0.0) scale(0.44)"/>
+<use href="#bush" transform="translate(58.0 198.7) rotate(0.0) scale(0.47)"/>
+<use href="#bush" transform="translate(64.0 198.8) rotate(0.0) scale(0.41)"/>
+<use href="#bush" transform="translate(70.0 197.3) rotate(0.0) scale(0.41)"/>
+<use href="#bush" transform="translate(76.0 194.9) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(82.0 193.3) rotate(0.0) scale(0.22)"/>
+<use href="#bush" transform="translate(88.0 192.0) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(94.0 191.1) rotate(0.0) scale(0.30)"/>
+<use href="#bush" transform="translate(100.0 190.2) rotate(0.0) scale(0.27)"/>
+<use href="#bush" transform="translate(106.0 189.5) rotate(0.0) scale(0.42)"/>
+<use href="#bush" transform="translate(112.0 188.7) rotate(0.0) scale(0.29)"/>
+<use href="#bush" transform="translate(118.0 187.7) rotate(0.0) scale(0.46)"/>
+<use href="#bush" transform="translate(124.0 186.5) rotate(0.0) scale(0.27)"/>
+<use href="#bush" transform="translate(130.0 187.1) rotate(0.0) scale(0.35)"/>
+<use href="#bush" transform="translate(136.0 185.6) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(142.0 185.3) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(148.0 184.1) rotate(0.0) scale(0.27)"/>
+<use href="#bush" transform="translate(154.0 184.2) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(160.0 183.7) rotate(0.0) scale(0.35)"/>
+<use href="#bush" transform="translate(166.0 184.2) rotate(0.0) scale(0.23)"/>
+<use href="#bush" transform="translate(172.0 183.0) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(178.0 183.2) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(184.0 183.4) rotate(0.0) scale(0.30)"/>
+<use href="#bush" transform="translate(190.0 183.8) rotate(0.0) scale(0.46)"/>
+<use href="#bush" transform="translate(196.0 183.3) rotate(0.0) scale(0.33)"/>
+<use href="#bush" transform="translate(202.0 183.9) rotate(0.0) scale(0.31)"/>
+<use href="#bush" transform="translate(208.0 182.6) rotate(0.0) scale(0.41)"/>
+<use href="#bush" transform="translate(214.0 183.5) rotate(0.0) scale(0.35)"/>
+<use href="#bush" transform="translate(220.0 183.4) rotate(0.0) scale(0.42)"/>
+<use href="#bush" transform="translate(226.0 184.4) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(232.0 185.5) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(238.0 185.5) rotate(0.0) scale(0.43)"/>
+<use href="#bush" transform="translate(244.0 186.5) rotate(0.0) scale(0.47)"/>
+<use href="#bush" transform="translate(250.0 186.7) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(256.0 186.5) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(262.0 188.4) rotate(0.0) scale(0.40)"/>
+<use href="#bush" transform="translate(268.0 188.0) rotate(0.0) scale(0.29)"/>
+<use href="#bush" transform="translate(274.0 188.7) rotate(0.0) scale(0.28)"/>
+<use href="#bush" transform="translate(280.0 190.9) rotate(0.0) scale(0.42)"/>
+<use href="#bush" transform="translate(286.0 191.9) rotate(0.0) scale(0.31)"/>
+<use href="#bush" transform="translate(292.0 193.3) rotate(0.0) scale(0.25)"/>
+<use href="#bush" transform="translate(298.0 194.5) rotate(0.0) scale(0.43)"/>
+<use href="#bush" transform="translate(304.0 195.0) rotate(0.0) scale(0.33)"/>
+<use href="#bush" transform="translate(310.0 197.2) rotate(0.0) scale(0.25)"/>
+<use href="#bush" transform="translate(316.0 197.7) rotate(0.0) scale(0.26)"/>
+<use href="#bush" transform="translate(322.0 193.3) rotate(0.0) scale(0.50)"/>
+<use href="#bush" transform="translate(328.0 192.1) rotate(0.0) scale(0.50)"/>
+<use href="#bush" transform="translate(334.0 191.1) rotate(0.0) scale(0.34)"/>
+<use href="#bush" transform="translate(340.0 190.2) rotate(0.0) scale(0.52)"/>
+<use href="#bush" transform="translate(346.0 189.6) rotate(0.0) scale(0.54)"/>
+<use href="#bush" transform="translate(352.0 189.3) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(358.0 189.3) rotate(0.0) scale(0.47)"/>
+<use href="#bush" transform="translate(364.0 189.4) rotate(0.0) scale(0.32)"/>
+<use href="#bush" transform="translate(370.0 189.8) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(376.0 190.2) rotate(0.0) scale(0.36)"/>
+<use href="#bush" transform="translate(382.0 190.6) rotate(0.0) scale(0.46)"/>
+<use href="#bush" transform="translate(388.0 191.0) rotate(0.0) scale(0.54)"/>
+<use href="#bush" transform="translate(394.0 191.2) rotate(0.0) scale(0.43)"/>
+<use href="#bush" transform="translate(400.0 191.2) rotate(0.0) scale(0.53)"/>
+<use href="#bush" transform="translate(406.0 191.0) rotate(0.0) scale(0.31)"/>
+<use href="#bush" transform="translate(412.0 190.5) rotate(0.0) scale(0.49)"/>
+<use href="#bush" transform="translate(418.0 189.8) rotate(0.0) scale(0.38)"/>
+<use href="#bush" transform="translate(424.0 188.8) rotate(0.0) scale(0.59)"/>
+<use href="#bush" transform="translate(430.0 187.6) rotate(0.0) scale(0.38)"/>
+<use href="#bush" transform="translate(436.0 186.3) rotate(0.0) scale(0.34)"/>
+<use href="#bush" transform="translate(442.0 184.9) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(448.0 183.6) rotate(0.0) scale(0.54)"/>
+<use href="#bush" transform="translate(454.0 182.4) rotate(0.0) scale(0.28)"/>
+<use href="#bush" transform="translate(460.0 181.3) rotate(0.0) scale(0.52)"/>
+<use href="#bush" transform="translate(466.0 180.5) rotate(0.0) scale(0.49)"/>
+<use href="#bush" transform="translate(472.0 179.9) rotate(0.0) scale(0.54)"/>
+<use href="#bush" transform="translate(478.0 179.6) rotate(0.0) scale(0.45)"/>
+<use href="#bush" transform="translate(484.0 179.6) rotate(0.0) scale(0.33)"/>
+<use href="#bush" transform="translate(490.0 179.8) rotate(0.0) scale(0.33)"/>
+<use href="#bush" transform="translate(496.0 180.1) rotate(0.0) scale(0.45)"/>
+<use href="#bush" transform="translate(502.0 180.5) rotate(0.0) scale(0.35)"/>
+<use href="#bush" transform="translate(508.0 181.0) rotate(0.0) scale(0.42)"/>
+<use href="#bush" transform="translate(514.0 181.3) rotate(0.0) scale(0.36)"/>
+<use href="#bush" transform="translate(520.0 181.5) rotate(0.0) scale(0.40)"/>
+<use href="#bush" transform="translate(526.0 181.5) rotate(0.0) scale(0.51)"/>
+<use href="#bush" transform="translate(532.0 181.3) rotate(0.0) scale(0.52)"/>
+<use href="#bush" transform="translate(538.0 180.8) rotate(0.0) scale(0.49)"/>
+<use href="#bush" transform="translate(544.0 180.0) rotate(0.0) scale(0.50)"/>
+<use href="#bush" transform="translate(550.0 179.0) rotate(0.0) scale(0.28)"/>
+<use href="#bush" transform="translate(556.0 177.8) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(562.0 176.5) rotate(0.0) scale(0.39)"/>
+<use href="#bush" transform="translate(568.0 175.2) rotate(0.0) scale(0.30)"/>
+<use href="#bush" transform="translate(574.0 173.8) rotate(0.0) scale(0.46)"/>
+<use href="#bush" transform="translate(580.0 172.6) rotate(0.0) scale(0.48)"/>
+<use href="#bush" transform="translate(586.0 171.6) rotate(0.0) scale(0.37)"/>
+<use href="#bush" transform="translate(592.0 170.8) rotate(0.0) scale(0.56)"/>
+<use href="#bush" transform="translate(598.0 170.2) rotate(0.0) scale(0.45)"/>
+<use href="#bush" transform="translate(604.0 170.0) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(610.0 169.9) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(616.0 170.1) rotate(0.0) scale(0.29)"/>
+<use href="#bush" transform="translate(622.0 170.5) rotate(0.0) scale(0.51)"/>
+<use href="#bush" transform="translate(628.0 170.9) rotate(0.0) scale(0.44)"/>
+<path fill="#b7bf70" d="M0 231Q180 225 312 216Q504 185 650 212V340H0Z"/>
+<path fill="#d9c975" d="M0 274Q133 234 265 240T581 227L623 261 305 290 8 294Z"/>
+<path fill="#829d5b" d="M0 255Q135 225 294 256Q389 266 565 211L650 234V354H0Z"/>
+<path fill="#668745" d="M88 302Q277 256 469 289Q576 307 650 271V350H0Z"/>
+<path fill="#edd7a1" d="M441 215Q323 228 386 236Q541 252 415 277Q348 295 348 345L264 340Q286 296 405 266Q509 246 378 241Q291 230 441 215"/>
+<path fill="#f7e8bd" d="M421 217Q325 230 382 237Q476 245 468 255Q477 246 385 239Q303 231 421 217M310 344Q316 299 426 271Q328 298 329 344Z"/>
+<use href="#ash" transform="translate(406.0 210.0) rotate(0.0) scale(0.88)"/>
+<use href="#ash" transform="translate(374.0 218.0) rotate(0.0) scale(0.67)"/>
+<use href="#ash" transform="translate(560.0 211.0) rotate(0.0) scale(1.32)"/>
+<use href="#ash" transform="translate(530.0 215.0) rotate(0.0) scale(1.04)"/>
+<g transform="translate(405 165)">
+<ellipse cx="57.0" cy="53.0" rx="89.0" ry="6.0" fill="#607944"/>
+<path fill="#d7ceb0" d="M0 55V24L22 3 44 21V55Z"/>
+<path fill="#fff6d9" d="M41 23H121V55H41Z"/>
+<path fill="#374537" d="M-5 26L20 0H105L126 25H40L20 5 1 26Z"/>
+<path fill="#505849" d="M19 0H103L120 21H40Z"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M92.0 13.8h6.1"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M104.2 15.2h4.3"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M32.7 5.1h9.7"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M58.3 6.7h5.1"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M93.2 2.5h5.8"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M88.2 16.9h8.4"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M93.7 16.3h5.0"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M78.6 19.1h7.6"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M78.3 9.0h3.6"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M92.7 15.3h4.0"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M58.5 18.5h6.5"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M35.2 3.3h2.8"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M44.0 15.7h7.6"/>
+<path fill="none" stroke="#707259" stroke-width="1" d="M57.4 3.0h9.3"/>
+<path fill="#f4e5c4" d="M22 2v-13h7v13Z"/>
+<path fill="#978e71" d="M21-10v-4h10v4Zm0 10h3v-10h-3Z"/>
+<path fill="#f4e5c4" d="M98 2v-13h7v13Z"/>
+<path fill="#978e71" d="M97-10v-4h10v4Zm0 10h3v-10h-3Z"/>
+<path fill="#31554b" d="M13 34h9v12h-9Z"/>
+<path fill="none" stroke="#fcf1d2" stroke-width="1" d="M17.5 34v12m-4.5-6h9"/>
+<path fill="#31554b" d="M49 34h9v12h-9Z"/>
+<path fill="none" stroke="#fcf1d2" stroke-width="1" d="M53.5 34v12m-4.5-6h9"/>
+<path fill="#31554b" d="M65 34h9v12h-9Z"/>
+<path fill="none" stroke="#fcf1d2" stroke-width="1" d="M69.5 34v12m-4.5-6h9"/>
+<path fill="#31554b" d="M101 34h9v12h-9Z"/>
+<path fill="none" stroke="#fcf1d2" stroke-width="1" d="M105.5 34v12m-4.5-6h9"/>
+<path fill="#8c4427" d="M82 55V32H93V55Z"/>
+<ellipse cx="84.0" cy="44.0" rx="0.8" ry="0.8" fill="#ffc567"/>
+<path fill="none" stroke="#928665" stroke-width="1.6" d="M41 53H80M95 53H121"/>
+</g>
+<use href="#bush" transform="translate(475.0 218.9) rotate(0.0) scale(0.90)"/>
+<use href="#bush" transform="translate(488.0 220.9) rotate(0.0) scale(0.90)"/>
+<use href="#bush" transform="translate(501.0 220.1) rotate(0.0) scale(0.94)"/>
+<use href="#bush" transform="translate(514.0 217.2) rotate(0.0) scale(1.03)"/>
+<use href="#bush" transform="translate(527.0 215.1) rotate(0.0) scale(0.55)"/>
+<use href="#bush" transform="translate(540.0 215.9) rotate(0.0) scale(1.00)"/>
+<use href="#bush" transform="translate(553.0 218.8) rotate(0.0) scale(0.59)"/>
+<use href="#bush" transform="translate(566.0 220.9) rotate(0.0) scale(0.68)"/>
+<use href="#bush" transform="translate(579.0 220.2) rotate(0.0) scale(0.82)"/>
+<use href="#bush" transform="translate(592.0 217.3) rotate(0.0) scale(1.06)"/>
+<use href="#bush" transform="translate(605.0 215.1) rotate(0.0) scale(0.91)"/>
+<use href="#bush" transform="translate(618.0 215.8) rotate(0.0) scale(1.07)"/>
+<use href="#bush" transform="translate(631.0 218.6) rotate(0.0) scale(0.50)"/>
+<path fill="#999576" d="M-1.2 260.7l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#999576" d="M-0.5 267.9l1-4 5.6-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M-1.4 272.2l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M5.1 264.2l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M3.8 268.6l1-4 4.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M3.2 273.8l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M9.2 266.3l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#616753" d="M10.0 272.1l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M11.0 276.3l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#999576" d="M13.2 267.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M15.8 273.0l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M13.7 279.4l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M20.7 271.2l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M20.9 276.0l1-4 4.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M20.9 279.7l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M25.7 272.9l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#999576" d="M24.3 276.4l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M23.9 281.1l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M30.3 272.7l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M29.3 279.3l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M29.5 283.5l1-4 8.0-1 2 5-1 1Z"/>
+<path fill="#999576" d="M34.0 275.4l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M34.5 279.9l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#999576" d="M35.5 285.1l1-4 5.4-1 2 5-1 1Z"/>
+<path fill="#999576" d="M38.6 277.7l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M38.6 281.6l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M38.6 286.3l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M43.6 277.0l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M43.3 284.3l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M45.9 289.2l1-4 5.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M48.1 278.4l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M50.2 283.9l1-4 5.1-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M50.3 290.1l1-4 3.6-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M54.2 281.0l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M54.0 286.4l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M53.3 290.2l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M60.0 282.3l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M58.6 285.1l1-4 7.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M58.6 290.5l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M64.2 282.9l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M64.9 285.9l1-4 7.1-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M64.8 292.1l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M68.6 280.8l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M69.3 286.7l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M70.2 293.4l1-4 7.1-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M73.4 281.7l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M73.3 286.3l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M75.9 293.6l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M80.7 283.7l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M78.0 286.9l1-4 3.6-1 2 5-1 1Z"/>
+<path fill="#616753" d="M80.3 292.0l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M86.0 284.6l1-4 7.5-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M85.6 288.7l1-4 3.9-1 2 5-1 1Z"/>
+<path fill="#616753" d="M85.5 293.4l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M90.7 282.4l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#999576" d="M88.7 289.2l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M90.4 294.8l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M93.2 283.5l1-4 3.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M93.7 289.0l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M94.6 294.2l1-4 3.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M100.9 285.7l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M100.9 290.7l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M98.3 294.3l1-4 4.1-1 2 5-1 1Z"/>
+<path fill="#616753" d="M105.6 283.5l1-4 4.1-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M105.6 289.0l1-4 4.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M103.1 294.0l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M111.0 286.5l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M108.6 290.7l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M110.3 295.6l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M115.6 285.7l1-4 7.9-1 2 5-1 1Z"/>
+<path fill="#616753" d="M113.9 291.1l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#616753" d="M113.2 297.0l1-4 7.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M120.1 286.8l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M120.1 292.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M120.8 297.6l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M123.8 287.2l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M123.4 293.0l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#616753" d="M125.7 298.4l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M128.5 288.6l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M129.9 292.8l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#616753" d="M130.0 297.3l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#616753" d="M134.1 290.2l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M135.2 293.0l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M133.6 299.9l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#999576" d="M139.4 289.8l1-4 4.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M140.7 294.6l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M140.7 299.6l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M145.4 291.8l1-4 3.9-1 2 5-1 1Z"/>
+<path fill="#616753" d="M144.7 296.4l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M144.3 300.5l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M149.7 293.0l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M148.6 298.7l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M149.9 301.4l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M155.4 295.5l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M154.7 300.3l1-4 4.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M154.1 302.8l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M160.3 295.2l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#616753" d="M159.4 300.8l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M159.5 304.1l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M165.8 298.2l1-4 4.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M163.8 300.8l1-4 4.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M163.3 308.2l1-4 7.2-1 2 5-1 1Z"/>
+<path fill="#616753" d="M169.9 298.4l1-4 4.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M168.5 304.7l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M169.0 307.8l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M174.1 298.9l1-4 7.9-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M175.4 305.5l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M175.6 309.1l1-4 7.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M178.0 300.8l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#999576" d="M178.4 305.3l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M178.4 311.6l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M185.2 302.7l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M185.7 308.7l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M185.2 313.3l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M189.0 304.2l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M188.2 308.4l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M189.0 314.7l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M194.7 304.9l1-4 4.1-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M195.9 310.4l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M195.4 314.6l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M198.2 304.6l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M198.4 309.3l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M199.4 314.9l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M205.4 306.3l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M205.6 311.8l1-4 8.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M205.5 315.6l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M208.2 308.2l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M208.6 313.6l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M210.6 317.8l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M213.9 308.7l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M214.9 313.1l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M215.3 318.9l1-4 3.9-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M219.6 309.5l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M218.5 312.5l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M218.5 319.3l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M224.0 307.2l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M223.1 312.3l1-4 4.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M223.5 317.2l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M228.8 306.9l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M228.5 314.1l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#999576" d="M229.1 317.8l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M234.8 308.1l1-4 5.1-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M233.8 312.0l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#616753" d="M233.6 317.1l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M239.9 306.9l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#616753" d="M239.5 314.0l1-4 6.5-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M240.2 318.7l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#616753" d="M244.4 308.5l1-4 3.9-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M243.1 312.8l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M245.0 317.8l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M248.9 307.6l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M250.3 312.6l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M248.9 318.1l1-4 5.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M256.0 306.5l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M254.9 311.3l1-4 6.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M255.0 316.7l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M259.5 307.0l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#616753" d="M259.8 310.6l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M259.9 318.0l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M264.8 305.8l1-4 4.6-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M263.1 311.4l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M265.1 317.4l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M270.3 306.4l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M268.7 311.5l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M268.3 317.0l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M275.5 304.8l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M274.7 309.7l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M274.4 314.1l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M424.2 305.5l1-4 5.1-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M424.5 309.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M423.9 314.1l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M428.3 305.6l1-4 4.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M428.4 310.5l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M430.4 313.7l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#999576" d="M433.7 302.3l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M434.5 306.7l1-4 5.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M435.9 312.1l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M438.8 302.6l1-4 5.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M440.3 306.5l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M438.6 311.9l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M445.9 300.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M444.6 304.9l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M443.2 312.3l1-4 4.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M449.0 301.3l1-4 7.4-1 2 5-1 1Z"/>
+<path fill="#999576" d="M450.9 305.9l1-4 5.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M448.8 309.8l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M455.0 297.8l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#616753" d="M453.3 305.4l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M454.4 307.5l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M459.9 298.4l1-4 7.5-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M459.0 302.6l1-4 5.1-1 2 5-1 1Z"/>
+<path fill="#999576" d="M459.7 309.6l1-4 7.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M463.1 297.7l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M464.2 302.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M465.7 307.8l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M468.9 298.2l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M468.4 303.2l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M470.0 307.2l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M475.4 295.3l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M475.3 300.9l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M474.5 306.3l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M478.6 296.3l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M478.2 301.4l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M480.5 306.2l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M485.2 294.6l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M483.5 301.8l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M485.7 305.3l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M490.9 296.0l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M489.3 301.3l1-4 7.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M488.8 306.7l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#999576" d="M494.0 295.0l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M493.0 299.0l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M495.7 304.0l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M499.7 296.6l1-4 3.2-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M500.9 300.4l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M498.9 305.1l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#616753" d="M505.6 295.3l1-4 6.6-1 2 5-1 1Z"/>
+<path fill="#999576" d="M505.7 299.3l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M504.1 304.4l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M510.6 296.2l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M510.6 299.3l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#999576" d="M509.4 305.9l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M513.2 294.2l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M513.9 300.2l1-4 4.6-1 2 5-1 1Z"/>
+<path fill="#999576" d="M513.6 304.3l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M520.2 293.9l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M519.2 300.4l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M519.5 305.0l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#616753" d="M524.7 295.0l1-4 4.4-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M523.7 300.9l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M524.1 304.8l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M528.1 294.1l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#999576" d="M530.4 298.0l1-4 3.1-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M529.1 303.1l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M535.0 294.6l1-4 6.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M533.7 299.0l1-4 7.9-1 2 5-1 1Z"/>
+<path fill="#616753" d="M534.8 305.3l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M539.9 294.6l1-4 3.7-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M538.8 299.1l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M539.6 303.0l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M545.8 293.3l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M544.0 297.1l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M544.0 303.5l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M548.5 290.9l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#999576" d="M550.3 296.7l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M549.0 302.9l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M554.8 290.5l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M555.8 294.9l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#999576" d="M553.9 302.5l1-4 7.2-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M560.3 291.2l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M559.0 294.7l1-4 4.9-1 2 5-1 1Z"/>
+<path fill="#999576" d="M558.9 298.9l1-4 7.8-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M565.9 289.7l1-4 8.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M565.6 292.2l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M564.1 299.7l1-4 5.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M569.5 287.9l1-4 6.1-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M568.5 292.2l1-4 7.2-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M568.5 297.6l1-4 5.8-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M574.7 285.0l1-4 5.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M573.4 290.5l1-4 7.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M574.8 296.3l1-4 3.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M579.0 283.3l1-4 3.4-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M580.2 289.5l1-4 5.9-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M580.9 293.3l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M584.0 281.3l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M584.6 288.1l1-4 5.0-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M585.2 291.3l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M590.4 281.4l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M590.7 285.1l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M589.3 288.7l1-4 6.9-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M594.4 277.2l1-4 4.6-1 2 5-1 1Z"/>
+<path fill="#999576" d="M594.7 283.8l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M595.5 287.8l1-4 3.1-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M600.9 275.9l1-4 7.3-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M598.3 281.0l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#616753" d="M600.6 287.3l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#616753" d="M605.3 275.9l1-4 4.6-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M603.4 280.4l1-4 8.0-1 2 5-1 1Z"/>
+<path fill="#616753" d="M603.3 284.4l1-4 4.7-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M609.7 273.9l1-4 7.9-1 2 5-1 1Z"/>
+<path fill="#616753" d="M609.9 278.1l1-4 5.3-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M610.3 282.5l1-4 7.0-1 2 5-1 1Z"/>
+<path fill="#999576" d="M614.5 270.0l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#999576" d="M615.4 276.9l1-4 4.4-1 2 5-1 1Z"/>
+<path fill="#616753" d="M615.0 282.2l1-4 4.0-1 2 5-1 1Z"/>
+<path fill="#616753" d="M618.8 269.3l1-4 5.2-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M620.4 273.8l1-4 3.5-1 2 5-1 1Z"/>
+<path fill="#616753" d="M618.6 279.0l1-4 6.4-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M623.1 266.4l1-4 4.2-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M623.3 271.2l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M624.7 276.9l1-4 5.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M629.6 266.4l1-4 7.7-1 2 5-1 1Z"/>
+<path fill="#999576" d="M630.3 271.1l1-4 3.9-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M630.7 275.9l1-4 3.0-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M633.8 265.3l1-4 5.4-1 2 5-1 1Z"/>
+<path fill="#999576" d="M634.7 268.6l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#a9a787" d="M633.5 274.4l1-4 4.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M638.8 262.9l1-4 6.8-1 2 5-1 1Z"/>
+<path fill="#999576" d="M640.9 267.7l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#616753" d="M640.3 272.6l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M643.6 260.5l1-4 6.3-1 2 5-1 1Z"/>
+<path fill="#999576" d="M643.8 267.6l1-4 6.0-1 2 5-1 1Z"/>
+<path fill="#555f4c" d="M643.6 272.9l1-4 3.8-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M650.8 260.8l1-4 7.6-1 2 5-1 1Z"/>
+<path fill="#87886a" d="M648.7 264.6l1-4 5.5-1 2 5-1 1Z"/>
+<path fill="#475e4a" d="M648.3 270.2l1-4 6.3-1 2 5-1 1Z"/>
+<use href="#sheep" transform="translate(297.0 248.0) rotate(0.0) scale(0.69)"/>
+<use href="#sheep" transform="translate(319.0 249.0) rotate(0.0) scale(0.40)"/>
+<use href="#sheep" transform="translate(226.0 265.0) rotate(0.0) scale(1.00)"/>
+<use href="#sheep" transform="translate(191.0 257.0) rotate(0.0) scale(0.67)"/>
+<use href="#sheep" transform="translate(533.0 260.0) rotate(0.0) scale(0.82)"/>
+<use href="#sheep" transform="translate(509.0 264.0) rotate(0.0) scale(0.48)"/>
+<path fill="#4e7647" d="M0 225Q194 291 261 320Q333 328 409 311L650 289 650 371H0Z"/>
+</g>
+<use href="#bush" transform="translate(37.0 255.6) rotate(0.0) scale(1.33)"/>
+<use href="#bush" transform="translate(46.0 258.2) rotate(0.0) scale(1.05)"/>
+<use href="#bush" transform="translate(55.0 260.9) rotate(0.0) scale(1.47)"/>
+<use href="#bush" transform="translate(64.0 264.5) rotate(0.0) scale(1.43)"/>
+<use href="#bush" transform="translate(73.0 269.1) rotate(0.0) scale(0.82)"/>
+<use href="#bush" transform="translate(82.0 274.6) rotate(0.0) scale(0.88)"/>
+<use href="#bush" transform="translate(91.0 280.4) rotate(0.0) scale(1.32)"/>
+<use href="#bush" transform="translate(100.0 285.6) rotate(0.0) scale(0.85)"/>
+<use href="#bush" transform="translate(109.0 289.5) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(118.0 292.1) rotate(0.0) scale(1.35)"/>
+<use href="#bush" transform="translate(127.0 293.6) rotate(0.0) scale(0.74)"/>
+<use href="#bush" transform="translate(136.0 294.8) rotate(0.0) scale(1.30)"/>
+<use href="#bush" transform="translate(145.0 296.5) rotate(0.0) scale(0.51)"/>
+<use href="#bush" transform="translate(154.0 299.1) rotate(0.0) scale(0.90)"/>
+<use href="#bush" transform="translate(163.0 302.8) rotate(0.0) scale(0.84)"/>
+<use href="#bush" transform="translate(172.0 307.2) rotate(0.0) scale(0.98)"/>
+<use href="#bush" transform="translate(181.0 311.4) rotate(0.0) scale(0.67)"/>
+<use href="#bush" transform="translate(190.0 314.7) rotate(0.0) scale(1.26)"/>
+<use href="#bush" transform="translate(199.0 316.7) rotate(0.0) scale(0.82)"/>
+<use href="#bush" transform="translate(208.0 317.3) rotate(0.0) scale(1.02)"/>
+<use href="#bush" transform="translate(217.0 317.2) rotate(0.0) scale(0.64)"/>
+<use href="#bush" transform="translate(226.0 317.2) rotate(0.0) scale(1.41)"/>
+<use href="#bush" transform="translate(235.0 317.8) rotate(0.0) scale(0.64)"/>
+<use href="#bush" transform="translate(244.0 319.6) rotate(0.0) scale(1.22)"/>
+<use href="#bush" transform="translate(253.0 322.3) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(262.0 325.3) rotate(0.0) scale(0.73)"/>
+<use href="#bush" transform="translate(271.0 327.8) rotate(0.0) scale(0.96)"/>
+<use href="#bush" transform="translate(280.0 329.2) rotate(0.0) scale(0.77)"/>
+<use href="#bush" transform="translate(289.0 329.2) rotate(0.0) scale(1.37)"/>
+<use href="#bush" transform="translate(298.0 328.1) rotate(0.0) scale(0.89)"/>
+<use href="#bush" transform="translate(307.0 326.5) rotate(0.0) scale(0.57)"/>
+<use href="#bush" transform="translate(316.0 325.3) rotate(0.0) scale(1.38)"/>
+<use href="#bush" transform="translate(325.0 325.0) rotate(0.0) scale(0.59)"/>
+<use href="#bush" transform="translate(334.0 325.9) rotate(0.0) scale(0.91)"/>
+<use href="#bush" transform="translate(343.0 327.4) rotate(0.0) scale(1.10)"/>
+<use href="#bush" transform="translate(352.0 329.0) rotate(0.0) scale(1.41)"/>
+<use href="#bush" transform="translate(361.0 329.7) rotate(0.0) scale(1.19)"/>
+<use href="#bush" transform="translate(370.0 329.1) rotate(0.0) scale(0.54)"/>
+<use href="#bush" transform="translate(379.0 327.1) rotate(0.0) scale(0.72)"/>
+<use href="#bush" transform="translate(388.0 324.3) rotate(0.0) scale(0.79)"/>
+<use href="#bush" transform="translate(397.0 321.4) rotate(0.0) scale(1.21)"/>
+<use href="#bush" transform="translate(406.0 319.2) rotate(0.0) scale(0.61)"/>
+<use href="#bush" transform="translate(415.0 318.1) rotate(0.0) scale(0.72)"/>
+<use href="#bush" transform="translate(424.0 317.9) rotate(0.0) scale(1.32)"/>
+<use href="#bush" transform="translate(433.0 318.2) rotate(0.0) scale(1.40)"/>
+<use href="#bush" transform="translate(442.0 318.1) rotate(0.0) scale(0.96)"/>
+<use href="#bush" transform="translate(451.0 316.9) rotate(0.0) scale(1.32)"/>
+<use href="#bush" transform="translate(460.0 314.3) rotate(0.0) scale(1.05)"/>
+<use href="#bush" transform="translate(469.0 310.5) rotate(0.0) scale(0.71)"/>
+<use href="#bush" transform="translate(478.0 306.2) rotate(0.0) scale(0.82)"/>
+<use href="#bush" transform="translate(487.0 302.2) rotate(0.0) scale(0.69)"/>
+<use href="#bush" transform="translate(496.0 299.0) rotate(0.0) scale(1.18)"/>
+<use href="#bush" transform="translate(505.0 297.0) rotate(0.0) scale(0.90)"/>
+<use href="#bush" transform="translate(514.0 295.7) rotate(0.0) scale(0.53)"/>
+<use href="#bush" transform="translate(523.0 294.5) rotate(0.0) scale(0.51)"/>
+<use href="#bush" transform="translate(532.0 292.6) rotate(0.0) scale(1.30)"/>
+<use href="#bush" transform="translate(541.0 289.5) rotate(0.0) scale(0.81)"/>
+<use href="#bush" transform="translate(550.0 284.9) rotate(0.0) scale(1.49)"/>
+<use href="#bush" transform="translate(559.0 279.4) rotate(0.0) scale(0.70)"/>
+<use href="#bush" transform="translate(568.0 273.8) rotate(0.0) scale(1.48)"/>
+<use href="#bush" transform="translate(577.0 268.7) rotate(0.0) scale(1.22)"/>
+<use href="#bush" transform="translate(586.0 264.7) rotate(0.0) scale(1.39)"/>
+<use href="#bush" transform="translate(595.0 261.7) rotate(0.0) scale(1.27)"/>
+<use href="#bush" transform="translate(604.0 259.2) rotate(0.0) scale(1.49)"/>
+<use href="#bush" transform="translate(613.0 256.4) rotate(0.0) scale(0.83)"/>
+<use href="#reed" transform="translate(75.0 285.8) rotate(36.4) scale(0.54)"/>
+<use href="#sprig" transform="translate(75.0 285.8) rotate(-53.3) scale(1.01)"/>
+<use href="#reed" transform="translate(85.0 289.6) rotate(-11.2) scale(0.55)"/>
+<use href="#reed" transform="translate(95.0 293.3) rotate(-10.1) scale(1.02)"/>
+<use href="#sprig" transform="translate(95.0 293.3) rotate(0.4) scale(0.73)"/>
+<use href="#reed" transform="translate(105.0 296.8) rotate(-23.9) scale(0.60)"/>
+<use href="#reed" transform="translate(115.0 300.2) rotate(32.4) scale(0.99)"/>
+<use href="#reed" transform="translate(125.0 303.4) rotate(30.5) scale(0.44)"/>
+<use href="#sprig" transform="translate(125.0 303.4) rotate(-27.7) scale(1.12)"/>
+<use href="#reed" transform="translate(135.0 306.4) rotate(-17.1) scale(0.68)"/>
+<use href="#reed" transform="translate(145.0 309.3) rotate(-0.2) scale(0.37)"/>
+<use href="#sprig" transform="translate(145.0 309.3) rotate(-3.3) scale(1.03)"/>
+<use href="#reed" transform="translate(155.0 312.0) rotate(27.6) scale(0.91)"/>
+<use href="#reed" transform="translate(165.0 314.5) rotate(-19.1) scale(1.03)"/>
+<use href="#sprig" transform="translate(165.0 314.5) rotate(29.9) scale(0.83)"/>
+<use href="#reed" transform="translate(175.0 316.9) rotate(-31.6) scale(0.53)"/>
+<use href="#sprig" transform="translate(175.0 316.9) rotate(-37.3) scale(0.72)"/>
+<use href="#reed" transform="translate(185.0 319.2) rotate(35.3) scale(1.03)"/>
+<use href="#reed" transform="translate(195.0 321.3) rotate(13.2) scale(0.48)"/>
+<use href="#reed" transform="translate(205.0 323.2) rotate(3.7) scale(0.79)"/>
+<use href="#sprig" transform="translate(205.0 323.2) rotate(2.9) scale(0.71)"/>
+<use href="#reed" transform="translate(215.0 325.0) rotate(38.1) scale(0.51)"/>
+<use href="#reed" transform="translate(225.0 326.6) rotate(38.8) scale(0.76)"/>
+<use href="#reed" transform="translate(235.0 328.0) rotate(25.9) scale(0.69)"/>
+<use href="#reed" transform="translate(245.0 329.3) rotate(40.4) scale(1.08)"/>
+<use href="#reed" transform="translate(255.0 330.5) rotate(40.6) scale(0.64)"/>
+<use href="#reed" transform="translate(265.0 331.4) rotate(-15.6) scale(0.89)"/>
+<use href="#reed" transform="translate(275.0 332.3) rotate(30.0) scale(0.54)"/>
+<use href="#reed" transform="translate(285.0 332.9) rotate(12.2) scale(0.49)"/>
+<use href="#reed" transform="translate(295.0 333.4) rotate(-26.4) scale(0.93)"/>
+<use href="#reed" transform="translate(305.0 333.8) rotate(17.7) scale(0.92)"/>
+<use href="#reed" transform="translate(315.0 334.0) rotate(-25.6) scale(0.46)"/>
+<use href="#sprig" transform="translate(315.0 334.0) rotate(-39.9) scale(1.19)"/>
+<use href="#reed" transform="translate(325.0 334.0) rotate(27.9) scale(0.76)"/>
+<use href="#sprig" transform="translate(325.0 334.0) rotate(-55.9) scale(0.65)"/>
+<use href="#reed" transform="translate(335.0 333.9) rotate(-29.5) scale(0.71)"/>
+<use href="#reed" transform="translate(345.0 333.6) rotate(-23.1) scale(0.96)"/>
+<use href="#sprig" transform="translate(345.0 333.6) rotate(5.3) scale(0.74)"/>
+<use href="#reed" transform="translate(355.0 333.1) rotate(-19.0) scale(0.54)"/>
+<use href="#reed" transform="translate(365.0 332.5) rotate(21.8) scale(0.66)"/>
+<use href="#sprig" transform="translate(365.0 332.5) rotate(-16.1) scale(1.11)"/>
+<use href="#reed" transform="translate(375.0 331.8) rotate(3.9) scale(0.94)"/>
+<use href="#reed" transform="translate(385.0 330.9) rotate(36.0) scale(0.98)"/>
+<use href="#reed" transform="translate(395.0 329.8) rotate(11.0) scale(0.80)"/>
+<use href="#reed" transform="translate(405.0 328.6) rotate(6.3) scale(0.77)"/>
+<use href="#reed" transform="translate(415.0 327.2) rotate(13.3) scale(0.62)"/>
+<use href="#sprig" transform="translate(415.0 327.2) rotate(21.4) scale(0.98)"/>
+<use href="#reed" transform="translate(425.0 325.6) rotate(18.4) scale(0.60)"/>
+<use href="#reed" transform="translate(435.0 323.9) rotate(-16.1) scale(0.61)"/>
+<use href="#reed" transform="translate(445.0 322.1) rotate(-2.2) scale(1.03)"/>
+<use href="#sprig" transform="translate(445.0 322.1) rotate(4.1) scale(0.80)"/>
+<use href="#reed" transform="translate(455.0 320.0) rotate(-23.3) scale(0.89)"/>
+<use href="#sprig" transform="translate(455.0 320.0) rotate(22.1) scale(1.06)"/>
+<use href="#reed" transform="translate(465.0 317.9) rotate(17.4) scale(0.60)"/>
+<use href="#reed" transform="translate(475.0 315.5) rotate(27.0) scale(0.71)"/>
+<use href="#reed" transform="translate(485.0 313.0) rotate(8.7) scale(0.92)"/>
+<use href="#sprig" transform="translate(485.0 313.0) rotate(-1.0) scale(0.86)"/>
+<use href="#reed" transform="translate(495.0 310.4) rotate(-6.7) scale(1.09)"/>
+<use href="#sprig" transform="translate(495.0 310.4) rotate(-43.3) scale(0.89)"/>
+<use href="#reed" transform="translate(505.0 307.6) rotate(33.5) scale(0.79)"/>
+<use href="#reed" transform="translate(515.0 304.6) rotate(-26.4) scale(1.08)"/>
+<use href="#reed" transform="translate(525.0 301.5) rotate(-42.0) scale(1.04)"/>
+<use href="#sprig" transform="translate(525.0 301.5) rotate(32.5) scale(0.70)"/>
+<use href="#reed" transform="translate(535.0 298.2) rotate(-38.4) scale(0.63)"/>
+<use href="#reed" transform="translate(545.0 294.7) rotate(21.9) scale(0.39)"/>
+<use href="#reed" transform="translate(555.0 291.1) rotate(5.9) scale(0.83)"/>
+<use href="#ash" transform="translate(69.0 269.0) rotate(0.0) scale(1.44)"/>
+<use href="#ash" transform="translate(45.0 258.0) rotate(0.0) scale(0.92)"/>
+<use href="#ash" transform="translate(550.0 288.0) rotate(0.0) scale(0.73)"/>
+<path fill="#173f36" d="M88 298Q120 237 106 183L91 151 42 133 98 148 71 91 108 142 137 178 153 75 153 130 190 108 151 152 138 220 158 274 187 302Z"/>
+<path fill="#42654a" d="M131 273Q108 188 44 162L80 162 46 141 91 157 118 196 124 207 132 159 135 223 143 270Z"/>
+<use href="#bush" transform="translate(120.6 99.8) rotate(8.6) scale(0.86)"/>
+<use href="#bush" transform="translate(88.9 131.5) rotate(-6.1) scale(0.48)"/>
+<use href="#bush" transform="translate(118.0 123.4) rotate(3.4) scale(1.07)"/>
+<use href="#bush" transform="translate(121.5 110.3) rotate(12.1) scale(1.40)"/>
+<use href="#bush" transform="translate(82.6 98.0) rotate(-28.2) scale(1.09)"/>
+<use href="#bush" transform="translate(39.4 107.5) rotate(22.9) scale(0.87)"/>
+<use href="#bush" transform="translate(71.3 136.1) rotate(9.4) scale(0.71)"/>
+<use href="#bush" transform="translate(104.9 128.6) rotate(15.5) scale(0.87)"/>
+<use href="#bush" transform="translate(79.8 89.3) rotate(-15.7) scale(0.98)"/>
+<use href="#bush" transform="translate(124.7 119.6) rotate(11.1) scale(1.25)"/>
+<use href="#bush" transform="translate(124.1 115.4) rotate(-1.6) scale(1.15)"/>
+<use href="#bush" transform="translate(33.0 118.2) rotate(14.7) scale(1.07)"/>
+<use href="#bush" transform="translate(31.9 115.6) rotate(-2.0) scale(1.18)"/>
+<use href="#bush" transform="translate(58.4 120.2) rotate(-19.3) scale(1.17)"/>
+<use href="#bush" transform="translate(68.2 118.1) rotate(18.6) scale(0.52)"/>
+<use href="#bush" transform="translate(119.3 105.5) rotate(5.4) scale(1.02)"/>
+<use href="#bush" transform="translate(38.4 117.3) rotate(-18.6) scale(1.24)"/>
+<use href="#bush" transform="translate(74.6 126.8) rotate(4.1) scale(0.88)"/>
+<use href="#bush" transform="translate(117.3 104.7) rotate(-0.6) scale(1.62)"/>
+<use href="#bush" transform="translate(78.7 109.4) rotate(23.5) scale(0.49)"/>
+<use href="#bush" transform="translate(174.6 70.7) rotate(13.7) scale(0.54)"/>
+<use href="#bush" transform="translate(191.6 97.8) rotate(22.0) scale(1.09)"/>
+<use href="#bush" transform="translate(157.6 61.6) rotate(-15.1) scale(1.10)"/>
+<use href="#bush" transform="translate(153.1 92.3) rotate(-2.1) scale(0.90)"/>
+<use href="#bush" transform="translate(122.1 72.4) rotate(-13.5) scale(1.52)"/>
+<use href="#bush" transform="translate(164.9 72.8) rotate(-26.1) scale(1.11)"/>
+<use href="#bush" transform="translate(102.9 89.5) rotate(-26.1) scale(1.50)"/>
+<use href="#bush" transform="translate(133.1 126.0) rotate(16.3) scale(1.33)"/>
+<use href="#bush" transform="translate(90.0 93.8) rotate(-21.9) scale(0.76)"/>
+<use href="#bush" transform="translate(192.2 91.4) rotate(23.7) scale(1.21)"/>
+<use href="#bush" transform="translate(114.0 97.4) rotate(-15.0) scale(1.15)"/>
+<use href="#bush" transform="translate(92.7 82.7) rotate(7.4) scale(1.35)"/>
+<use href="#bush" transform="translate(79.1 92.9) rotate(-8.5) scale(1.41)"/>
+<use href="#bush" transform="translate(172.0 85.8) rotate(-26.8) scale(0.83)"/>
+<use href="#bush" transform="translate(114.3 114.4) rotate(2.7) scale(0.85)"/>
+<use href="#bush" transform="translate(178.7 108.5) rotate(5.2) scale(1.04)"/>
+<use href="#bush" transform="translate(166.1 97.2) rotate(-20.5) scale(1.64)"/>
+<use href="#bush" transform="translate(140.2 66.2) rotate(6.7) scale(0.86)"/>
+<use href="#bush" transform="translate(179.8 105.9) rotate(15.6) scale(1.62)"/>
+<use href="#bush" transform="translate(166.3 98.7) rotate(-21.6) scale(1.65)"/>
+<use href="#bush" transform="translate(133.0 109.0) rotate(23.4) scale(1.29)"/>
+<use href="#bush" transform="translate(183.5 99.3) rotate(-8.0) scale(1.40)"/>
+<use href="#bush" transform="translate(178.4 114.2) rotate(4.4) scale(1.44)"/>
+<use href="#bush" transform="translate(193.9 106.1) rotate(1.7) scale(1.27)"/>
+<use href="#bush" transform="translate(144.5 113.0) rotate(21.6) scale(0.62)"/>
+<use href="#bush" transform="translate(155.1 102.0) rotate(-9.2) scale(1.61)"/>
+<use href="#bush" transform="translate(147.6 106.3) rotate(20.4) scale(0.60)"/>
+<use href="#bush" transform="translate(163.5 123.9) rotate(-10.5) scale(0.51)"/>
+<use href="#bush" transform="translate(193.0 104.2) rotate(21.0) scale(1.30)"/>
+<use href="#bush" transform="translate(162.2 95.9) rotate(0.3) scale(1.31)"/>
+<use href="#bush" transform="translate(159.5 126.3) rotate(0.1) scale(0.77)"/>
+<use href="#bush" transform="translate(171.8 96.0) rotate(-28.7) scale(0.50)"/>
+<use href="#bush" transform="translate(127.7 113.4) rotate(-19.1) scale(0.98)"/>
+<use href="#bush" transform="translate(195.6 111.5) rotate(-21.6) scale(1.15)"/>
+<use href="#bush" transform="translate(173.5 100.2) rotate(23.0) scale(1.29)"/>
+<use href="#bush" transform="translate(133.4 114.1) rotate(-9.3) scale(0.49)"/>
+<use href="#bush" transform="translate(191.7 107.1) rotate(3.8) scale(0.99)"/>
+<use href="#bush" transform="translate(172.8 106.9) rotate(-4.7) scale(1.07)"/>
+<use href="#bush" transform="translate(140.6 106.3) rotate(-29.1) scale(0.84)"/>
+<use href="#bush" transform="translate(181.3 113.5) rotate(-14.6) scale(0.56)"/>
+<use href="#bush" transform="translate(50.2 152.6) rotate(-11.3) scale(1.15)"/>
+<use href="#bush" transform="translate(31.2 158.4) rotate(5.1) scale(1.07)"/>
+<use href="#bush" transform="translate(49.5 151.0) rotate(10.3) scale(0.56)"/>
+<use href="#bush" transform="translate(53.1 162.0) rotate(-19.9) scale(1.07)"/>
+<use href="#bush" transform="translate(35.1 152.6) rotate(-26.2) scale(0.65)"/>
+<use href="#bush" transform="translate(68.3 157.4) rotate(-17.3) scale(0.87)"/>
+<use href="#bush" transform="translate(41.5 159.2) rotate(4.8) scale(1.08)"/>
+<use href="#bush" transform="translate(53.7 160.1) rotate(4.2) scale(1.33)"/>
+<use href="#bush" transform="translate(62.9 154.6) rotate(-7.1) scale(1.64)"/>
+<use href="#bush" transform="translate(33.9 161.9) rotate(13.1) scale(1.20)"/>
+<use href="#bush" transform="translate(68.5 150.0) rotate(3.4) scale(0.67)"/>
+<use href="#bush" transform="translate(53.0 146.0) rotate(-29.6) scale(0.61)"/>
+<use href="#bush" transform="translate(71.9 155.8) rotate(-1.1) scale(1.51)"/>
+<use href="#bush" transform="translate(58.0 146.8) rotate(10.5) scale(1.43)"/>
+<use href="#bush" transform="translate(68.8 150.1) rotate(-8.8) scale(0.72)"/>
+<use href="#bush" transform="translate(40.7 143.2) rotate(9.3) scale(0.60)"/>
+<use href="#bush" transform="translate(45.6 156.9) rotate(20.2) scale(0.98)"/>
+<use href="#bush" transform="translate(59.3 158.6) rotate(-28.2) scale(0.58)"/>
+<use href="#bush" transform="translate(34.9 144.6) rotate(14.9) scale(0.94)"/>
+<use href="#bush" transform="translate(40.2 145.9) rotate(-21.2) scale(0.65)"/>
+<use href="#bush" transform="translate(101.4 149.6) rotate(-28.7) scale(0.80)"/>
+<use href="#bush" transform="translate(88.2 144.1) rotate(-25.0) scale(1.25)"/>
+<use href="#bush" transform="translate(104.4 139.1) rotate(6.2) scale(1.49)"/>
+<use href="#bush" transform="translate(119.1 137.5) rotate(12.2) scale(0.50)"/>
+<use href="#bush" transform="translate(96.4 147.8) rotate(-29.3) scale(1.17)"/>
+<use href="#bush" transform="translate(101.7 142.9) rotate(8.0) scale(0.53)"/>
+<use href="#bush" transform="translate(91.7 146.4) rotate(23.9) scale(1.12)"/>
+<use href="#bush" transform="translate(82.5 144.1) rotate(-0.9) scale(1.52)"/>
+<use href="#bush" transform="translate(94.4 149.9) rotate(-23.5) scale(1.28)"/>
+<use href="#bush" transform="translate(111.7 153.3) rotate(9.6) scale(1.58)"/>
+<use href="#bush" transform="translate(115.7 144.6) rotate(-3.3) scale(1.38)"/>
+<use href="#bush" transform="translate(98.7 144.2) rotate(-12.3) scale(1.51)"/>
+<use href="#bush" transform="translate(113.8 139.3) rotate(3.3) scale(1.57)"/>
+<use href="#bush" transform="translate(96.8 137.3) rotate(-13.1) scale(1.35)"/>
+<use href="#bush" transform="translate(126.1 141.5) rotate(21.3) scale(0.45)"/>
+<use href="#bush" transform="translate(99.6 137.8) rotate(16.1) scale(1.44)"/>
+<use href="#bush" transform="translate(118.1 152.4) rotate(17.5) scale(1.23)"/>
+<use href="#bush" transform="translate(116.1 156.1) rotate(-22.9) scale(1.54)"/>
+<use href="#bush" transform="translate(89.8 136.4) rotate(24.6) scale(0.93)"/>
+<use href="#bush" transform="translate(124.7 148.2) rotate(-16.6) scale(1.11)"/>
+<use href="#bush" transform="translate(223.9 128.9) rotate(17.9) scale(1.15)"/>
+<use href="#bush" transform="translate(189.3 128.6) rotate(20.8) scale(1.11)"/>
+<use href="#bush" transform="translate(188.0 127.3) rotate(-12.3) scale(1.43)"/>
+<use href="#bush" transform="translate(212.1 122.0) rotate(8.4) scale(0.54)"/>
+<use href="#bush" transform="translate(189.6 116.0) rotate(-29.0) scale(0.82)"/>
+<use href="#bush" transform="translate(183.8 128.0) rotate(-11.8) scale(0.49)"/>
+<use href="#bush" transform="translate(180.8 130.6) rotate(8.2) scale(1.33)"/>
+<use href="#bush" transform="translate(225.8 125.1) rotate(6.4) scale(1.12)"/>
+<use href="#bush" transform="translate(195.0 136.1) rotate(-13.8) scale(0.60)"/>
+<use href="#bush" transform="translate(213.5 132.0) rotate(-4.9) scale(1.60)"/>
+<use href="#bush" transform="translate(224.6 127.8) rotate(-11.0) scale(1.26)"/>
+<use href="#bush" transform="translate(196.9 117.1) rotate(-11.7) scale(1.19)"/>
+<use href="#bush" transform="translate(219.0 118.8) rotate(-10.3) scale(1.57)"/>
+<use href="#bush" transform="translate(203.2 138.2) rotate(-14.2) scale(0.79)"/>
+<use href="#bush" transform="translate(205.4 120.5) rotate(-29.3) scale(1.32)"/>
+<use href="#bush" transform="translate(221.3 117.9) rotate(-28.2) scale(0.82)"/>
+<use href="#bush" transform="translate(210.2 122.1) rotate(7.4) scale(0.88)"/>
+<use href="#bush" transform="translate(209.6 123.0) rotate(-6.1) scale(0.99)"/>
+<use href="#bush" transform="translate(182.8 130.6) rotate(-15.4) scale(0.93)"/>
+<use href="#bush" transform="translate(202.4 122.3) rotate(-18.7) scale(1.15)"/>
+<use href="#bush" transform="translate(144.3 79.7) rotate(-14.4) scale(1.31)"/>
+<use href="#bush" transform="translate(127.7 84.3) rotate(-16.2) scale(1.44)"/>
+<use href="#bush" transform="translate(134.6 58.2) rotate(-18.0) scale(1.39)"/>
+<use href="#bush" transform="translate(143.0 74.8) rotate(-21.9) scale(1.50)"/>
+<use href="#bush" transform="translate(98.3 74.3) rotate(20.9) scale(1.46)"/>
+<use href="#bush" transform="translate(137.7 77.8) rotate(-14.9) scale(1.08)"/>
+<use href="#bush" transform="translate(147.5 78.9) rotate(-12.1) scale(1.58)"/>
+<use href="#bush" transform="translate(119.4 67.9) rotate(-20.5) scale(0.69)"/>
+<use href="#bush" transform="translate(96.6 59.5) rotate(-21.1) scale(1.27)"/>
+<use href="#bush" transform="translate(124.2 55.8) rotate(-20.9) scale(1.32)"/>
+<use href="#bush" transform="translate(121.9 81.1) rotate(22.9) scale(0.53)"/>
+<use href="#bush" transform="translate(147.7 80.3) rotate(-6.4) scale(0.84)"/>
+<use href="#bush" transform="translate(110.5 79.1) rotate(13.1) scale(1.27)"/>
+<use href="#bush" transform="translate(139.6 74.9) rotate(24.5) scale(0.63)"/>
+<use href="#bush" transform="translate(96.9 70.8) rotate(-10.3) scale(0.82)"/>
+<use href="#bush" transform="translate(152.1 72.7) rotate(-5.5) scale(0.64)"/>
+<use href="#bush" transform="translate(138.4 64.6) rotate(16.0) scale(0.49)"/>
+<use href="#bush" transform="translate(96.2 72.9) rotate(-2.0) scale(1.34)"/>
+<use href="#bush" transform="translate(98.7 80.4) rotate(12.2) scale(0.78)"/>
+<use href="#bush" transform="translate(141.5 82.9) rotate(3.0) scale(1.02)"/>
+<use href="#bush" transform="translate(142.3 305.5) rotate(0.0) scale(0.88)"/>
+<use href="#sprig" transform="translate(142.3 305.5) rotate(-34.9) scale(0.70)"/>
+<use href="#bush" transform="translate(178.8 312.3) rotate(0.0) scale(1.11)"/>
+<use href="#sprig" transform="translate(178.8 312.3) rotate(-1.1) scale(1.02)"/>
+<use href="#bush" transform="translate(199.0 314.7) rotate(0.0) scale(1.66)"/>
+<use href="#sprig" transform="translate(199.0 314.7) rotate(41.3) scale(1.03)"/>
+<use href="#bush" transform="translate(128.7 293.3) rotate(0.0) scale(0.67)"/>
+<use href="#sprig" transform="translate(128.7 293.3) rotate(-17.6) scale(0.91)"/>
+<use href="#bush" transform="translate(189.1 320.9) rotate(0.0) scale(1.09)"/>
+<use href="#sprig" transform="translate(189.1 320.9) rotate(-22.0) scale(1.11)"/>
+<use href="#bush" transform="translate(60.0 285.0) rotate(0.0) scale(0.67)"/>
+<use href="#sprig" transform="translate(60.0 285.0) rotate(39.8) scale(0.83)"/>
+<use href="#bush" transform="translate(53.7 275.8) rotate(0.0) scale(1.45)"/>
+<use href="#sprig" transform="translate(53.7 275.8) rotate(47.1) scale(1.25)"/>
+<use href="#bush" transform="translate(80.4 281.6) rotate(0.0) scale(1.08)"/>
+<use href="#sprig" transform="translate(80.4 281.6) rotate(-10.2) scale(0.98)"/>
+<use href="#bush" transform="translate(78.1 293.2) rotate(0.0) scale(0.72)"/>
+<use href="#sprig" transform="translate(78.1 293.2) rotate(-9.8) scale(0.80)"/>
+<use href="#bush" transform="translate(134.7 303.6) rotate(0.0) scale(0.99)"/>
+<use href="#sprig" transform="translate(134.7 303.6) rotate(43.7) scale(0.53)"/>
+<use href="#bush" transform="translate(178.4 317.8) rotate(0.0) scale(1.33)"/>
+<use href="#sprig" transform="translate(178.4 317.8) rotate(34.0) scale(1.34)"/>
+<use href="#bush" transform="translate(189.4 315.9) rotate(0.0) scale(1.14)"/>
+<use href="#sprig" transform="translate(189.4 315.9) rotate(-32.2) scale(1.22)"/>
+<use href="#bush" transform="translate(111.9 294.6) rotate(0.0) scale(1.43)"/>
+<use href="#sprig" transform="translate(111.9 294.6) rotate(17.9) scale(0.49)"/>
+<use href="#bush" transform="translate(145.9 299.2) rotate(0.0) scale(0.71)"/>
+<use href="#sprig" transform="translate(145.9 299.2) rotate(19.5) scale(1.16)"/>
+<use href="#bush" transform="translate(44.1 278.4) rotate(0.0) scale(1.14)"/>
+<use href="#sprig" transform="translate(44.1 278.4) rotate(40.2) scale(0.71)"/>
+<use href="#bush" transform="translate(147.3 301.7) rotate(0.0) scale(0.75)"/>
+<use href="#sprig" transform="translate(147.3 301.7) rotate(7.6) scale(0.57)"/>
+<use href="#bush" transform="translate(51.6 275.1) rotate(0.0) scale(1.48)"/>
+<use href="#sprig" transform="translate(51.6 275.1) rotate(-51.2) scale(0.79)"/>
+<use href="#bush" transform="translate(94.6 296.2) rotate(0.0) scale(0.66)"/>
+<use href="#sprig" transform="translate(94.6 296.2) rotate(-35.7) scale(1.33)"/>
+<use href="#bush" transform="translate(166.5 308.9) rotate(0.0) scale(1.15)"/>
+<use href="#sprig" transform="translate(166.5 308.9) rotate(16.3) scale(0.70)"/>
+<use href="#bush" transform="translate(65.6 277.3) rotate(0.0) scale(1.03)"/>
+<use href="#sprig" transform="translate(65.6 277.3) rotate(46.6) scale(0.71)"/>
+<use href="#bush" transform="translate(197.0 314.8) rotate(0.0) scale(1.18)"/>
+<use href="#sprig" transform="translate(197.0 314.8) rotate(51.3) scale(1.32)"/>
+<use href="#bush" transform="translate(170.3 316.2) rotate(0.0) scale(1.28)"/>
+<use href="#sprig" transform="translate(170.3 316.2) rotate(-35.3) scale(1.02)"/>
+<use href="#bush" transform="translate(52.0 274.0) rotate(0.0) scale(1.21)"/>
+<use href="#sprig" transform="translate(52.0 274.0) rotate(-13.0) scale(0.57)"/>
+<use href="#bush" transform="translate(159.2 308.3) rotate(0.0) scale(1.42)"/>
+<use href="#sprig" transform="translate(159.2 308.3) rotate(22.5) scale(0.67)"/>
+<use href="#bush" transform="translate(175.3 307.1) rotate(0.0) scale(0.99)"/>
+<use href="#sprig" transform="translate(175.3 307.1) rotate(-11.6) scale(1.11)"/>
+<use href="#bush" transform="translate(99.5 295.7) rotate(0.0) scale(1.29)"/>
+<use href="#sprig" transform="translate(99.5 295.7) rotate(6.6) scale(0.67)"/>
+<use href="#bush" transform="translate(165.6 310.2) rotate(0.0) scale(0.91)"/>
+<use href="#sprig" transform="translate(165.6 310.2) rotate(27.0) scale(1.02)"/>
+<use href="#bush" transform="translate(120.1 296.4) rotate(0.0) scale(1.16)"/>
+<use href="#sprig" transform="translate(120.1 296.4) rotate(-20.2) scale(1.18)"/>
+<use href="#bush" transform="translate(160.1 306.8) rotate(0.0) scale(0.88)"/>
+<use href="#sprig" transform="translate(160.1 306.8) rotate(45.3) scale(0.87)"/>
+<use href="#bush" transform="translate(153.5 302.7) rotate(0.0) scale(1.40)"/>
+<use href="#sprig" transform="translate(153.5 302.7) rotate(34.4) scale(1.03)"/>
+<use href="#bush" transform="translate(90.1 286.8) rotate(0.0) scale(0.67)"/>
+<use href="#sprig" transform="translate(90.1 286.8) rotate(-52.6) scale(0.58)"/>
+<use href="#bush" transform="translate(183.9 309.7) rotate(0.0) scale(1.17)"/>
+<use href="#sprig" transform="translate(183.9 309.7) rotate(-31.7) scale(0.66)"/>
+<use href="#bush" transform="translate(159.9 303.4) rotate(0.0) scale(1.31)"/>
+<use href="#sprig" transform="translate(159.9 303.4) rotate(24.1) scale(0.48)"/>
+<use href="#bush" transform="translate(55.4 281.2) rotate(0.0) scale(1.47)"/>
+<use href="#sprig" transform="translate(55.4 281.2) rotate(-28.3) scale(0.69)"/>
+<use href="#bush" transform="translate(120.1 297.6) rotate(0.0) scale(1.44)"/>
+<use href="#sprig" transform="translate(120.1 297.6) rotate(-10.2) scale(0.50)"/>
+<use href="#bush" transform="translate(26.8 280.3) rotate(0.0) scale(0.79)"/>
+<use href="#sprig" transform="translate(26.8 280.3) rotate(-43.9) scale(1.05)"/>
+<use href="#bush" transform="translate(109.9 291.4) rotate(0.0) scale(1.31)"/>
+<use href="#sprig" transform="translate(109.9 291.4) rotate(-8.0) scale(1.25)"/>
+<use href="#bush" transform="translate(142.2 306.4) rotate(0.0) scale(1.33)"/>
+<use href="#sprig" transform="translate(142.2 306.4) rotate(48.6) scale(1.11)"/>
+<use href="#bush" transform="translate(98.6 284.9) rotate(0.0) scale(0.67)"/>
+<use href="#sprig" transform="translate(98.6 284.9) rotate(-14.8) scale(0.58)"/>
+<use href="#bush" transform="translate(176.8 306.1) rotate(0.0) scale(1.55)"/>
+<use href="#sprig" transform="translate(176.8 306.1) rotate(-43.9) scale(0.51)"/>
+<use href="#bush" transform="translate(115.6 293.4) rotate(0.0) scale(1.20)"/>
+<use href="#sprig" transform="translate(115.6 293.4) rotate(42.0) scale(0.72)"/>
+<use href="#bush" transform="translate(74.5 289.2) rotate(0.0) scale(0.97)"/>
+<use href="#sprig" transform="translate(74.5 289.2) rotate(29.6) scale(0.54)"/>
+<use href="#bush" transform="translate(59.8 276.8) rotate(0.0) scale(1.50)"/>
+<use href="#sprig" transform="translate(59.8 276.8) rotate(-26.6) scale(0.48)"/>
+<use href="#bird" transform="translate(242.0 34.0) rotate(5.0) scale(0.79)"/>
+<use href="#bird" transform="translate(282.0 51.0) rotate(-7.0) scale(0.50)"/>
+<use href="#bird" transform="translate(274.0 22.0) rotate(6.0) scale(0.46)"/>
+<use href="#bird" transform="translate(519.0 42.0) rotate(2.0) scale(0.66)"/>
+<use href="#bird" transform="translate(540.0 32.0) rotate(4.0) scale(0.40)"/>
+<ellipse cx="319.0" cy="343.0" rx="126.0" ry="0.8" fill="#173f36"/>
+<ellipse cx="320.5" cy="349.0" rx="77.5" ry="0.8" fill="#173f36"/>
+<ellipse cx="356.0" cy="356.0" rx="20.0" ry="0.8" fill="#173f36"/>
+<ellipse cx="464.0" cy="340.0" rx="14.0" ry="0.8" fill="#173f36"/>
+<ellipse cx="135.0" cy="334.0" rx="21.0" ry="0.8" fill="#173f36"/>
+</svg>

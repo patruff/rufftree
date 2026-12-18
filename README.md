@@ -1,6 +1,6 @@
 # Ruff Family Archive
 
-[Welcome and voice guide](https://patgpt.us/) · [Explore the tree](https://patgpt.us/index.html#patrick) · [Find a cousin](https://family.patgpt.us/cousins.html) · [See the graph](https://family.patgpt.us/graph.html)
+[Welcome and voice guide](https://patgpt.us/) · [Irish Family](https://family.patgpt.us/irish-family.html) · [Explore the tree](https://patgpt.us/index.html#patrick) · [Find a cousin](https://family.patgpt.us/cousins.html) · [See the graph](https://family.patgpt.us/graph.html)
 
 Search for a name to center the tree on that person. Select a card to open another branch. The cousins page follows Patrick’s parents to their siblings and then to each recorded child. Empty branches are gaps in our information.
 
@@ -42,7 +42,7 @@ The browser connects OpenAI Realtime function calls to the authenticated MCP rou
 
 ## Publishing
 
-The [AWS workflow](.github/workflows/publish-family.yml) publishes only the nine files in the validated build on main. The publishing role uses GitHub OIDC, restricted to the repository’s main branch and those S3 object keys. The deployment variables are `RUFFTREE_BUCKET` and `RUFFTREE_PUBLISH_ROLE`. The [CloudFormation templates](infra/) run in us-east-1. The website stack takes the existing zone, host, login digest and signed Lambda URL domain. Preserve the current parameter values on updates. The voice service and instructions for credential rotation are maintained in the private archive.
+The [AWS workflow](.github/workflows/publish-family.yml) publishes only the eleven files in the validated build on main. The publishing role uses GitHub OIDC, restricted to the repository’s main branch and those S3 object keys. The deployment variables are `RUFFTREE_BUCKET` and `RUFFTREE_PUBLISH_ROLE`. The [CloudFormation templates](infra/) run in us-east-1. The website stack takes the existing zone, host, login digest and signed Lambda URL domain. Preserve the current parameter values on updates. The voice service and instructions for credential rotation are maintained in the private archive.
 
 For a local preview open [the welcome page](http://127.0.0.1:8000/welcome.html). A static server supports local browsing and the sample answers. Only the deployed host has voice credentials and an authenticated signaling route.
 

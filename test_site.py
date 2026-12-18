@@ -1,7 +1,9 @@
 import copy
 import json
+import re
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from build_site import ASSETS, ROOT, build, check
 from validate_tree import first_cousins, validate
@@ -24,6 +26,27 @@ class SiteTest(unittest.TestCase):
             data=copy.deepcopy(self.data)
             data['family']['people']['patrick'][field]='placeholder'
             self.assertRaises(ValueError, check, data)
+
+    def test_irish_family(self):
+        page=(ROOT/'irish-family.html').read_text()
+        for name in ('welcome','index','graph','cousins','irish-family'):
+            html=(ROOT/(name+'.html')).read_text()
+            self.assertIn('href="irish-family.html"',html.split('</nav>')[0])
+        self.assertIn('mayo.svg',ASSETS)
+        ET.parse(ROOT/'mayo.svg')
+        for name in ('irish-family.html','mayo.svg'):
+            self.assertIn(name,(ROOT/'.github/workflows/publish-family.yml').read_text())
+            self.assertIn('/'+name+"'",(ROOT/'infra/publisher.yml').read_text())
+        ids=re.findall(r'\bid="([^"]+)"',page)
+        self.assertEqual(len(ids),len(set(ids)))
+        for anchor in re.findall(r'href="#([^"]+)"',page):
+            self.assertIn(anchor,ids)
+        self.assertEqual(re.findall(r'href="index.html#([^"]+)" class="person"',page),
+                         ['patrick','joe_sr','grandmother_ruff'])
+        self.assertTrue({'martin_mclaughlin','winifred_mclaughlin'} <=
+                        set(self.people['grandmother_ruff']['parentIds']))
+        self.assertIn('/api/irish-family',page)
+        self.assertNotIn('innerHTML',page)
 
     def test_links(self):
         self.assertFalse(validate(self.data))

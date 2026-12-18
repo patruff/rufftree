@@ -29,6 +29,8 @@ Resources:
                 Resource:
                   - !Sub 'arn:aws:s3:::${Bucket}/family_tree.json'
                   - !Sub 'arn:aws:s3:::${Bucket}/graph.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/irish-family.html'
+                  - !Sub 'arn:aws:s3:::${Bucket}/mayo.svg'
                   - !Sub 'arn:aws:s3:::${Bucket}/cousins.html'
                   - !Sub 'arn:aws:s3:::${Bucket}/index.html'
                   - !Sub 'arn:aws:s3:::${Bucket}/welcome.html'

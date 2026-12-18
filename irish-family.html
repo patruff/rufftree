@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20width%3D%2244%22%20height%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%23163f36%22%20stroke-width%3D%221.55%22%20stroke-linecap%3D%22round%22%20aria-hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2220.5%22/%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M22%2036V16m0%2010L12%2016m10%2010%2010-10M16%2036h12M9%2024q3%209%2013%207-4-8-13-7ZM35%2024q-3%209-13%207%204-8%2013-7ZM22%2018q-6-6%200-12%206%206%200%2012ZM18%2022q0-9-9-10%200%209%209%2010ZM26%2022q0-9%209-10%200%209-9%2010Z%22/%3E%0A%20%20%20%20%20%20%20%20%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153f36">
+<title>Irish Family | Ruff Family Archive</title>
+<style>
+/* Page styles scoped to the Irish chapter. */
+:root{--ink:#143e34;--fir:#143e34;--pale:#f9f7ee;--milk:#fffef9;--body:#344e44;--clay:#955325;--brass:#d6b373;--line:#cbd4bf;--stem:#91a58b;--type:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body,h1,h2,h3,h4,p,ol,ul,dl,dd,figure,blockquote{margin:0}
+body{background:var(--pale);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+h1,h2,h3,h4{font:normal 1em/1.1 var(--type);letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(30px,3.05vw,43px)}
+h3{font-size:clamp(24px,2.3vw,32px)}
+a,button{font:inherit;color:inherit;touch-action:manipulation}
+a{text-decoration-color:#819786;text-underline-offset:4px}
+a:hover{color:var(--clay);text-decoration-color:currentColor}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #b87627;outline-offset:4px}
+button{background:none;border:0;padding:0}
+button,summary{cursor:pointer}
+[hidden]{display:none!important}
+.frame{width:min(1152px,91%);margin-inline:auto}
+header{background:#153f36;color:#fffcf2}
+.bar,.brand,nav,.actions,.pill,.listen,.eyebrow,.head,.refs,summary,.closing,footer{display:flex;align-items:center}
+.bar,.head,.closing,footer{justify-content:space-between;gap:18px}
+.bar{min-height:82px}
+.brand{font:23px var(--type);gap:12px;text-decoration:none}
+.brand svg{color:#d8bc84}
+nav{gap:28px;font-size:14px;font-weight:500}
+nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav [aria-current]{border-color:#dec08c;color:#ffe1a7}
+header a:hover{color:#ffe1a7}
+.hero{display:grid;grid-template-columns:.91fr 1.09fr;align-items:center;gap:0;padding:36px 0 35px}
+.hero img{width:100%;height:auto;display:block}
+.eyebrow,.tag{font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--clay)}
+.eyebrow{gap:12px}
+.eyebrow:before{content:"";width:32px;border-top:1.5px solid #ae7138}
+h1{font-size:clamp(57px,6.3vw,88px);letter-spacing:-.055em;margin:12px 0 16px}
+h1 em{color:var(--clay);font-weight:400}
+.lede{max-width:44ch;font-size:clamp(16px,1.4vw,19px);line-height:1.62;color:#475f53}
+.actions{gap:23px;margin-top:24px;flex-wrap:wrap}
+.pill,.listen,.fold{gap:9px;font-size:15px;font-weight:650;text-decoration:none}
+.pill{padding:13px 20px;border-radius:30px;background:var(--fir);color:white;box-shadow:0 3px 0 #0b211b15}
+.pill:hover{color:white;background:#26604e}
+.pill svg{color:#f0d39b}
+.listen:hover,.fold:hover{color:var(--clay)}
+.listen svg,.pill svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#listen-note{font-size:13px;color:var(--clay);margin:8px 0 0}
+#tree{border-top:1px solid #bbc9b5;padding:30px 0 42px}
+.head{align-items:baseline}
+.fold{color:var(--fir);border-bottom:1px solid #a0b39d;flex-shrink:0}
+.lineage{display:grid;grid-template-columns:1fr 1fr 1.18fr;gap:64px;padding:0;list-style:none;max-width:1020px;margin:30px auto 0}
+.lineage li{position:relative;display:flex}
+.lineage li+li:before{content:"";position:absolute;width:64px;right:100%;height:1px;background:var(--stem);top:50%}
+.lineage li+li:after{content:"";width:6px;height:6px;border:solid var(--stem);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);position:absolute;right:calc(100% + 1px);top:calc(50% - 3px)}
+.person{padding:17px clamp(13px,1.5vw,24px);display:flex;gap:13px;align-items:center;border:1px solid #ced7c7;background:var(--milk);width:100%;border-radius:13px;text-decoration:none;line-height:1.35}
+.person strong{display:block;font:normal clamp(19px,1.56vw,24px)/1.12 var(--type);letter-spacing:-.02em}
+.person small{display:block;margin-top:5px;font-size:13px;color:#52675a}
+.person i{display:grid;place-items:center;font:18px var(--type);width:49px;height:49px;background:#e7eddc;border-radius:50%;flex-shrink:0}
+.person:hover{border-color:var(--clay)}
+.nora .person{border-color:var(--fir);background:var(--fir);color:var(--milk)}
+.nora small{color:#daead5}.nora i{background:#315647;color:#f9d9a8}
+.nora .person:hover{background:#255844}
+.twig{height:56px;width:100%;display:block;overflow:visible}
+.twig path{stroke:var(--stem);stroke-width:1.35;fill:none;vector-effect:non-scaling-stroke}
+.twig circle{fill:var(--stem)}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:22px}
+.branches>details>summary{min-height:116px}
+@media(max-width:740px){.branches>details>summary{min-height:78px}}
+details{border:1px solid var(--line);background:var(--milk);border-radius:15px;min-width:0}
+summary{gap:13px;position:relative;list-style:none;padding:20px 19px;text-wrap:balance;border-radius:inherit;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;font:24px/1 var(--type);width:28px;height:28px;text-align:center;color:var(--fir);border:1px solid #c2d0bb;border-radius:50%;flex-shrink:0}
+summary:hover:after,details[open]>summary:after{color:white;background:var(--fir);border-color:var(--fir)}
+details[open]>summary:after{content:"−"}
+details[open]{border-color:#98ae97}
+summary b{font:normal clamp(20px,1.8vw,25px)/1.2 var(--type);letter-spacing:-.022em}
+summary small{display:block;color:#576b5c;font:500 13px/1.4 system-ui,sans-serif;margin-top:5px}
+.seal{width:47px;height:47px;display:grid;place-items:center;background:#f6e7cb;color:#995d26;border-radius:50%;flex-shrink:0}
+.seal svg{width:27px;height:27px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+details:nth-child(2) .seal{background:#e1ecd9;color:#396546}
+details:nth-child(3) .seal{background:#dfecea;color:#315e5d}
+.inside{margin:0 21px;padding:15px 0 20px;border-top:1px solid var(--line);color:var(--body);font-size:14px}
+.inside h4{font-size:21px;margin-bottom:6px;color:var(--fir)}
+.inside p+p{margin-top:10px}
+.chain{padding:0 0 0 16px;margin:18px 0 18px 6px;list-style:none;border-left:1px solid var(--stem)}
+.chain li{position:relative;margin:0 0 13px;line-height:1.52}
+.chain li:last-child{margin-bottom:0}
+.chain li:before{content:"";position:absolute;left:-17px;top:11px;background:var(--stem);height:1px;width:10px}
+.chain b{display:block;font-weight:650;color:var(--ink)}
+.chain .focus{color:var(--clay)}
+.inside details{margin-top:13px;background:#f2f5eb;border:0;border-radius:8px}
+.inside summary{gap:8px;padding:12px 13px;font-size:14px;font-weight:650;text-wrap:initial}
+.inside summary:after{font-size:19px;width:22px;height:22px}
+.inside section{padding:0 14px 14px}
+.inside section .chain{margin-bottom:4px}
+.inside .tag{margin:10px 0 5px;font-size:10px;display:block}
+.jump{display:inline-block;margin:15px 0 2px;font-weight:600;font-size:14px}
+.key{text-align:center;margin-top:18px;font-size:14px;color:#51695c}
+.key i{display:inline-block;width:25px;border-top:2px dashed #af895d;vertical-align:middle;margin-right:6px}
+#story{border-top:1px solid #bdcbb6}
+#story>.head{padding:46px 0 14px}
+.chapter{padding:35px 0 41px;display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:start;gap:8%;border-bottom:1px solid #ccd5c3}
+.chapter h3{margin:8px 0 15px}
+.prose p{font:normal clamp(17px,1.37vw,20px)/1.65 var(--type);color:#2e453a;max-width:64ch}
+.prose p+p{margin-top:14px}
+.refs{margin-top:19px;gap:8px 17px;flex-wrap:wrap;font-size:13px;font-weight:600}
+aside{background:#edf1e4;padding:24px;border-radius:13px;font-size:15px;color:var(--body)}
+aside h4{font-size:23px;margin-bottom:10px;color:var(--ink)}
+aside p+p{margin-top:12px}
+aside .tag{display:block;margin-bottom:8px}
+aside.warm{background:#f4ebd9}
+.homes{margin:20px 0 14px;display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.homes span{padding:10px;border:1px solid #d4c6ae;background:#fcf8ee;text-align:center;border-radius:2px}
+.homes b{display:block;font:25px var(--type);color:#854a22}
+.homes small{font-size:13px}
+.bars{height:138px;display:flex;align-items:flex-end;border-bottom:1px solid #91a58b;gap:5px;padding-top:25px;margin:4px 0 34px}
+.bars span{flex:1;position:relative;display:block;background:#84a182;border-radius:3px 3px 0 0}
+.bars .chosen{background:var(--fir)}
+.bars b,.bars i{width:100%;position:absolute;left:0;text-align:center;color:#425647;bottom:100%;font:600 12px/1.8 system-ui,sans-serif}
+.bars i{top:103%;font-size:10px;font-weight:500}
+.bars .chosen b,.bars .chosen i{color:var(--ink);font-weight:800}
+.closing{margin-block:40px;gap:20px;flex-wrap:wrap}
+.closing p{max-width:61ch;color:var(--body);margin-top:9px}
+.closing .actions{margin:0}
+footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;color:var(--body)}
+@media(max-width:1060px){
+ .branches{gap:13px}summary{gap:10px;padding:16px 13px} .seal{width:38px;height:38px}.seal svg{width:23px;height:23px}
+ .person{gap:10px}.person i{width:38px;height:38px;font-size:15px}.chapter{gap:5%;grid-template-columns:1fr 37%}
+ .actions{gap:16px}.pill{padding:12px 17px}
+}
+@media(max-width:880px){
+ .bar{flex-direction:column;align-items:flex-start;padding-top:15px;gap:5px}.brand svg{width:34px;height:34px}nav{gap:0 18px;flex-wrap:wrap;font-size:14px}
+ .hero{grid-template-columns:1.05fr 1fr;padding-block:28px}.hero img{width:104%;margin-left:-3%}.hero .actions{gap:14px}
+ .lineage{gap:28px}.lineage li+li:before{width:28px}.person{padding:13px 10px}.person strong{font-size:17px}.person small{font-size:12px}.person i{width:32px;height:32px}
+ .seal{display:none}.chapter{gap:4%;grid-template-columns:1fr 42%}.bars{gap:3px}.inside{margin:0 14px}
+}
+@media(max-width:740px){
+ .hero{display:flex;flex-direction:column-reverse;padding:10px 0 28px;text-align:center}
+ .hero img{width:min(79vw,330px);margin:0}.eyebrow{justify-content:center;font-size:10px;gap:8px}.eyebrow:before{display:none}
+ h1{font-size:clamp(49px,11vw,65px);margin:6px 0 12px}.lede{max-width:44ch;font-size:16px;margin:auto}
+ .actions{justify-content:center;margin-top:18px}.listen,.pill{font-size:14px}.hero .actions{gap:19px}
+ .lineage{display:block;margin:20px 0 0}.lineage li+li{margin-top:15px}.lineage li+li:before{width:1px;height:15px;right:auto;left:36px;top:-15px}.lineage li+li:after{display:none}
+ .person{padding:10px 14px;gap:14px}.person i{width:42px;height:42px;font-size:16px}.person strong{font-size:20px}.person small{margin-top:2px}
+ .twig{display:none}.branches{display:block;border-left:1px solid var(--stem);margin:0 0 0 36px;padding:15px 0 0 20px}
+ .branches>details{position:relative}.branches>details+details{margin-top:13px}
+ .branches>details:before{content:"";position:absolute;width:21px;right:100%;top:38px;border-top:1px solid var(--stem)}
+ .branches>details:last-child:after{content:"";position:absolute;right:calc(100% + 20px);width:3px;top:39px;height:calc(100% - 37px);background:var(--pale)}
+ .seal{display:grid}.chapter{grid-template-columns:1fr;gap:24px;padding:28px 0}
+ .head{align-items:center;gap:11px}.head h2{font-size:28px}.fold{font-size:13px}.key{text-align:left;font-size:13px}
+ #tree{padding:23px 0 30px}#story>.head{padding:28px 0 0}
+ .closing,footer{align-items:start;flex-direction:column}.bars{gap:6px}.inside{margin:0 18px}
+}
+@media(max-width:470px){nav{gap:0 12px;font-size:13px}.brand{font-size:21px}.head h2{font-size:26px}aside{padding:19px}.seal{width:34px;height:34px}.branches{margin-left:19px;padding-left:18px}.branches>details:before{width:19px}.branches>details:last-child:after{right:calc(100% + 18px)}}
+@media(max-width:385px){nav{gap:0 9px;font-size:12px}.seal{display:none}.hero .actions{gap:12px}.pill{padding:10px 13px}.brand{font-size:20px}.head h2{font-size:23px}aside{padding:14px}}
+@media print{header,.actions,button,footer,.closing,.twig{display:none!important}.hero{padding:0}.chapter,.branches{display:block}.chapter,aside,details{break-inside:avoid;margin-bottom:12px}body{background:white}}
+</style>
+</head>
+<body>
+<header><div class="bar frame">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 44 44" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+          <circle cx="22" cy="22" r="20.5"/>
+          <path d="M22 36V16m0 10L12 16m10 10 10-10M16 36h12M9 24q3 9 13 7-4-8-13-7ZM35 24q-3 9-13 7 4-8 13-7ZM22 18q-6-6 0-12 6 6 0 12ZM18 22q0-9-9-10 0 9 9 10ZM26 22q0-9 9-10 0 9-9 10Z"/>
+        </svg>
+        Ruff Family Archive
+      </a>
+
+<nav aria-label="Family archive">
+<a href="/">Welcome</a><a href="irish-family.html" aria-current="page">Irish Family</a><a href="cousins.html">Cousins</a><a href="index.html#patrick">Family tree</a><a href="graph.html#patrick">Graph</a>
+</nav></div></header>
+<main class="frame">
+<section class="hero" aria-labelledby="title">
+<div>
+<p class="eyebrow">Wilmington &nbsp; / &nbsp; County Mayo</p>
+<h1 id="title">Irish <em>Family</em></h1>
+<p class="lede">Follow Patrick Ruff through his father Joe and his grandmother Nora, from a block of houses in Delaware to a two-room home in the west of Ireland.</p>
+<div class="actions"><a class="pill" href="#tree">Explore the tree <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+<button class="listen" id="listen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Listen to the story</span></button></div>
+<p id="listen-note" role="status" hidden></p>
+</div>
+<img src="mayo.svg" width="1300" height="740" alt="An illustration of a whitewashed cottage, sheep and the hills of Mayo">
+</section>
+<section id="tree" aria-labelledby="treetitle">
+<div class="head"><h2 id="treetitle">Nora’s family tree</h2><button id="fold" class="fold" hidden>Expand all</button></div>
+<ol class="lineage" aria-label="Patrick’s direct line. Open a name in the main family tree.">
+<li><a href="index.html#patrick" class="person"><i aria-hidden="true">PR</i><span><strong>Patrick Ruff</strong><small>Starting point</small></span></a></li>
+<li><a href="index.html#joe_sr" class="person"><i aria-hidden="true">JR</i><span><strong>Joseph “Joe” Ruff</strong><small>Patrick’s father</small></span></a></li>
+<li class="nora"><a href="index.html#grandmother_ruff" class="person"><i aria-hidden="true">NR</i><span><strong>Nora McLaughlin Ruff</strong><small>Joe’s mother · 1912–1955</small></span></a></li>
+</ol>
+<svg class="twig" aria-hidden="true" viewBox="0 0 1152 56" preserveAspectRatio="none"><path d="M920 0V22Q920 28 914 28H197Q185 28 185 40V56"/><path d="M914 28H950Q967 28 967 45V56" style="stroke:#a47441;stroke-dasharray:5 4"/><path d="M576 28V56" style="stroke:#a47441;stroke-dasharray:5 4"/><circle cx="920" cy="28" r="3.4"/></svg>
+<div class="branches">
+<details id="wilmington">
+<summary><span class="seal"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9M6 12v12h16V12M11 24v-8h6v8M19 8V5h3v6"/></svg></span><span><b>McLaughlins</b><small>Wilmington · Nora’s family</small></span></summary>
+<div class="inside">
+<p class="tag">Nora’s parents</p>
+<h4>Martin &amp; Winifred McLaughlin</h4>
+<p>Both were born in Ireland. Martin worked at a telephone office in 1930 and as a stationary engineer in the leather industry in 1940. Gallagher was probably Winifred’s maiden name.</p>
+<ul class="chain">
+<li><b>Mary McLaughlin Lank</b>Telephone operator. Married Frank Lank, a plumber who grew up on the same block.</li>
+<li><b class="focus">Nora McLaughlin Ruff</b>Married Eugene Frank Ruff, a railroad freight conductor. Their son Joe was Patrick’s dad.</li>
+<li><b>Winifred McLaughlin Donahue</b>Married John S. Donahue. The family remembers her as the aunt who raised Joe.</li>
+<li><b>James McLaughlin</b>Worked as a mechanic’s helper in an auto repair shop.</li>
+<li><b>Joseph McLaughlin</b>One month old in 1920. We haven’t traced Nora’s brother beyond this entry.</li>
+<li><b>John McLaughlin</b>A plumber’s apprentice at 17. The family credits John with taking the 1948 photograph.</li>
+</ul>
+<details><summary>A possible clue to Martin’s mother</summary><section>In nearby Carrowkeribly, Honora McLoughlin was a widowed farmer with a son Martin, 16, in 1901. A labourer of that name administered Honor’s estate in 1907. We have yet to connect him to Wilmington.<div class="refs"><a href="https://api-census.nationalarchives.ie/census/image/nai001056970.pdf" target="_blank" rel="noopener noreferrer">1901 return</a><a href="https://www.willcalendars.nationalarchives.ie/reels/cwa/005014915/005014915_00209.pdf#page=1" target="_blank" rel="noopener noreferrer">Probate, entry 92</a></div></section></details>
+<a class="jump" href="#street">Read the Pleasant Street story ↓</a>
+</div>
+</details>
+<details id="treanlaur">
+<summary><span class="seal"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 25V11m0 6C5 17 3 11 3 7c7 0 11 5 11 10Zm0 4c8 0 11-5 11-10-7 0-11 4-11 10Zm0-10Q8 6 14 2q6 4 0 9Z"/></svg></span><span><b>Gallaghers &amp; Keavneys</b><small>Treanlaur · Family account</small></span></summary>
+<div class="inside">
+<p class="tag">The family’s Irish line</p>
+<h4>Michael &amp; Winnie Keavney</h4>
+<p>Michael, a farmer, was 87 and Winnie was 70 in 1901. The census places their daughter Mary and her husband John in their home.</p>
+<ul class="chain"><li><b>Mary Keavney &amp; John Gallagher</b>Patrick identifies this couple as his great-great-grandparents. Mary became a farmer. John worked as a farm labourer. Six Gallagher grandchildren appear in the Keavneys’ household.</li></ul>
+<details><summary>The Keavneys on the land</summary><section>Michael, born around 1813 or 1814 if his census age was accurate, shared his name with the man on plot 1f in 1856. That plot had the second-highest assessment in the townland. The same parish list names James and Patrick Keaveny in Bunnafinglas and John Keaveny in Corrower. We don’t know whether any were related.
+<div class="refs"><a href="https://www.failteromhat.com/griffiths/mayo/attymass.php" target="_blank" rel="noopener noreferrer">Attymass names</a><a href="https://griffiths.librariesireland.ie/record/914163" target="_blank" rel="noopener noreferrer">Plot 1f</a></div></section></details>
+<details><summary>Meet the six grandchildren</summary><section><ul class="chain">
+<li><b>Bridget, 20</b>Family notes say she became a nun in upstate New York. Her convent is still unknown.</li>
+<li><b class="focus">Winnie, 17</b>Patrick recognizes this as his family’s line. We believe she became Nora’s mother. The age recorded here differs by two years from the family birthday.</li>
+<li><b>Mary, 15</b>A schoolgirl. The family remembers Mary Agnes Gallagher as the sister who also went to America.</li>
+<li><b>Michael, 12</b>A pupil in 1901, later a farmer. He and his wife Bridget had two daughters at home in 1926.</li>
+<li><b>Kate, 9</b>Family notes connect her to the Reynolds family of Ballina. We’re looking for her marriage entry.</li>
+<li><b>Patrick, 7</b>A pupil in 1901. Ten years later he lived with his widowed mother and worked on the farm.</li>
+</ul></section></details>
+<details><summary>Bridget’s possible Murray family</summary><section>Bridget Murray lived in neighboring Carrowdoogan, also spelled Carradoogan. She was 18 in 1911. Her mother, also Bridget, and sister Annie were still farming there in 1926. The birth index suggests the younger Bridget married Michael Gallagher. The marriage entry would help confirm it.<div class="refs"><a href="https://api-census.nationalarchives.ie/census/image/nai002943141.pdf" target="_blank" rel="noopener noreferrer">1911 Murray family</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Carradoogan_2737_0005_0013_0_00025.pdf" target="_blank" rel="noopener noreferrer">1926 return</a></div></section></details>
+<a class="jump" href="#farm">Read the farm story ↓</a>
+</div>
+</details>
+<details id="cousins">
+<summary><span class="seal"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 24v-3q0-6 7-6t7 6v3M6 8a4 4 0 1 0 8 0 4 4 0 0 0-8 0M18 5q6 3 0 7m1 4q6 0 6 7"/></svg></span><span><b>Cousins &amp; in-laws</b><small>Killala &amp; Ballina · Open questions</small></span></summary>
+<div class="inside">
+<p class="tag">The Cortoon family</p>
+<h4>Michael &amp; Bridget Gallagher</h4>
+<p>A headstone in Killala names their daughters Winifred and Teresa. Their son John’s notice mentions five sisters. We’re still checking whether these parents are the couple on the Treanlaur farm in 1926.</p>
+<ul class="chain"><li><b>John Gallagher</b>Remembered by his community as a teacher. His family’s 2025 notice names three sons and one daughter.</li></ul>
+<div id="relatives" aria-live="polite"></div>
+<a class="jump" href="#killala">Read about Killala &amp; Ballina ↓</a>
+</div></details>
+</div>
+<p class="key"><i></i> Dashed lines follow family recollections and leads still being checked.</p>
+</section>
+<section id="story" aria-labelledby="storytitle">
+<div class="head"><h2 id="storytitle">From Pleasant Street to Treanlaur</h2></div>
+<article class="chapter" id="street">
+<div><p class="tag">01 &nbsp; / &nbsp; Wilmington, Delaware</p>
+<div class="prose"><h3>The woman with the cane</h3>
+<p>In a photograph taken in 1948, two women named Winifred appear together. One stands next to Nora. She’s Nora’s sister, the aunt who raised Joe. The other sits in the middle, holding a cane.</p>
+<p>The family’s written key calls the seated woman Winifred Gallagher and suggests she married one of Nora’s brothers. A single word on a later census changes how we read that picture. In 1950, Nora’s widowed father Martin shared his home with Mary Gallagher. Beside Mary’s name the enumerator wrote “sister-in-law.”</p>
+<p>Mary was the seated woman’s sister, according to the family. That makes the older Winifred a much better fit for Nora’s mother. Follow that clue to Mayo and four sisters come into view.</p>
+<p>On Nora’s own 1950 census line, the entry for her work is just one letter, H, for keeping house. The next seven lines tell us more. Seven children were at home, aged two to eleven. Eugene had put in 45 hours that week as a railroad freight conductor.</p></div>
+<div class="refs"><a href="https://archive.org/details/14thcensusofpopu203unit/page/n457/mode/1up" target="_blank" rel="noopener noreferrer">1920 household</a><a href="https://archive.org/details/15thcensus289unit/page/n990/mode/1up" target="_blank" rel="noopener noreferrer">1930 census</a><a href="https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/de/new-castle-county/ed/4-98/m-t0627-00552-00109.jpg" target="_blank" rel="noopener noreferrer">1940 occupations</a><a href="https://1950census.archives.gov/iiif/2/1950census%2F43290879-Delaware%2F43290879-Delaware-067736%2F43290879-Delaware-067736-0007.jpg/pct:0,15,62,31/1350,/0/default.jpg" target="_blank" rel="noopener noreferrer">1950 entry</a><a href="https://1950census.archives.gov/iiif/2/1950census%2F43290879-Delaware%2F43290879-Delaware-067716%2F43290879-Delaware-067716-0013.jpg/pct:0,14,100,30/2900,/0/default.jpg" target="_blank" rel="noopener noreferrer">Nora & Eugene</a></div></div>
+<aside class="warm"><span class="tag">One block, two families</span><h4>Neighbors at nineteen</h4><p>In 1930 Mary McLaughlin was a telephone operator. Frank Lank was a plumber. They lived on the same street, both aged 19, and married the next year.</p>
+<div class="homes"><span><b>1003</b><small>McLaughlins</small></span><span><b>1005</b><small>Lanks</small></span></div>
+<p>In 1940 Mary lived next door to her parents. Ten years later the two families were still neighbors.</p><div class="refs"><a href="https://archive.org/details/15thcensus289unit/page/n1007/mode/1up" target="_blank" rel="noopener noreferrer">Frank in 1930</a><a href="https://archivesfiles.delaware.gov/public-services/marriage-record-indices/1500-008-001-B.pdf#page=345" target="_blank" rel="noopener noreferrer">Marriage index</a><a href="https://1950census.archives.gov/iiif/2/1950census%2F43290879-Delaware%2F43290879-Delaware-067736%2F43290879-Delaware-067736-0007.jpg/pct:0,14,100,30/2900,/0/default.jpg" target="_blank" rel="noopener noreferrer">1950 neighbors</a></div></aside></article>
+<article class="chapter" id="farm"><div><p class="tag">02 &nbsp; / &nbsp; Attymass, County Mayo</p>
+<div class="prose"><h3>Ten people, two rooms, two languages</h3>
+<p>Treanlaur, or An Trian Láir, lies about nine kilometres southeast of Ballina. In 1856, seven occupiers appear on its valuation page. One was Michael Keaveny, who held a house, land and farm buildings on plot 1f. The farmer with a nearly identical name on the 1901 census could be the same man.</p>
+<p>In 1901 Michael Keavney was 87. He made his mark at the foot of the census form. His three eldest granddaughters could read and write, and all three spoke Irish and English. Bridget and Winnie were listed as farmers’ daughters. Mary, Michael, Kate and Patrick were still at school.</p>
+<p>Michael’s daughter Mary Gallagher and her husband John shared those two rooms with the children and grandparents. John was a farm labourer. In 1911 Mary, now a widow, gave her own occupation as farmer. She reported nine children born and six living.</p>
+<p>Look along the third row of the 1911 house return and you’ll see Mary’s name twice. She was the head of the household and the only woman among the five people listed as landholders in Treanlaur. Like her father, she made her mark with a cross. Fifteen years later, her son Michael signed his full name in cursive.</p>
+<p>What ties the house to Nora? The family notes name Bridget, Winnie, Mary and Kate and place them in this little townland. The census gives us all four. It also gives Winnie’s age as 17. The family’s August 1881 birthday would make her 19. Patrick recognizes the family line, and a baptism or an American record naming her parents could confirm the crossing.</p></div>
+<div class="refs"><a href="https://griffiths.librariesireland.ie/map?county=MAYO&amp;sheet=40&amp;placename=TREANLAUR&amp;townland=TREANLAUR&amp;parish=ATTYMASS&amp;barony=GALLEN&amp;place=914156" target="_blank" rel="noopener noreferrer">Explore the old map</a><a href="https://griffiths.librariesireland.ie/page/207121?record=914163" target="_blank" rel="noopener noreferrer">1856 valuation</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056873.pdf" target="_blank" rel="noopener noreferrer">1901 family</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056867.pdf" target="_blank" rel="noopener noreferrer">Farm buildings</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943425.pdf" target="_blank" rel="noopener noreferrer">1911 family</a></div></div>
+<aside><span class="tag">Treanlaur, Attymass East</span><h4>One household in a townland</h4><p>Of the 32 people counted here in 1901, ten lived under the Keavneys’ roof.</p>
+<figure aria-label="Treanlaur population by census year"><div class="bars"><span style="height:100%"><b>40</b><i>1841</i></span><span style="height:87.5%"><b>35</b><i>1851</i></span><span style="height:97.5%"><b>39</b><i>1861</i></span><span style="height:92.5%"><b>37</b><i>1871</i></span><span style="height:72.5%"><b>29</b><i>1881</i></span><span style="height:82.5%"><b>33</b><i>1891</i></span><span class="chosen" style="height:80%"><b>32</b><i>1901</i></span><span style="height:72.5%"><b>29</b><i>1911</i></span><span style="height:62.5%"><b>25</b><i>1926</i></span></div><figcaption>The townland had six homes in 1901. By 1926 the enumerator counted 25 people in five homes.</figcaption></figure>
+<div class="refs"><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1851/THE_CENSUS_OF_IRELAND_1851_-_Mayo.pdf#page=33" target="_blank" rel="noopener noreferrer">1851</a><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1891/443_Area%2C_houses%2C_and_population%2C_Vol._IV%2C_Ireland%2C_1891_Mayo.pdf#page=51" target="_blank" rel="noopener noreferrer">1891</a><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1901/451_Report_Of_Ireland_Ireland_1901_Mayo.pdf#page=17" target="_blank" rel="noopener noreferrer">1901</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943417.pdf" target="_blank" rel="noopener noreferrer">1911</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Treanlair_2737_0011_0001_0_00001.pdf" target="_blank" rel="noopener noreferrer">1926</a></div>
+</aside></article>
+<article class="chapter" id="murray"><div><p class="tag">03 &nbsp; / &nbsp; Across the townland boundary</p>
+<div class="prose"><h3>Three generations named Bridget?</h3>
+<p>On the 1926 return, Mary Gallagher’s son Michael signed his name below a list of three generations. He was 39. His wife Bridget was 33. Their girls, Mary and Bridget, were three and one, and Michael’s mother Mary was 71. Michael reported working 30 acres, the largest holding among the five households.</p>
+<p>Bridget came from neighboring Carradoogan, also spelled Carrowdoogan. Two Ballina birth entries line up with the daughters’ ages. Mary was born in February 1923 and Bridget in December 1924. Both entries give the mother’s birth surname as Murray.</p>
+<p>In Carrowdoogan in 1911, a Bridget Murray of the right age lived with her widowed mother, also Bridget. If these entries belong together, the youngest girl on Michael’s return carried the name of both her mother and her grandmother.</p>
+<p>Turn back to the 1856 valuation and look a little further down the very page that lists Michael Keaveny. There’s a Michael Murray, holding plot 1b in Carrowdoogan. The two families were neighbors decades before the girls were born.</p></div>
+<div class="refs"><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Treanlair_2737_0011_0005_0_00009.pdf" target="_blank" rel="noopener noreferrer">Michael’s signed return</a><a href="https://griffiths.librariesireland.ie/record/914179" target="_blank" rel="noopener noreferrer">Murray, plot 1b</a><a href="https://www.irishgenealogy.ie/search/?church-or-civil=civil&amp;event-birth=1&amp;lastname=Gallagher&amp;location=Ballina&amp;per_page=100" target="_blank" rel="noopener noreferrer">Ballina birth index</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056721.pdf" target="_blank" rel="noopener noreferrer">1901 Murrays</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943141.pdf" target="_blank" rel="noopener noreferrer">1911 Murrays</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Carradoogan_2737_0005_0013_0_00025.pdf" target="_blank" rel="noopener noreferrer">1926 Murrays</a></div></div>
+<aside class="warm"><span class="tag">Reading the index</span><h4>Two girls, one clue</h4><p>Look for registrations <strong>2060186</strong> and <strong>2130436</strong>. The index gives the mother’s surname, but leaves out the father and the townland.</p><p>Another 18-year-old Bridget, a Loftus, also lived in Carrowdoogan in 1911. The strongest test is the marriage record from around March 1922.</p><div class="refs"><a href="https://api-census.nationalarchives.ie/census/image/nai002943147.pdf" target="_blank" rel="noopener noreferrer">Loftus household</a><a href="https://www.irishgenealogy.ie/search/" target="_blank" rel="noopener noreferrer">Civil registers</a></div></aside>
+</article>
+<article class="chapter" id="killala"><div><p class="tag">04 &nbsp; / &nbsp; Killala &amp; Ballina</p>
+<div class="prose"><h3>A teacher and a furniture shop</h3>
+<p>When John Gallagher of Cortoon died in 2025, two people who signed the local condolence book remembered him as a teacher. His parents had familiar names, Michael and Bridget. In Killala, those names appear together on a stone with their daughters Winifred and Teresa.</p>
+<p>The family also remembered a furniture business. Cortoon Furniture began in Killala in 1979. Today it operates in Ballina, and Ireland’s Revenue records name Michael Gallagher as a trader behind the business.</p>
+<p>Here is where a name can lead us in circles. John had a father named Michael and a son named Michael. The question is whether his parents were the couple on the Treanlaur return. That link is still open.</p></div>
+<div class="refs"><a href="https://www.midwestradio.ie/obituaries/john-gallagher-2/" target="_blank" rel="noopener noreferrer">John’s notice & memories</a><a href="https://irishgraveyards.ie/plot?plotno=53&amp;yardid=432&amp;section=B" target="_blank" rel="noopener noreferrer">Killala plot B53</a><a href="https://cortoonfurniture.ie/about-us.html" target="_blank" rel="noopener noreferrer">Cortoon Furniture</a><a href="https://www.revenue.ie/en/self-assessment-and-self-employment/documents/statistics/crss-publication-list-pdf.pdf#page=117" target="_blank" rel="noopener noreferrer">Revenue listing</a></div></div>
+<aside><span class="tag">A question for the next reunion</span><h4>Who remembers the dolphin?</h4><p>In 2010 a dolphin became stranded in the Palmerstown Estuary at Cortoon. Two men stayed in the water for about 45 minutes until it could swim free. One was Brian Coultry. The other was named Michael Gallagher.</p><p>Does anyone know which Michael it was?</p><div class="refs"><a href="https://www2.advertiser.ie/mayo/article/29697/stranded-dolphin-rescued-in-killala" target="_blank" rel="noopener noreferrer">Read the Mayo Advertiser story</a></div></aside></article>
+</section>
+<section class="closing"><div><h3>What do you remember?</h3><p>A name on the back of a photograph or a story about a grandparent could help connect the two sides of the Atlantic.</p></div>
+<div class="actions"><a class="pill" href="/#share-irish">Share a memory</a><a class="listen" href="/#ask-irish">Ask the family guide →</a></div></section>
+</main>
+<footer class="frame"><a href="index.html#grandmother_ruff">Nora in the family tree</a><a href="#title">Back to top ↑</a></footer>
+<script>
+'use strict';
+const all = document.getElementById('fold');
+const branches = Array.from(document.querySelectorAll('#tree details'));
+function expandedLabel(){
+  all.textContent = branches.every(el => el.open) ? 'Collapse all' : 'Expand all';
+}
+all.hidden = false;
+all.onclick = () => {
+  const open = !branches.every(el => el.open);
+  branches.forEach(el => { el.open = open; });
+  expandedLabel();
+};
+for (const branch of branches) branch.addEventListener('toggle',expandedLabel);
+function openFragment(){
+  const node = document.getElementById(location.hash.slice(1));
+  if (branches.includes(node)) node.open = true;
+}
+window.addEventListener('hashchange',openFragment);
+openFragment();
+
+// Only the curated in-law entries are served by the protected family origin.
+const cousins = document.getElementById('cousins');
+const panel = document.getElementById('relatives');
+let loading = false;
+async function loadRelatives(){
+  if (!cousins.open || loading || panel.dataset.loaded) return;
+  loading = true;
+  panel.textContent = 'Opening the family notes…';
+  try {
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(),12000);
+    let rows;
+    try {
+      const reply = await fetch('/api/irish-family', {
+        method:'POST', credentials:'same-origin', cache:'no-store', signal:abort.signal,
+        headers:{'content-type':'application/json','x-amz-content-sha256':'44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a'},
+        body:'{}'
+      });
+      if (!reply.ok) throw Error();
+      rows = await reply.json();
+    } finally { clearTimeout(timer); }
+    if (!Array.isArray(rows) || !rows.length) throw Error();
+    const list = document.createElement('ul');
+    list.className='chain';
+    for(const row of rows){
+      const li = document.createElement('li');
+      const name = document.createElement('b');
+      name.textContent = row.title;
+      li.append(name,document.createTextNode(row.text));
+      if(row.url && row.url.startsWith('https://')){
+        const a = document.createElement('a');
+        a.href = row.url;
+        a.rel = 'noopener noreferrer';
+        a.target = '_blank';
+        a.textContent = row.source;
+        a.className = 'refs';
+        a.style.marginTop='5px';
+        li.append(a);
+      }
+      list.append(li);
+    }
+    panel.replaceChildren(list);
+    panel.dataset.loaded='yes';
+  } catch {
+    const retry = document.createElement('button');
+    retry.className='fold';
+    retry.textContent='Try again';
+    retry.onclick=loadRelatives;
+    panel.replaceChildren('The additional in-law notes are unavailable. ',retry);
+  } finally {loading=false;}
+}
+cousins.addEventListener('toggle',loadRelatives);
+loadRelatives();
+
+const listen = document.getElementById('listen');
+const note = document.getElementById('listen-note');
+let speaking;
+function stopReading(message=''){
+  speaking = null;
+  speechSynthesis.cancel();
+  listen.querySelector('span').textContent='Listen to the story';
+  note.hidden=!message;
+  note.textContent=message;
+}
+if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
+  listen.hidden = false;
+  listen.onclick=()=>{
+    if(speaking) return stopReading();
+    const texts=Array.from(document.querySelectorAll('.prose h3,.prose p')).flatMap(el=>el.textContent.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || []);
+    const readNext=()=>{
+      if(!texts.length) return stopReading();
+      const line = new SpeechSynthesisUtterance(texts.shift().trim());
+      speaking = line;
+      line.lang = 'en-IE';
+      line.rate = .94;
+      line.onend=()=>{ if(speaking===line) readNext(); };
+      line.onerror=()=>{if(speaking===line) stopReading('Playback is unavailable on this device. The story begins below the tree.');};
+      speechSynthesis.speak(line);
+    };
+    note.hidden=true;
+    listen.querySelector('span').textContent='Stop listening';
+    readNext();
+  };
+  window.addEventListener('pagehide',()=>{ if(speaking) stopReading(); });
+}
+</script>
+</body>
+</html>
