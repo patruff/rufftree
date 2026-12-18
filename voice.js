@@ -144,8 +144,16 @@ function showSources(matches) {
     const ref = document.createElement('small');
     title.textContent = match.title;
     body.textContent = match.text;
-    ref.textContent = match.source + ' · ' + (match.lines[0] === match.lines[1] ?
+    ref.textContent = match.source + ' · Archive ' + (match.lines[0] === match.lines[1] ?
       'line ' + match.lines[0] : 'lines ' + match.lines.join('–'));
+    if (typeof match.url === 'string' && match.url.startsWith('https://')) {
+      const link = document.createElement('a');
+      link.href = match.url;
+      link.rel = 'noopener noreferrer';
+      link.target = '_blank';
+      link.textContent = 'Open published source ↗';
+      ref.append(' · ', link);
+    }
     section.append(title, body, ref);
     sources.append(section);
   }
