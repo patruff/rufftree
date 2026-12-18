@@ -48,6 +48,18 @@ class SiteTest(unittest.TestCase):
         self.assertIn('/api/irish-family',page)
         self.assertNotIn('innerHTML',page)
 
+    def test_mayo_visit(self):
+        page=(ROOT/'irish-family.html').read_text()
+        for target in ('visit', 'showroom', 'land-map', 'journey'):
+            self.assertIn(f'href="#{target}"',page)
+            self.assertIn(f'id="{target}"',page)
+        for year in (1856, 1901, 1911, 1926):
+            self.assertIn(f'aria-controls="land-{year}"',page)
+            self.assertIn(f'id="land-{year}"',page)
+        self.assertIn('www.openstreetmap.org/copyright',page)
+        self.assertIn('opendata.cro.ie',page)
+        self.assertNotIn('href="https://cortoonfurniture.ie',page)
+
     def test_links(self):
         self.assertFalse(validate(self.data))
         self.assertEqual(set(self.people['patrick']['parentIds']), {'joe_sr','debbie'})

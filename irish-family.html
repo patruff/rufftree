@@ -158,6 +158,110 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 @media(max-width:470px){nav{gap:0 12px;font-size:13px}.brand{font-size:21px}.head h2{font-size:26px}aside{padding:19px}.seal{width:34px;height:34px}.branches{margin-left:19px;padding-left:18px}.branches>details:before{width:19px}.branches>details:last-child:after{right:calc(100% + 18px)}}
 @media(max-width:385px){nav{gap:0 9px;font-size:12px}.seal{display:none}.hero .actions{gap:12px}.pill{padding:10px 13px}.brand{font-size:20px}.head h2{font-size:23px}aside{padding:14px}}
 @media print{header,.actions,button,footer,.closing,.twig{display:none!important}.hero{padding:0}.chapter,.branches{display:block}.chapter,aside,details{break-inside:avoid;margin-bottom:12px}body{background:white}}
+/* North Mayo visit guide */
+#visit{padding-top:48px}
+#visit h2,#journey h3{margin:9px 0 14px}
+#visit h4{font-size:24px;margin-bottom:10px}
+.trip-intro{max-width:76ch;font:clamp(18px,1.55vw,22px)/1.52 var(--type);color:var(--body)}
+.places,.directions,.years{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.places a,.directions a,.years button{border:1px solid var(--stem);border-radius:30px;padding:9px 16px;font-size:14px;text-decoration:none;font-weight:600}
+.places a:hover,.directions a:first-child,.years button[aria-pressed=true]{color:white;background:var(--fir);border-color:var(--fir)}
+.years button:hover,.directions a:hover{border-color:var(--clay);box-shadow:0 0 0 1px var(--clay)}
+.directions{margin:17px 0}
+.directions a{padding:9px 13px}
+#showroom{border:0;padding-bottom:27px}
+.registry,.trace{display:grid;grid-template-columns:1fr 1fr;gap:12px 5%;font-size:15px;border-radius:16px;padding:30px}
+.registry{color:var(--pale);background:var(--ink)}
+.registry .tag,.registry dt,.registry a:hover{color:#f4d598}
+.registry h4{margin-top:7px}
+.registry dl{display:grid;grid-template-columns:1fr 1fr;gap:13px;align-content:center}
+.registry dt{font-size:13px}
+.registry dd{font:clamp(19px,1.6vw,24px)/1.27 var(--type);margin-top:3px}
+.registry small{grid-column:1/-1;border-top:1px solid #ffffff4a;padding-top:13px;margin-top:7px}
+#journey,#land-map{padding:40px 0 0}
+.stops{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:0;counter-reset:stop;list-style:none;margin:26px 0}
+.stops li{counter-increment:stop;color:var(--body);font-size:15px}
+.stops h4{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.stops h4:before{content:counter(stop);border-radius:50%;background:#e1ead8;display:grid;place-items:center;flex-shrink:0;width:37px;height:37px;font:19px var(--type)}
+.stops .refs{margin-top:11px}
+.local{background:#f3ebda;color:#57432b;font-size:15px;padding:17px 21px;border-radius:10px}
+#land-map{margin-top:40px;border-top:1px solid var(--line)}
+.land-grid{display:grid;grid-template-columns:.9fr 1fr;gap:6%;align-items:center;margin:30px 0}
+.townlands{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #d5ceba}
+#visit figcaption{font-size:12px;color:#54675b;margin-top:10px}
+#visit figcaption a{text-underline-offset:2px}
+.years{gap:8px}
+.years button{flex:1;min-width:0;padding:9px 0}
+.years-list{font-size:16px;color:var(--body)}
+.years-list section{margin-top:20px}
+.years-list section a{display:inline-block;margin:8px 12px 0 0;color:var(--clay);font-size:14px;font-weight:600}
+.holdings>.refs{border-top:1px solid var(--line);padding-top:13px}
+.trace{grid-template-columns:2fr 3fr;background:#e8eee0}
+#trace-request{font:18px/1.53 var(--type);user-select:all}
+#copy-request{margin:12px 10px 0 0}
+#copy-status{font-size:13px}
+.pairs{display:grid;grid-template-columns:repeat(3,auto);gap:9px;margin-top:16px;padding-top:14px;border-top:1px solid #cfb893}
+.print-source{display:none}
+@media screen and (max-width:890px){
+ .stops{gap:18px}#visit h4{font-size:21px}.registry,.trace{padding:22px}
+ .land-grid{gap:4%}.years-list{font-size:15px}
+}
+@media screen and (max-width:740px){
+ #visit,#land-map,#journey{padding-top:28px}
+ #visit .head{display:block;margin-bottom:15px}
+ #visit .eyebrow{justify-content:flex-start}
+ #visit h2{font-size:30px}.trip-intro{font-size:18px}
+ .registry,.trace,.land-grid,.stops{grid-template-columns:1fr;gap:22px}
+ #visit h4{font-size:23px}
+ .places{gap:6px;margin-top:16px}
+ .places a{padding:7px 10px;font-size:13px}
+ .land-grid{margin:20px 0}.land-grid figure{max-width:460px;margin:auto}
+ .registry dd{font-size:18px}.registry small{margin-top:0}
+ .registry,.trace{padding:20px}
+ .trace>div+div{border-top:1px solid var(--line);padding-top:15px}
+ #land-map{margin-top:28px}
+ #trace-request{font-size:17px}
+}
+@media print{
+  .print-visit .eyebrow{justify-content:flex-start}
+ .print-visit #visit .prose p{max-width:none}
+ body.print-visit{background:white;color:#143e34;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body.print-visit>header,body.print-visit>footer,.print-visit main>:not(#visit),.print-visit #visit button,.print-visit .places,.print-visit .years,.print-visit #copy-status{display:none!important}
+ .print-visit main{width:100%}
+ .print-visit #visit,.print-visit #land-map{padding:0;margin:0;border:none}
+ .print-visit #land-map{break-before:page}
+ .print-visit #visit h2{font-size:24pt;margin:4pt 0 6pt}
+ .print-visit #visit h3{font-size:17pt;margin:4pt 0 6pt}
+ .print-visit #visit h4{font-size:13pt;margin:0 0 4pt}
+ .print-visit #visit .tag,.print-visit #visit .eyebrow{font-size:7.5pt}
+ .print-visit .trip-intro{font:12pt/1.32 var(--type);max-width:none}
+ .print-visit .chapter{display:grid;margin:0;grid-template-columns:1.65fr 1fr;gap:4%;padding:9pt 0!important}
+ .print-visit .prose p,.print-visit #trace-request{font:10.4pt/1.3 var(--type)}
+ .print-visit .prose p+p,.print-visit aside p+p{margin-top:5pt}
+ .print-visit #visit aside,.print-visit .registry,.print-visit .local{margin-bottom:0;padding:9pt;font-size:9.3pt;line-height:1.34;border-radius:8pt}
+ .print-visit .directions,.print-visit .refs{gap:3pt 8pt;margin:6pt 0 0;font-size:8.3pt;line-height:1.4}
+ .print-visit .directions{margin-bottom:6pt}
+ .print-visit .directions a{background:none;color:inherit;border:none;font-size:9pt;padding:0;text-decoration:underline}
+ .print-visit #visit a{text-underline-offset:1.5pt}
+ .print-visit .registry{gap:5pt 4%;background:#e9eee2;color:var(--ink)}
+ .print-visit .registry .tag,.print-visit .registry dt{color:#884720;font-size:8pt}
+ .print-visit .registry dd{font-size:12pt}
+ .print-visit .registry dl{gap:7pt}
+ .print-visit .registry small{padding-top:4pt;margin:0;border-color:var(--line)}
+ .print-visit #journey{padding-top:10pt}
+ .print-visit .stops{grid-template-columns:repeat(3,1fr);gap:14pt;margin:8pt 0}
+ .print-visit .stops li{font-size:9.3pt;line-height:1.32}
+ .print-visit .stops h4{gap:5pt}.print-visit .stops h4:before{width:19pt;height:19pt;font-size:10pt}
+ .print-visit .land-grid{grid-template-columns:40% auto;gap:4%;margin:8pt 0}
+ .years-list section[hidden]{display:block!important}
+ .print-visit .years-list section{margin-top:5pt;font-size:9pt;line-height:1.27}
+ .print-visit #visit .years-list h4{font-size:11.2pt;margin-bottom:2pt}
+ .print-visit .years-list section a{font-size:8pt;margin-top:2pt}
+ .print-visit .holdings .refs{padding-top:4pt}
+ .print-visit #visit figcaption{font-size:8pt}
+ .print-visit .pairs{gap:5pt;margin-top:7pt;padding-top:7pt}
+ .print-visit .print-source{display:block;font-size:8pt;margin-top:8pt}
+}
 </style>
 </head>
 <body>
@@ -181,6 +285,7 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 <p class="lede">Follow Patrick Ruff through his father Joe and his grandmother Nora, from a block of houses in Delaware to a two-room home in the west of Ireland.</p>
 <div class="actions"><a class="pill" href="#tree">Explore the tree <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
 <button class="listen" id="listen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Listen to the story</span></button></div>
+<a class="jump" href="#visit">Visit North Mayo · Shop, farm map &amp; directions →</a>
 <p id="listen-note" role="status" hidden></p>
 </div>
 <img src="mayo.svg" width="1300" height="740" alt="An illustration of a whitewashed cottage, sheep and the hills of Mayo">
@@ -219,8 +324,8 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 <h4>Michael &amp; Winnie Keavney</h4>
 <p>Michael, a farmer, was 87 and Winnie was 70 in 1901. The census places their daughter Mary and her husband John in their home.</p>
 <ul class="chain"><li><b>Mary Keavney &amp; John Gallagher</b>Patrick identifies this couple as his great-great-grandparents. Mary became a farmer. John worked as a farm labourer. Six Gallagher grandchildren appear in the Keavneys’ household.</li></ul>
-<details><summary>The Keavneys on the land</summary><section>Michael, born around 1813 or 1814 if his census age was accurate, shared his name with the man on plot 1f in 1856. That plot had the second-highest assessment in the townland. The same parish list names James and Patrick Keaveny in Bunnafinglas and John Keaveny in Corrower. We don’t know whether any were related.
-<div class="refs"><a href="https://www.failteromhat.com/griffiths/mayo/attymass.php" target="_blank" rel="noopener noreferrer">Attymass names</a><a href="https://griffiths.librariesireland.ie/record/914163" target="_blank" rel="noopener noreferrer">Plot 1f</a></div></section></details>
+<details><summary>The Keavneys on the land</summary><section>Michael, born around 1813 or 1814 if his census age was accurate, shared his name with the man listed at 1f in 1856. His entry had the second-highest assessment in the townland. The same parish list names James and Patrick Keaveny in Bunnafinglas and John Keaveny in Corrower. We don’t know whether any were related.
+<div class="refs"><a href="https://www.failteromhat.com/griffiths/mayo/attymass.php" target="_blank" rel="noopener noreferrer">Attymass names</a><a href="https://griffiths.librariesireland.ie/record/914163" target="_blank" rel="noopener noreferrer">Entry 1f</a></div></section></details>
 <details><summary>Meet the six grandchildren</summary><section><ul class="chain">
 <li><b>Bridget, 20</b>Family notes say she became a nun in upstate New York. Her convent is still unknown.</li>
 <li><b class="focus">Winnie, 17</b>Patrick recognizes this as his family’s line. We believe she became Nora’s mother. The age recorded here differs by two years from the family birthday.</li>
@@ -261,12 +366,12 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 <p>In 1940 Mary lived next door to her parents. Ten years later the two families were still neighbors.</p><div class="refs"><a href="https://archive.org/details/15thcensus289unit/page/n1007/mode/1up" target="_blank" rel="noopener noreferrer">Frank in 1930</a><a href="https://archivesfiles.delaware.gov/public-services/marriage-record-indices/1500-008-001-B.pdf#page=345" target="_blank" rel="noopener noreferrer">Marriage index</a><a href="https://1950census.archives.gov/iiif/2/1950census%2F43290879-Delaware%2F43290879-Delaware-067736%2F43290879-Delaware-067736-0007.jpg/pct:0,14,100,30/2900,/0/default.jpg" target="_blank" rel="noopener noreferrer">1950 neighbors</a></div></aside></article>
 <article class="chapter" id="farm"><div><p class="tag">02 &nbsp; / &nbsp; Attymass, County Mayo</p>
 <div class="prose"><h3>Ten people, two rooms, two languages</h3>
-<p>Treanlaur, or An Trian Láir, lies about nine kilometres southeast of Ballina. In 1856, seven occupiers appear on its valuation page. One was Michael Keaveny, who held a house, land and farm buildings on plot 1f. The farmer with a nearly identical name on the 1901 census could be the same man.</p>
+<p>Treanlaur, or An Trian Láir, lies about nine kilometres southeast of Ballina. In 1856, seven occupiers appear on its valuation page. One was Michael Keaveny, whose entry at 1f lists a house, land and farm buildings within a shared holding. The farmer with a nearly identical name on the 1901 census could be the same man.</p>
 <p>In 1901 Michael Keavney was 87. He made his mark at the foot of the census form. His three eldest granddaughters could read and write, and all three spoke Irish and English. Bridget and Winnie were listed as farmers’ daughters. Mary, Michael, Kate and Patrick were still at school.</p>
 <p>Michael’s daughter Mary Gallagher and her husband John shared those two rooms with the children and grandparents. John was a farm labourer. In 1911 Mary, now a widow, gave her own occupation as farmer. She reported nine children born and six living.</p>
 <p>Look along the third row of the 1911 house return and you’ll see Mary’s name twice. She was the head of the household and the only woman among the five people listed as landholders in Treanlaur. Like her father, she made her mark with a cross. Fifteen years later, her son Michael signed his full name in cursive.</p>
 <p>What ties the house to Nora? The family notes name Bridget, Winnie, Mary and Kate and place them in this little townland. The census gives us all four. It also gives Winnie’s age as 17. The family’s August 1881 birthday would make her 19. Patrick recognizes the family line, and a baptism or an American record naming her parents could confirm the crossing.</p></div>
-<div class="refs"><a href="https://griffiths.librariesireland.ie/map?county=MAYO&amp;sheet=40&amp;placename=TREANLAUR&amp;townland=TREANLAUR&amp;parish=ATTYMASS&amp;barony=GALLEN&amp;place=914156" target="_blank" rel="noopener noreferrer">Explore the old map</a><a href="https://griffiths.librariesireland.ie/page/207121?record=914163" target="_blank" rel="noopener noreferrer">1856 valuation</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056873.pdf" target="_blank" rel="noopener noreferrer">1901 family</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056867.pdf" target="_blank" rel="noopener noreferrer">Farm buildings</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943425.pdf" target="_blank" rel="noopener noreferrer">1911 family</a></div></div>
+<div class="refs"><a href="https://griffiths.librariesireland.ie/map?county=MAYO&amp;sheet=40&amp;placename=TREANLAUR&amp;townland=TREANLAUR&amp;parish=ATTYMASS&amp;barony=GALLEN&amp;place=914156" target="_blank" rel="noopener noreferrer">Explore the old map</a><a href="#land-map">Find the farm ↓</a><a href="https://griffiths.librariesireland.ie/page/207121?record=914163" target="_blank" rel="noopener noreferrer">1856 valuation</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056873.pdf" target="_blank" rel="noopener noreferrer">1901 family</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056867.pdf" target="_blank" rel="noopener noreferrer">Farm buildings</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943425.pdf" target="_blank" rel="noopener noreferrer">1911 family</a></div></div>
 <aside><span class="tag">Treanlaur, Attymass East</span><h4>One household in a townland</h4><p>Of the 32 people counted here in 1901, ten lived under the Keavneys’ roof.</p>
 <figure aria-label="Treanlaur population by census year"><div class="bars"><span style="height:100%"><b>40</b><i>1841</i></span><span style="height:87.5%"><b>35</b><i>1851</i></span><span style="height:97.5%"><b>39</b><i>1861</i></span><span style="height:92.5%"><b>37</b><i>1871</i></span><span style="height:72.5%"><b>29</b><i>1881</i></span><span style="height:82.5%"><b>33</b><i>1891</i></span><span class="chosen" style="height:80%"><b>32</b><i>1901</i></span><span style="height:72.5%"><b>29</b><i>1911</i></span><span style="height:62.5%"><b>25</b><i>1926</i></span></div><figcaption>The townland had six homes in 1901. By 1926 the enumerator counted 25 people in five homes.</figcaption></figure>
 <div class="refs"><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1851/THE_CENSUS_OF_IRELAND_1851_-_Mayo.pdf#page=33" target="_blank" rel="noopener noreferrer">1851</a><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1891/443_Area%2C_houses%2C_and_population%2C_Vol._IV%2C_Ireland%2C_1891_Mayo.pdf#page=51" target="_blank" rel="noopener noreferrer">1891</a><a href="https://www.cso.ie/en/media/csoie/statistics/archive/census1901/451_Report_Of_Ireland_Ireland_1901_Mayo.pdf#page=17" target="_blank" rel="noopener noreferrer">1901</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943417.pdf" target="_blank" rel="noopener noreferrer">1911</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Treanlair_2737_0011_0001_0_00001.pdf" target="_blank" rel="noopener noreferrer">1926</a></div>
@@ -276,17 +381,151 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 <p>On the 1926 return, Mary Gallagher’s son Michael signed his name below a list of three generations. He was 39. His wife Bridget was 33. Their girls, Mary and Bridget, were three and one, and Michael’s mother Mary was 71. Michael reported working 30 acres, the largest holding among the five households.</p>
 <p>Bridget came from neighboring Carradoogan, also spelled Carrowdoogan. Two Ballina birth entries line up with the daughters’ ages. Mary was born in February 1923 and Bridget in December 1924. Both entries give the mother’s birth surname as Murray.</p>
 <p>In Carrowdoogan in 1911, a Bridget Murray of the right age lived with her widowed mother, also Bridget. If these entries belong together, the youngest girl on Michael’s return carried the name of both her mother and her grandmother.</p>
-<p>Turn back to the 1856 valuation and look a little further down the very page that lists Michael Keaveny. There’s a Michael Murray, holding plot 1b in Carrowdoogan. The two families were neighbors decades before the girls were born.</p></div>
+<p>Turn back to the 1856 valuation and look a little further down the very page that lists Michael Keaveny. There’s a Michael Murray, at reference 1b in Carrowdoogan. The two families were neighbors decades before the girls were born.</p></div>
 <div class="refs"><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Treanlair_2737_0011_0005_0_00009.pdf" target="_blank" rel="noopener noreferrer">Michael’s signed return</a><a href="https://griffiths.librariesireland.ie/record/914179" target="_blank" rel="noopener noreferrer">Murray, plot 1b</a><a href="https://www.irishgenealogy.ie/search/?church-or-civil=civil&amp;event-birth=1&amp;lastname=Gallagher&amp;location=Ballina&amp;per_page=100" target="_blank" rel="noopener noreferrer">Ballina birth index</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056721.pdf" target="_blank" rel="noopener noreferrer">1901 Murrays</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943141.pdf" target="_blank" rel="noopener noreferrer">1911 Murrays</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Carradoogan_2737_0005_0013_0_00025.pdf" target="_blank" rel="noopener noreferrer">1926 Murrays</a></div></div>
 <aside class="warm"><span class="tag">Reading the index</span><h4>Two girls, one clue</h4><p>Look for registrations <strong>2060186</strong> and <strong>2130436</strong>. The index gives the mother’s surname, but leaves out the father and the townland.</p><p>Another 18-year-old Bridget, a Loftus, also lived in Carrowdoogan in 1911. The strongest test is the marriage record from around March 1922.</p><div class="refs"><a href="https://api-census.nationalarchives.ie/census/image/nai002943147.pdf" target="_blank" rel="noopener noreferrer">Loftus household</a><a href="https://www.irishgenealogy.ie/search/" target="_blank" rel="noopener noreferrer">Civil registers</a></div></aside>
 </article>
 <article class="chapter" id="killala"><div><p class="tag">04 &nbsp; / &nbsp; Killala &amp; Ballina</p>
 <div class="prose"><h3>A teacher and a furniture shop</h3>
 <p>When John Gallagher of Cortoon died in 2025, two people who signed the local condolence book remembered him as a teacher. His parents had familiar names, Michael and Bridget. In Killala, those names appear together on a stone with their daughters Winifred and Teresa.</p>
-<p>The family also remembered a furniture business. Cortoon Furniture began in Killala in 1979. Today it operates in Ballina, and Ireland’s Revenue records name Michael Gallagher as a trader behind the business.</p>
+<p>The family also remembered a furniture business. Cortoon Furniture began in Killala in 1979. Respa lists a showroom in Ballina, and Ireland’s Revenue records name Michael Gallagher trading as Cortoon Furniture Outlet.</p>
 <p>Here is where a name can lead us in circles. John had a father named Michael and a son named Michael. The question is whether his parents were the couple on the Treanlaur return. That link is still open.</p></div>
-<div class="refs"><a href="https://www.midwestradio.ie/obituaries/john-gallagher-2/" target="_blank" rel="noopener noreferrer">John’s notice & memories</a><a href="https://irishgraveyards.ie/plot?plotno=53&amp;yardid=432&amp;section=B" target="_blank" rel="noopener noreferrer">Killala plot B53</a><a href="https://cortoonfurniture.ie/about-us.html" target="_blank" rel="noopener noreferrer">Cortoon Furniture</a><a href="https://www.revenue.ie/en/self-assessment-and-self-employment/documents/statistics/crss-publication-list-pdf.pdf#page=117" target="_blank" rel="noopener noreferrer">Revenue listing</a></div></div>
+<div class="refs"><a href="https://www.midwestradio.ie/obituaries/john-gallagher-2/" target="_blank" rel="noopener noreferrer">John’s notice & memories</a><a href="https://irishgraveyards.ie/plot?plotno=53&amp;yardid=432&amp;section=B" target="_blank" rel="noopener noreferrer">Killala plot B53</a><a href="https://www.respabeds.ie/retailers/" target="_blank" rel="noopener noreferrer">Retailer directory</a><a href="#showroom">Visit the shop ↓</a><a href="https://www.revenue.ie/en/self-assessment-and-self-employment/documents/statistics/crss-publication-list-pdf.pdf#page=117" target="_blank" rel="noopener noreferrer">Revenue listing</a></div></div>
 <aside><span class="tag">A question for the next reunion</span><h4>Who remembers the dolphin?</h4><p>In 2010 a dolphin became stranded in the Palmerstown Estuary at Cortoon. Two men stayed in the water for about 45 minutes until it could swim free. One was Brian Coultry. The other was named Michael Gallagher.</p><p>Does anyone know which Michael it was?</p><div class="refs"><a href="https://www2.advertiser.ie/mayo/article/29697/stranded-dolphin-rescued-in-killala" target="_blank" rel="noopener noreferrer">Read the Mayo Advertiser story</a></div></aside></article>
+</section>
+<section id="visit" aria-labelledby="visit-title">
+<div class="head">
+ <div><p class="eyebrow">Ruff family archive &nbsp; / &nbsp; North Mayo</p>
+ <h2 id="visit-title">A visit to the family’s Mayo</h2></div>
+ <button class="fold" id="print-visit" hidden>Print visit guide</button>
+</div>
+<p class="trip-intro">Start in Ballina, on the River Moy. Head north to Killala, where the furniture business began in 1979. The Keavney and Gallagher farm records lead southeast. The link between the two households remains open.</p>
+<div class="places" aria-label="Visit guide sections">
+ <a href="#showroom">The furniture shop</a><a href="#journey">Getting there</a><a href="#land-map">The farm map</a>
+</div>
+<article id="showroom" class="chapter">
+ <div>
+  <p class="tag">Cortoon &nbsp; / &nbsp; The family business</p>
+  <div class="prose"><h3>Do you remember the upstairs floor?</h3>
+  <p>Look up Michael Gallagher’s Cortoon Furniture Outlet in the Irish Revenue list. Its Eircode leads to an auctioneer’s photos of a building on Ballycastle Road, just outside Killala.</p>
+  <p>Downstairs the agent describes a little office and a staff canteen. Upstairs, the main room alone measured nearly 9,800 square feet. The property listing reads “Sale Agreed.” Whether that sale went through, or when the shop moved to Ballina, is still an open question.</p>
+  <p>In 2015, Cortoon donated a table as third prize in Ballycastle’s community gym raffle. The name turns up again on Ballina Golf Club’s score sheets in 2021 and 2024.</p></div>
+  <div class="refs"><a href="https://www.foxandgallagher.com/property/ballycastle-rd-cartoon-killala-co-mayo-f26-y7r5/" target="_blank" rel="noopener noreferrer">Photos of the old premises</a><a href="https://www.myhome.ie/commercial/brochure/ballycastle-road-cortoon-killala-mayo/4513693" target="_blank" rel="noopener noreferrer">Property listing</a><a href="https://www.revenue.ie/en/self-assessment-and-self-employment/documents/statistics/crss-publication-list-pdf.pdf#page=117" target="_blank" rel="noopener noreferrer">Revenue, p. 117</a><a href="https://mayo-ireland.ie/en/mayo-on-the-move/view-blog.html?id=223" target="_blank" rel="noopener noreferrer">Gym raffle</a><a href="https://www.howdidido.com/club/CompetitionResults/4735" target="_blank" rel="noopener noreferrer">Club results</a></div>
+ </div>
+ <aside class="shop">
+  <span class="tag">Visiting the showroom</span><h4>Cortoon Furniture Sales</h4>
+  <p>Units 9 &amp; 10, Abbey Business Park<br>Abbey Street, Ardnaree<br>Ballina, Co. Mayo</p>
+  <div class="directions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Cortoon+Furniture+Sales+Ltd%2C+Units+9+and+10%2C+Abbey+Business+Park%2C+Ardnaree%2C+Ballina%2C+Co.+Mayo%2C+F26+NDC4" target="_blank" rel="noopener noreferrer">Directions ↗</a><a href="tel:+3539632219">+353 96 32219</a></div>
+  <p>Call ahead for hours and directions. Respa lists <strong>F26 NDC4</strong> for the shop. The company register gives <strong>F26 NH5P</strong> for the same units. Use the business name and street.</p>
+  <div class="refs"><a href="https://www.respabeds.ie/retailers/" target="_blank" rel="noopener noreferrer">Respa directory</a><a href="https://www.facebook.com/p/Cortoon-Furniture--100063526575052/" target="_blank" rel="noopener noreferrer">Shop on Facebook</a></div>
+ </aside>
+</article>
+<div class="registry">
+ <div><span class="tag">Checked 18 December 2026</span><h4>What the register tells us</h4>
+ <p>Cortoon Furniture Sales Limited appears as <strong>“Normal”</strong>. The filings show recent company activity. They don’t tell us today’s opening hours, sales or profit. Look up <strong>68021</strong> on <a href="https://core.cro.ie/" target="_blank" rel="noopener noreferrer">CORE</a> for the filing history.</p></div>
+ <dl><div><dt>Registered</dt><dd>4 April 1979</dd></div><div><dt>Accounts to</dt><dd>31 December 2025</dd></div><div><dt>Last return date</dt><dd>30 June 2026</dd></div><div><dt>Next return date</dt><dd>30 June 2027</dd></div></dl>
+ <small>Summarized from the Irish Companies Registration Office · <a href="https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&amp;filters=%7B%22company_num%22%3A+%2268021%22%7D&amp;limit=3" target="_blank" rel="noopener noreferrer">Record 68021</a> · <a href="https://opendata.cro.ie/dataset/companies" target="_blank" rel="noopener noreferrer">Company Records</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small>
+</div>
+<article id="journey">
+ <p class="tag">On the road</p><h3>Make Ballina your base</h3>
+ <ol class="stops">
+ <li><h4>Arrive in Ballina</h4>
+ <p>Allow 40–45 minutes by car from Ireland West Airport Knock. Take the N17 toward Charlestown, the N5 to Swinford and the N26 through Foxford. From Dublin Airport, check route 22 for a direct coach.</p>
+ <div class="refs"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ireland+West+Airport+Knock&amp;destination=Ballina%2C+Co.+Mayo%2C+Ireland&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Drive from Knock</a><a href="https://www.northmayo.ie/getting-here/" target="_blank" rel="noopener noreferrer">Travel options</a><a href="https://www.buseireann.ie/routes-and-timetables/22" target="_blank" rel="noopener noreferrer">Coach 22</a></div></li>
+ <li><h4>South to Attymass</h4>
+ <p>Start at the Father Peyton Centre in Kilgellia, <strong>F26 X884</strong>. The moderate 9.3 km blue loop heads toward Carradoogan. Check conditions locally, follow the waymarks and ask permission before entering farmland.</p>
+ <div class="refs"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ballina%2C+County+Mayo&amp;destination=Father+Peyton+Centre%2C+F26+X884%2C+Ireland&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Directions</a><a href="https://www.mayo.ie/getmedia/e82e6173-81b8-4558-902b-46bcd5b56beb/Attymass-Loop-Walk.pdf" target="_blank" rel="noopener noreferrer">Trail map</a><a href="https://fatherpeytoncentre.ie/contact-us/" target="_blank" rel="noopener noreferrer">Visitor centre</a></div></li>
+ <li><h4>North to Killala</h4>
+ <p>Follow the R314 to Killala Cemetery near the Catholic church. Look for Michael, Bridget, Winifred and Teresa Gallagher in <strong>section B, plot 53</strong>. The local survey labels it 130. The cathedral has a separate graveyard.</p>
+ <div class="refs"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ballina%2C+County+Mayo&amp;destination=54.215367%2C-9.221352&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Directions</a><a href="https://irishgraveyards.ie/plot?plotno=53&amp;yardid=432&amp;section=B" target="_blank" rel="noopener noreferrer">See the stone</a><a href="https://goldenlangan.com/graves-kl.html" target="_blank" rel="noopener noreferrer">Survey</a><a href="https://www.buseireann.ie/routes-and-timetables/445" target="_blank" rel="noopener noreferrer">Bus 445</a></div></li>
+ </ol>
+ <p class="local"><strong>Back in Ballina</strong> &nbsp; Walk the <a href="https://www.northmayo.ie/the-ballina-bench-trail-stroll-stop-at-10-local-landmarks/" target="_blank" rel="noopener noreferrer">Bench Trail</a> along the Moy. In September 2026, North Mayo reported <a href="https://www.northmayo.ie/e7-5-million-investment-to-transform-ballina-quay/" target="_blank" rel="noopener noreferrer">over €7.5 million in funding</a> to redevelop the Quay. Check <a href="https://www.westernpeople.ie/your-community/ballina/" target="_blank" rel="noopener noreferrer">the local paper</a> for progress before a trip.</p>
+</article>
+<article id="land-map">
+ <p class="eyebrow">Attymass East &nbsp; / &nbsp; County Mayo</p>
+ <h2>Where was the family farm?</h2>
+ <p class="trip-intro">The records lead to <strong>Treanlaur</strong>, about nine kilometres southeast of Ballina as the crow flies. On the 1926 census it’s spelled <em>Treanlair</em>. We can place the townland. We’re still looking for the house.</p>
+ <div class="land-grid">
+  <figure>
+   <svg viewBox="0 0 450 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="map-title map-desc" class="townlands">
+<title id="map-title">Treanlaur and Carrowdoogan, County Mayo</title>
+<desc id="map-desc">Modern townland outlines. Treanlaur touches the northern tip of Carrowdoogan. The precise location of the Keavney house is unknown.</desc>
+<defs><pattern id="grid-paper" patternUnits="userSpaceOnUse" width="46.8" height="46.8"><path d="M0 46.8V0H46.8" fill="none" stroke="#455b40" stroke-opacity=".16"/></pattern></defs>
+<rect width="450" height="390" fill="#f6f1e2"/>
+<g stroke-linejoin="round" stroke-width="1.3" stroke="#d1cfbb" fill="#f3eedc">
+<path d="M120.2,13.1 130,2.2 133.2,1.9 139.2,4.5 146.6,5.8 152.3,-4.2 158.8,-8.9 167.9,-11.5 165.2,-21.7 163,-26.4 155.8,-31.3 164.3,-41.1 164.6,-43.4 168.4,-43.5 173,-40.1 174,-41.7 173.9,-43.7 178,-47.2 181.2,-52.4 186.9,-52.5 189.5,-54.1 193.5,-46.9 191.8,-39 196.1,-37.7 197.6,-39.1 201.4,-40.5 205.6,-38 207,-36.2 206.9,-31.8 208.7,-28.9 206.2,-23.7 201,-19.3 200.9,-17.9 201.1,-12 202.8,-10.3 204.5,-5.7 203.8,-2.7 204.6,-0.4 203.8,2.1 205.2,4.5 212.5,7.5 215.8,10.5 217.6,10.8 224.1,15.5 226.5,18.6 231.3,20 239.2,27.1 245.8,30.5 249.9,31.3 253.6,28.8 258,27.7 262.8,25.2 269.8,27 282,36.2 322.5,61.8 364.2,82.4 395.7,96.2 419.4,109.6 424.4,112.9 428.2,117.3 460.1,163.1 454.4,164.7 453.7,163.1 451.9,163.7 448.3,163.1 448.1,164.4 450.2,165.8 447.1,169.7 443.7,171.1 438.8,176.3 436.5,175.7 436.1,178 434.9,177.2 433,178.7 430.8,178.2 430.7,181.3 431.8,182 431.7,183.9 429.9,185.1 430,186.6 428.1,186.9 427,188.9 427,193 431.6,191.6 432.7,193.5 432.2,196.6 428.9,198 430.5,199.5 429.9,201.7 431.1,202.7 428.9,205.4 431.5,206.3 430.6,209 432.7,209.2 432,212.6 430.6,213.9 431.3,215.1 427.3,213.3 426.8,211.2 425.5,211.6 421.9,209.9 418.5,210.6 416.2,213.8 412.6,215.4 411.2,215.1 407.4,217.2 405.9,218.3 404.9,220.6 400.7,223 400.9,227.7 397.4,230.1 399,234.8 401.8,236.8 401.2,240.7 395.2,244.7 393.3,252.5 393.9,255.4 396.6,257.2 397.7,259.2 399.2,264.8 397.6,269.5 395.4,273 397.2,275.3 394.2,278.6 394,283.7 396.8,289.5 394.5,291.9 397.6,296.8 396.1,301.6 398.2,306.3 395.6,310.9 395,317.3 398.5,322.3 395.8,329.7 393.6,332.3 394.4,336.3 393.5,337.9 363.4,329.6 352.4,324.1 349.2,324.4 338.4,321.6 330.8,324.2 328.4,323.5 325.8,321.9 320.3,314.8 305.7,303.8 304.2,297.4 302.8,295.1 317.2,266.7 304.4,211.3 287.1,188.3 277.2,180.8 267.1,162.2 256.6,163.2 248,162.2 243.9,160.7 223.8,148.2 221,139.1 221.2,130.9 215.6,123.9 218.6,122.6 214.8,110.8 213.1,101.6 208.3,86.9 203.5,77.3 202,72.4 199.3,69.3 191.5,64.7 182.5,55 180.6,54.5 168,34 161.1,37.5 149.8,32.6 146.9,29.8 141.2,28 131.3,18.2 125.8,17.5 120.2,13.1Z"/>
+<path d="M32.1,36.4 33.1,33.5 37.6,27 42,27.4 45.1,24.4 45.9,21.3 50.2,18.4 52.3,15.8 56.7,14.2 59.4,10.5 66.7,10.8 70.1,12.6 77.8,9.7 87.8,12.1 89,10.3 99.9,6.2 111.4,8.5 120.2,13.1 125.8,17.5 131.3,18.2 141.2,28 146.9,29.8 149.8,32.6 160.4,36.9 154.6,41.7 153,44 145.6,45.8 137.4,52.9 134.8,51.4 129.6,51.1 127.4,48.5 119.9,45.9 113.1,45.8 110.5,44.7 107,47.8 103.4,48.8 101.5,48.3 99,45.9 91.8,44.7 87.8,45.7 84.5,50.9 79.6,52.7 63.6,66.5 56.8,78.3 51.2,73.3 38.5,45.5 32.1,36.4Z"/>
+<path d="M-3.5,126.9 21.2,115.6 26,111 26.7,109.1 36.1,102.7 38.5,94.5 48.2,87 56.8,78.3 63.6,66.5 79.6,52.7 84.5,50.9 87.8,45.7 91.8,44.7 99,45.9 101.5,48.3 103.4,48.8 107,47.8 110.5,44.7 113.1,45.8 119.9,45.9 127.4,48.5 129.6,51.1 134.8,51.4 137.4,52.9 139.6,52.7 143.9,54.4 143.9,57.2 144.9,59.2 145.5,59.9 148.7,60.3 154.2,72.7 152.3,79.9 150.1,83.7 150.4,85.9 148.3,89 148.3,92.8 152.7,96.9 155.8,98.5 157.7,98.1 160.4,102 160.6,103.4 164.1,106.6 167.7,111.9 167.3,116.5 168.7,118.9 169.3,125 174.8,134.8 174.5,143.8 172.2,145.4 170.5,152.1 168.8,154.1 169.4,158.8 168.5,163 166.6,166.7 167.3,167.1 165.4,182.1 166.6,184.3 164.8,188.7 164,198.7 166.1,202.9 170.8,207.7 172.9,208.2 176.7,211 177.7,211 179,209.4 185.3,213.1 191,217.7 195,223.4 193.6,225.6 189.4,228.5 187.6,227.9 185.2,228.6 174.9,237.1 173.2,240.1 169,241.2 168.3,234 165.2,229.6 153.2,219.8 137.4,209.4 129.5,219.5 125.8,222.6 119.3,234 110.9,243.8 110.6,247.5 98.8,261 75.6,198 63.9,170.2 58.3,165.7 49.6,168.7 42.8,166.1 35.1,161.6 33.4,155.6 31.2,152.5 24,149.1 23.1,147.2 21,147.9 15.9,147.1 9.5,144 8.7,141.9 10.1,139.2 7.7,136 8,135.2 -3.5,126.9Z"/>
+<path d="M-1,344.5 5.7,341.6 13.4,336.2 14.6,334 17.4,320.6 20.5,315.8 26.4,316.5 27.9,315.6 34,322 40.3,320.7 45.1,311.1 51.3,303 54.6,293.8 63.5,287.2 69.9,279.4 80.7,273.4 87.6,271 96,264.8 110.6,247.5 110.9,243.8 119.3,234 125.8,222.6 129.5,219.5 137.4,209.4 153.2,219.8 165.2,229.6 168.3,234 169,241.2 173.2,240.1 174.9,237.1 185.2,228.6 187.6,227.9 189.4,228.5 193.6,225.6 195,223.4 197.5,224.3 202.5,231.2 204.9,236.6 206,243.2 203.7,246.8 204.1,248.1 206.9,249.1 209.8,252.2 210.2,256.8 212.6,256.9 236.3,316.7 250.6,335.6 248.4,337.4 227.4,373.1 213.7,393.5 167.6,434.8 140.4,442.1 137.3,446.6 132.8,448.2 130.2,447.7 123.3,451.5 121.8,454.6 116.6,457.5 112.2,457.8 86.7,464.8 84.8,463 84.2,460.7 85.2,449.9 88.2,435.9 87.6,431.2 88.4,430.1 86.9,422.2 85.6,421.1 79.5,421.8 76.4,426.5 66.7,431.7 65.2,433.7 51.3,440.5 45.4,442.2 42.3,446.2 37.5,450.4 25.5,453.5 19.2,446.9 17.7,442.3 18.6,437.8 21.3,432 21.3,429.5 27.8,419.1 26.9,418.3 29.1,416.8 28.8,409 25.8,397.6 23.9,394.9 11.5,392.2 8,388.2 -1,344.5Z"/>
+<path d="M266.7,296.5 301.3,292.6 304.2,297.4 305.7,303.8 320.3,314.8 325.8,321.9 328.4,323.5 330.8,324.2 338.4,321.6 349.2,324.4 352.4,324.1 363.4,329.6 393.5,337.9 392.4,340.1 393.1,341.7 384.3,344.6 384.6,346 388.3,350.2 386.1,355.7 387.1,356.3 389.3,355.3 391.6,355.5 392.4,357 391.6,358.4 392,361.6 393.9,361.6 395.4,362.9 393.6,366 396.6,366.9 397.5,370 401.3,372.2 400.9,373.8 396.3,376.5 395.7,377.9 396.2,380 394.1,380.5 394.1,383 395.4,385 393.5,387.8 393.1,392.9 391.2,397.1 391.3,399.1 392.9,400.8 392.7,402.7 390.2,405.6 390.9,408.5 390.1,412.2 391,414.6 388.6,416.9 389.4,417.7 392.6,417.4 394.2,420.7 396.5,421.8 397.6,426.6 399.2,428.1 404,428.4 409,432 411,434.2 412.2,437.7 414.6,438.8 419.7,438.8 420.1,440 419.1,442.9 422.8,447.2 421.4,447.5 418.3,451.6 417.5,455.9 416.3,457.1 414.1,456.7 411.7,458.1 407.2,456.4 405.9,464.5 408.3,473.1 403.8,473.7 397.9,478.2 389.1,476.2 384.5,477.5 381.7,475.5 379.4,475.7 377.4,480.6 373.8,481.3 371.5,483.6 370.3,486.1 370.9,488.1 370.3,490.6 372,494.5 373,502 370.8,504.9 366.3,504.8 362.2,503.3 361.3,502.7 360.3,497.9 359.5,497.5 358.7,500.5 355.9,501.1 352.4,499 350.2,495.5 348.6,495.1 342.5,498.4 340.8,500.4 340.4,503.2 339.3,503.4 334.2,500.8 335.1,497.9 334.5,496.4 332.6,497 324.7,494.5 316.4,488.6 319.5,486.2 323.9,473.3 321.4,466 320.7,459.2 321.7,454 319.8,448.7 320,447 313.9,439.2 310.1,439 302.7,435.4 297.3,436 295.3,432.8 289.6,427.6 285.8,369.2 286.6,367.5 285.1,357.8 288,347.7 287.4,341.6 285.1,340 282.6,323.3 266.7,296.5Z"/>
+<path d="M64.2,506.1 68.2,504.5 70.6,501.5 75.9,500.3 77.5,498 84.4,495.9 85,485.5 88.4,473.6 88.9,464.3 112.2,457.8 116.6,457.5 121.8,454.6 123.3,451.5 130.2,447.7 132.8,448.2 137.3,446.6 140.4,442.1 167.6,434.8 213.7,393.5 227.4,373.1 239.3,352 249.7,335.7 282.6,323.3 284.6,338.1 285.1,340 287.4,341.6 288,347.7 285.1,357.8 286.6,367.5 285.8,369.2 289.6,427.6 295.3,432.8 297.3,436 302.7,435.4 310.1,439 313.9,439.2 320,447 319.8,448.7 321.7,454 320.7,459.2 321.4,466 323.9,473.3 319.1,487 316.4,488.6 312.3,488.3 309,493 304.5,495.5 302.9,495.2 300.8,491.9 298.3,493 290.1,493 282.3,487.1 279.6,487.1 276.2,488.8 271.8,488.2 268.8,486.9 266.7,483.4 264.5,486.1 259.7,485 248.8,488.4 244.3,491 238.2,488.9 236.9,489.2 229.5,493.9 227.5,496.1 227.6,500.1 226.1,507.6 223.2,511 223.3,514.4 225,516.4 222.7,516.6 221.9,518.2 219.2,518.3 217.3,519.5 216.9,521.2 214.3,522.8 207.7,520.6 186,525.2 180.6,523.3 118.7,552.9 100.1,554.4 94.1,556.2 92.2,556.2 87.4,550.9 85.7,547.2 84,537.6 83,537.3 80.6,533.3 71.7,525.5 71.4,522.9 69.7,521.3 69.1,519.2 67,517.8 65.5,511.6 64.4,510.3 64.9,509.1 64.2,506.1Z"/>
+<path fill="#e4bc78" stroke="#9d622a" stroke-width="1.6" d="M164,198.7 164.8,188.7 166.6,184.3 165.4,182.1 167.3,167.1 166.6,166.7 168.5,163 169.4,158.8 168.8,154.1 170.5,152.1 172.2,145.4 174.5,143.8 174.8,134.8 173,131.8 176.3,129.4 202.1,126.1 204,124.9 209.7,125.1 215.6,123.9 221.2,130.9 220.8,137.9 221.8,143 223.8,148.2 226.1,150.1 232.5,153.2 243.9,160.7 248,162.2 256.6,163.2 267.1,162.2 277.2,180.8 287.1,188.3 304.4,211.3 317.2,266.7 302.8,295.1 301.3,292.6 266.7,296.5 282.6,323.3 250.6,335.6 236.3,316.7 212.6,256.9 210.2,256.8 209.8,252.2 206.9,249.1 204.1,248.1 203.7,246.8 205.8,244.1 205.8,241.4 204.9,236.6 201.5,229.4 197.5,224.3 195,223.4 191,217.7 187.2,214.4 179,209.4 177.7,211 176.7,211 172.9,208.2 170.8,207.7 166.1,202.9 164,198.7Z"/>
+<path fill="#49735a" stroke="#153f36" stroke-width="2" d="M138.2,52.5 145.6,45.8 153,44 154.6,41.7 160.4,36.9 161.8,37.5 168,34 180.6,54.5 182.5,55 191.5,64.7 199.3,69.3 202,72.4 210.5,93 213.1,101.6 214.8,110.8 218.6,122.6 209.7,125.1 204,124.9 202.1,126.1 176.3,129.4 173,131.8 169.3,125 168.7,118.9 167.3,116.5 167.7,111.9 164.1,106.6 160.6,103.4 160.4,102 157.7,98.1 155.8,98.5 152.7,96.9 148.3,92.8 148.3,89 150.4,85.9 150.1,83.7 152.3,79.9 154.2,72.7 148.7,60.3 145.5,59.9 143.9,57.2 143.9,54.4 138.2,52.5Z"/>
+</g>
+<rect width="450" height="390" fill="url(#grid-paper)"/>
+<g fill="#153f36" font-family="Georgia,serif" font-size="24">
+ <g text-anchor="middle" transform="translate(408 36)"><text font-size="16" y="2">N</text><path d="M0 9L-8 39 0 33 8 39Z"/><path d="M0 15V32L6 36Z" fill="#faf7ec"/></g>
+ <path d="M196 65H222L237 54" stroke="#143e34" stroke-width="1.4" fill="none"/>
+ <text x="242" y="54">Treanlaur</text>
+ <text x="243" y="73" font-size="14" font-style="italic">An Trian Láir</text>
+ <path d="M206 241L188 255H43" fill="none" stroke="#62391d" stroke-width="1.4"/>
+ <text x="42" y="246" fill="#62391d" font-size="22">Carrowdoogan</text>
+ <text x="43" y="275" font-size="15" fill="#62391d" font-style="italic">also Carradoogan</text>
+ <g font-size="13" font-family="system-ui,sans-serif">
+  <path d="M31 365v-8h93.6v8M77.8 357v6" stroke="#193f34" stroke-width="1.6" fill="none"/>
+  <text x="31" y="348">1 km</text><text text-anchor="end" x="418" y="363" letter-spacing="2">ATTYMASS</text>
+ </g>
+</g>
+</svg>
+   <figcaption>Townland boundaries, simplified from © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> via <a href="https://townlands.ie/en/mayo/gallen/attymass/attymass-east/treanlaur/" target="_blank" rel="noopener noreferrer">Townlands.ie</a>. Green marks the entire townland.</figcaption>
+  </figure>
+  <div class="holdings">
+   <h3>Follow the names on the land</h3>
+   <div class="years" role="group" aria-label="Show a land record by year" hidden>
+    <button type="button" aria-controls="land-1856" aria-pressed="true">1856</button>
+    <button type="button" aria-controls="land-1901" aria-pressed="false">1901</button>
+    <button type="button" aria-controls="land-1911" aria-pressed="false">1911</button>
+    <button type="button" aria-controls="land-1926" aria-pressed="false">1926</button>
+   </div>
+   <div class="years-list" aria-live="polite">
+    <section id="land-1856"><h4>1856 · Michael Keaveny</h4>
+     <p>Look for <strong>1f</strong> on page 111. A single brace groups seven occupiers on lot 1. The roughly 117 acres cover all seven. Michael’s line lists a house, land and outbuildings. We have yet to prove he was the Michael counted in 1901.</p>
+     <a href="https://griffiths.librariesireland.ie/page/207121?record=914163" target="_blank" rel="noopener noreferrer">Open the valuation page ↗</a></section>
+    <section id="land-1901"><h4>1901 · Michael Keavney</h4>
+     <p>Line five names Michael. At 87 he shared two rooms with his wife Winnie, their daughter Mary, her husband John Gallagher and six grandchildren.</p>
+     <a href="https://api-census.nationalarchives.ie/census/image/nai001056866.pdf" target="_blank" rel="noopener noreferrer">Land return ↗</a> <a href="https://api-census.nationalarchives.ie/census/image/nai001056873.pdf" target="_blank" rel="noopener noreferrer">Household ↗</a></section>
+    <section id="land-1911"><h4>1911 · Mary Gallagher</h4>
+     <p>Mary is the only woman among five landholders. Her household is number three. Census numbering changed, so we can’t infer a move.</p>
+     <a href="https://api-census.nationalarchives.ie/census/image/nai002943417.pdf" target="_blank" rel="noopener noreferrer">Land return ↗</a> <a href="https://api-census.nationalarchives.ie/census/image/nai002943425.pdf" target="_blank" rel="noopener noreferrer">Household ↗</a></section>
+    <section id="land-1926"><h4>1926 · Michael Gallagher</h4>
+     <p>Mary’s son Michael reported farming <strong>30 acres</strong>. The question covered all the land he worked in the Irish Free State. Ownership and exact field locations remain unknown.</p>
+     <a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Treanlair_2737_0011_0005_0_00009.pdf" target="_blank" rel="noopener noreferrer">Read Michael’s signed return ↗</a></section>
+   </div>
+   <div class="refs"><a href="https://www.openstreetmap.org/relation/5714371" target="_blank" rel="noopener noreferrer">Modern boundary</a><a href="https://griffiths.librariesireland.ie/map?county=MAYO&amp;sheet=40&amp;placename=TREANLAUR&amp;townland=TREANLAUR&amp;parish=ATTYMASS&amp;barony=GALLEN&amp;place=914156" target="_blank" rel="noopener noreferrer">Mayo sheet 40</a><a href="https://experience.arcgis.com/experience/bdc13f643b68486c99e23abdaed0a98e" target="_blank" rel="noopener noreferrer">Compare historical maps</a></div>
+  </div>
+ </div>
+ <aside class="trace">
+  <div><h4>How to look for the house</h4>
+  <p><a href="https://tailte.ie/our-archives/search-and-copy-services/" target="_blank" rel="noopener noreferrer">Tailte Éireann</a> can check successive valuations. Its <a href="https://tailte.ie/wp-content/uploads/2025/01/Valuation-Form-C3-1.pdf" target="_blank" rel="noopener noreferrer">Form C3</a> lists a €30 base fee, with possible copying charges. The <a href="https://northmayoheritagecentre.ie/bespoke-services/locate-the-family-homestead-and-ancestral-graves/" target="_blank" rel="noopener noreferrer">North Mayo Heritage Centre</a> also offers to locate old homesteads.</p></div>
+  <div><p id="trace-request">Could you trace Michael Keaveny (Keavney) in Treanlaur, Attymass parish, Gallen, Co. Mayo, from Griffith’s Valuation of 1856, page 111, Mayo sheet 40, lot 1, entry f? Please check revisions and renumbered maps through 1926 for Mary and Michael Gallagher. Can the house site be identified from a public road?</p>
+  <button class="fold" id="copy-request" hidden>Copy research request</button><span id="copy-status" role="status"></span></div>
+ </aside>
+ <div class="chapter across">
+  <div><p class="tag">Across the townland boundary</p>
+   <div class="prose"><h3>A little of Mayo in Manhattan</h3>
+   <p>Bridget Gallagher gave Carradoogan as her birthplace in 1926. A stone cottage from that townland, donated by the Slack family, now stands at the Irish Hunger Memorial in Lower Manhattan.</p>
+   <p>On Michael Keaveny’s valuation page, look under Carrowdoogan. Charles Slack is one line above Michael Murray. The names appear in succession in three censuses, too. The cottage gives us a glimpse of Bridget’s community. Her own home remains unidentified.</p></div>
+   <div class="refs"><a href="https://www.mayo-ireland.ie/en/towns-villages/attymass/attymass-history-carradoogan.html" target="_blank" rel="noopener noreferrer">The cottage in Mayo</a><a href="https://bpca.ny.gov/venue/irish-hunger-memorial/" target="_blank" rel="noopener noreferrer">Visit the memorial</a><a href="https://griffiths.librariesireland.ie/page/207121?record=914163" target="_blank" rel="noopener noreferrer">1856 page</a></div>
+  </div>
+  <aside class="warm"><h4>Side by side on paper</h4>
+   <p>Murray is Bridget’s likely birth name. The order on the census pages alone cannot prove kinship or a shared fence.</p>
+   <div class="pairs"><b>1901</b><a href="https://api-census.nationalarchives.ie/census/image/nai001056720.pdf" target="_blank" rel="noopener noreferrer">Slack</a><a href="https://api-census.nationalarchives.ie/census/image/nai001056721.pdf" target="_blank" rel="noopener noreferrer">Murrey</a>
+   <b>1911</b><a href="https://api-census.nationalarchives.ie/census/image/nai002943141.pdf" target="_blank" rel="noopener noreferrer">Murray</a><a href="https://api-census.nationalarchives.ie/census/image/nai002943143.pdf" target="_blank" rel="noopener noreferrer">Slack</a>
+   <b>1926</b><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Carradoogan_2737_0005_0012_0_00023.pdf" target="_blank" rel="noopener noreferrer">Slack</a><a href="https://c26-api.nationalarchives.ie/api/census/image_c26/Carradoogan_2737_0005_0013_0_00025.pdf" target="_blank" rel="noopener noreferrer">Murray</a></div>
+  </aside>
+ </div>
+</article>
+<p class="print-source">Ruff Family Archive &nbsp; · &nbsp; 18 December 2026 &nbsp; · &nbsp; <a href="https://family.patgpt.us/irish-family.html#visit">family.patgpt.us/irish-family.html#visit</a></p>
 </section>
 <section class="closing"><div><h3>What do you remember?</h3><p>A name on the back of a photograph or a story about a grandparent could help connect the two sides of the Atlantic.</p></div>
 <div class="actions"><a class="pill" href="/#share-irish">Share a memory</a><a class="listen" href="/#ask-irish">Ask the family guide →</a></div></section>
@@ -294,6 +533,42 @@ footer{border-top:1px solid var(--line);padding-block:24px 36px;font-size:14px;c
 <footer class="frame"><a href="index.html#grandmother_ruff">Nora in the family tree</a><a href="#title">Back to top ↑</a></footer>
 <script>
 'use strict';
+const years = document.querySelector('.years');
+const records = Array.from(years.querySelectorAll('button'));
+function showRecord(selected) {
+  for (const button of records) {
+    button.setAttribute('aria-pressed', String(button === selected));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
+  }
+}
+for (const button of records) button.onclick = () => showRecord(button);
+showRecord(records[0]);
+years.hidden = false;
+
+const visitPrint = document.getElementById('print-visit');
+if (window.print) {
+  visitPrint.hidden = false;
+  visitPrint.onclick = () => {
+    document.body.classList.add('print-visit');
+    window.print();
+  };
+  window.addEventListener('afterprint', () => document.body.classList.remove('print-visit'));
+}
+const copyRequest = document.getElementById('copy-request');
+copyRequest.hidden = false;
+copyRequest.onclick = async () => {
+  const request = document.getElementById('trace-request');
+  const status = document.getElementById('copy-status');
+  try {
+    await navigator.clipboard.writeText(request.textContent);
+    status.textContent = 'Copied';
+  } catch {
+    const selection = window.getSelection();
+    selection.selectAllChildren(request);
+    status.textContent = 'Text selected. Use Copy to save it.';
+  }
+};
+
 const all = document.getElementById('fold');
 const branches = Array.from(document.querySelectorAll('#tree details'));
 function expandedLabel(){
