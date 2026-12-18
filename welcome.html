@@ -28,6 +28,37 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 #sources{margin-top:14px;padding-top:11px;border-top:1px solid #cbd5c4;line-height:1.5;font-size:14px;overflow-wrap:anywhere}
 #sources summary{cursor:pointer;font-weight:600;color:var(--green)}
 #sources article{max-width:78ch;margin:16px 0 4px}#sources p{margin:4px 0}#sources small{color:var(--muted);font-size:13px}
+.contribute,.compose-actions,.editor-head,.source-edit{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.contribute{margin-top:11px;gap:0 18px;color:#76471f;font-weight:600;font-size:14px}
+.contribute button,.source-edit,.text-button{min-height:44px;text-decoration:underline;text-decoration-color:#b89d7c;text-underline-offset:4px}
+.contribute button:hover,.text-button:hover,.source-edit:hover{color:var(--gold);text-decoration-thickness:2px}
+.contribute svg,.source-edit svg{width:17px;height:17px;margin-right:6px;vertical-align:-3px}
+.source-edit,.text-button{font-size:14px;font-weight:600}.source-edit{color:#76471f}
+#contribution{margin:0 0 28px;padding:clamp(16px,3.2vw,36px);border:1px solid #cbbfa7;background:#fffdf7;border-radius:16px;scroll-margin-top:14px}
+.editor-head{justify-content:space-between;gap:4px}.editor-head h2{outline:none}.editor-head .text-button{color:#7a462a}
+.draft-note{font-size:15px;color:var(--muted);max-width:75ch;margin:8px 0 16px}
+.kind{display:flex;gap:5px;padding:4px;background:#f1efe2;border-radius:12px;width:fit-content;margin:6px 0 16px}
+.kind button{padding:9px 16px;border-radius:9px;font-size:15px;font-weight:600;min-height:44px}
+.kind [aria-pressed=true]{background:var(--green);color:white}
+.draft-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px}
+.draft-fields label{display:block;font-size:14px;font-weight:600}.draft-fields small{color:var(--muted);font-weight:400;font-size:13px}
+.draft-fields input,.draft-fields textarea{margin:5px 0 0;display:block;width:100%;background:#fffefa;min-height:46px;padding:10px 13px;border:1px solid #a7baab;border-radius:9px;color:var(--green);font:400 16px/1.55 system-ui,sans-serif;resize:vertical}
+.draft-fields textarea:focus-visible{outline:3px solid #c08739;outline-offset:4px}
+.wide{grid-column:1/-1}.compose-actions{margin:14px 0 0;gap:8px 16px}
+#contribution .control{min-height:44px;justify-content:center}
+#contribution .talk{padding:12px 19px}.compose-actions .talk{margin-left:auto}
+#dictate[aria-pressed=true]{color:#853922;background:#fff1df;border-color:#b58361}
+#draft-info,#save-info{font-size:14px;margin-top:12px;color:#70401d;overflow-wrap:anywhere}
+#draft-info:empty,#save-info:empty{display:none}
+#suggestion{margin-top:12px;background:#f5f0dd;border-radius:12px;padding:14px}
+.draft-copy{line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;max-width:75ch}
+.draft-copy p{margin-top:12px}.draft-copy h3{font:25px/1.2 var(--book);margin:16px 0 8px}
+.draft-copy small{color:var(--muted);font-size:14px}
+#review-pane .fine{border-top:1px solid var(--line);padding-top:14px}
+#save-summary{margin:15px 0;font-size:16px;overflow-wrap:anywhere}
+#destinations{display:flex;flex-wrap:wrap;gap:8px 24px;padding:0;list-style:none;color:var(--muted);font-size:14px}
+@media(max-width:790px){.contribute{justify-content:center}.draft-fields{grid-template-columns:minmax(0,1fr)}.compose-actions .talk{margin:4px 0 0;justify-content:center;width:100%}#contribution .editor-head{align-items:baseline}.compose-actions{gap:5px 13px}}
+@media(max-width:420px){.kind button{font-size:14px;padding:8px 10px}.contribute{gap:0 13px;font-size:13px}.contribute svg{width:15px;height:15px}.draft-note{font-size:14px}}
 </style>
 </head>
 <body>
@@ -52,7 +83,12 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <div class="actions">
 <button id="talk" class="talk" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg><span>Start talking</span></button>
 <button id="greet" class="listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>Play greeting</span></button>
-</div><p id="message" role="status" hidden></p>
+</div>
+<div class="contribute">
+<button id="share-story" aria-controls="contribution"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1zm0 0v14M15 10h4m-2-2v4"/></svg>Share a story</button>
+<button id="correct-detail" aria-controls="contribution"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16-1 5 5-1L21 7l-4-4L4 16zm10-10 4 4M3 21h18"/></svg>Correct a detail</button>
+</div>
+<p id="message" role="status" hidden></p>
 </div>
 <img class="landscape" src="heritage.svg" width="520" height="330" alt="An old oak overlooking a farmhouse and winding river">
 </section>
@@ -64,6 +100,70 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <details id="sources" hidden></details>
 <button class="more" id="read" hidden>Read aloud</button>
 </div>
+<section id="contribution" aria-labelledby="draft-heading" hidden>
+<div class="editor-head">
+<h2 id="draft-heading" tabindex="-1">Add to the archive</h2>
+<button type="button" class="text-button" id="discard-draft">Close draft</button>
+</div>
+<form id="editor" autocomplete="off">
+<p class="draft-note">Tell the guide a memory or type it here. Use the name of the person telling it. You’ll check the details before anything is saved.</p>
+<div class="kind" role="group" aria-label="Type of contribution">
+<button type="button" id="kind-story" aria-pressed="true">Story</button>
+<button type="button" id="kind-correction" aria-pressed="false">Correction</button>
+</div>
+<div class="draft-fields">
+<label>Who’s speaking?
+<input id="draft-speaker" required maxlength="80" list="relatives" placeholder="First and last name" autocomplete="off"></label>
+<datalist id="relatives"></datalist>
+<label>Family connection <small>(optional)</small>
+<input id="draft-relationship" maxlength="100" placeholder="For example, Yogi’s niece"></label>
+<label>Title
+<input id="draft-title" required maxlength="140" placeholder="A few words to help people find it"></label>
+<label>When did it happen? <small>(optional)</small>
+<input id="draft-when" maxlength="100" placeholder="A date, a year or a time you remember"></label>
+<label class="wide" id="original-field" hidden>What should be corrected?
+<textarea id="draft-original" rows="2" maxlength="500" placeholder="Name the person, story or detail you heard"></textarea></label>
+<label class="wide"><span id="draft-label">Your story</span>
+<textarea id="draft-text" required maxlength="6000" rows="5" placeholder="Who was there? What do you remember most?"></textarea></label>
+</div>
+<div class="compose-actions">
+<button type="button" class="control" id="dictate" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg><span>Tell it by voice</span></button>
+<button type="button" id="polish" class="text-button">Polish wording</button>
+<button type="submit" class="talk" id="review-draft">Review story</button>
+</div>
+<p class="fine">Voice and wording help use OpenAI. Each voice session lasts up to three minutes. The archive saves the text you confirm and the time you shared it.</p>
+<p role="status" id="draft-info"></p>
+<div id="suggestion" hidden>
+<strong>The guide’s suggested version</strong>
+<div id="suggestion-content" class="draft-copy"></div>
+<div class="compose-actions">
+<button type="button" class="control" id="use-suggestion">Use this version</button>
+<button type="button" class="control" id="append-suggestion">Add to my text</button>
+<button type="button" class="text-button" id="keep-draft">Keep my draft</button>
+</div>
+</div>
+</form>
+<div id="review-pane" hidden>
+<div class="draft-copy" id="draft-preview"></div>
+<p class="fine">Check your name and the details. The archive uses the name you provide. Anyone with the family login can read this contribution. Saving sends the text to the private GitHub archive, Google Drive and Google File Search.</p>
+<p class="fine" id="correction-note" hidden>A correction adds your account alongside the original record so the family can compare them.</p>
+<div class="compose-actions">
+<button type="button" class="control" id="edit-draft">Edit</button>
+<button type="button" class="text-button" id="hear-draft">Read aloud</button>
+<button type="button" class="talk" id="save-draft">Confirm and save</button>
+</div>
+</div>
+<div id="receipt-pane" hidden>
+<p id="save-summary"></p>
+<ul id="destinations" aria-label="Publication status"></ul>
+<div class="compose-actions">
+<button type="button" class="control" id="check-save">Check status</button>
+<button type="button" class="text-button" id="finish-draft">Finish</button>
+<button type="button" class="talk" id="next-storyteller">Next storyteller</button>
+</div>
+</div>
+<p role="status" id="save-info"></p>
+</section>
 <div class="heading"><h2>Ask about the family</h2><a href="index.html#patrick">Explore the tree →</a></div>
 <div class="prompts">
 <button class="prompt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1zm0 0v14M5 9l4 1M5 13l4 1"/></svg><span>Tell me a funny Ruff family story</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
@@ -75,7 +175,7 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <input aria-label="Ask your own question" id="question" placeholder="Or type your own question…" maxlength="500" autocomplete="off" required>
 <button aria-label="Ask question" type="submit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M3 10l7-7 7 7"/></svg></button>
 </form>
-<p class="fine">Only “Start talking” turns on your microphone. OpenAI processes your questions, live audio and matching passages. Google File Search receives search terms. Please leave out sensitive details.</p>
+<p class="fine">The microphone turns on only when you choose to speak. OpenAI processes questions, live audio, draft suggestions and matching passages. Google File Search receives search terms. Leave out contact details and anything you’d like to keep private.</p>
 </section>
 </main>
 <footer class="frame"><p>The guide searches the tree, stories, journals, obituaries and family health history. Expand Archive matches to check the sources. Family recollections can differ from published accounts.</p><a href="cousins.html">Meet the cousins →</a></footer>

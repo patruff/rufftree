@@ -4,7 +4,15 @@
 
 Search for a name to center the tree on that person. Select a card to open another branch. The cousins page follows Patrick’s parents to their siblings and then to each recorded child. Empty branches are gaps in our information.
 
-## Suggest a correction
+## Share a story or correct a detail
+
+On the [welcome page](https://family.patgpt.us/), choose **Share a story** or **Correct a detail**. Enter the storyteller’s name and, if helpful, their connection to the family. Choose **Tell it by voice** or type. For a correction, include what you heard and what you remember differently. You can also select **Correct this detail** in an archive match.
+
+Use **Polish wording** for an optional second draft. Check names, dates and uncertainty. Select **Review**, then read the draft or play it aloud. **Confirm and save** records the approved text, the supplied name and the time. The app keeps no audio recording. Anyone with the family login can retrieve the entry. A shared login cannot verify a storyteller’s name.
+
+The receipt shows progress for the private repository, Drive and family search. Choose **Next storyteller** to clear the form and start a fresh conversation while the copies finish. A correction stays alongside the earlier record. Changes to the family tree still need review.
+
+## Contact the archive keeper
 
 If you have archive access, [submit a private note](https://github.com/patruff/rufftree-records/issues/new?template=family-note.yml). Include the person, their connection to someone already shown and how you know. This repository is public even though the AWS website requires a shared login. Keep personal records, dates, photos and contact information out of this repository and its public issues.
 
