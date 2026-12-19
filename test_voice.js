@@ -193,6 +193,46 @@ test('handoff clears the previous speaker and a typed correction requires both a
   assert.equal(el('contribution').hidden,true);
 });
 
+test('stop looping introductions once, then request the appropriate tool',t=>{
+  for (const contributing of [true,false]) {
+    const {ctx,s,sent}=setup();
+    t.after(()=>clearTimeout(s.replyTimer));
+    s.contributing=contributing;
+    const event=data=>ctx.incoming(s,{data:JSON.stringify(data)});
+    const intro=()=>event({type:'response.output_item.added',item:{type:'message'}});
+    event({type:'response.created'});
+    intro(); intro();
+    assert.equal(sent.length,0);
+    intro(); intro();
+    assert.deepEqual(sent,[{type:'response.cancel'}]);
+    event({type:'response.done',response:{status:'cancelled',status_details:{reason:'client_cancelled'}}});
+    assert.equal(sent[1].response.tool_choice.name,contributing?'draft_contribution':'query_ruff_documents');
+    event({type:'response.created'});
+    intro(); intro(); intro();
+    assert.equal(sent.length,2);
+  }
+});
+
+test('let function calls, narration and user interruptions proceed',t=>{
+  const {ctx,s,sent}=setup();
+  t.after(()=>clearTimeout(s.replyTimer));
+  const event=data=>ctx.incoming(s,{data:JSON.stringify(data)});
+  const intros=()=>{for(let i=0;i<4;i++) event({type:'response.output_item.added',item:{type:'message'}});};
+  event({type:'response.created'});
+  event({type:'response.output_item.added',item:{type:'function_call'}});
+  intros();
+  s.answering=true;
+  event({type:'response.created'});
+  intros();
+  assert.equal(sent.length,0);
+  ctx.newTurn(s);
+  event({type:'response.created'});
+  intros();
+  event({type:'input_audio_buffer.speech_started'});
+  event({type:'response.done',response:{status:'cancelled',status_details:{reason:'turn_detected'}}});
+  assert.deepEqual(sent,[{type:'response.cancel'}]);
+});
+
 test('silent lookup preambles and one retry for an incomplete archive turn',async()=>{
   const {ctx,s,sent,nodes}=setup();
   const event = data => ctx.incoming(s,{data:JSON.stringify(data)});

@@ -249,8 +249,21 @@ function incoming(s, event) {
     case 'response.created':
       s.responding = true;
       s.responseTurn = s.turn;
+      s.preambles = 0;
+      s.toolStarted = false;
+      s.stoppingPreamble = false;
       answer.textContent = '';
       statusLine.textContent = 'Thinking…';
+      break;
+    case 'response.output_item.added':
+      // A silent tool-selection turn can loop on introductory messages.
+      // Stop it early, without interrupting an actual tool call or narration.
+      if (s.responseTurn !== s.turn || s.answering || s.searched || s.retriedLookup) break;
+      if (data.item?.type === 'function_call') s.toolStarted = true;
+      if (!s.toolStarted && data.item?.type === 'message' && ++s.preambles === 3) {
+        s.stoppingPreamble = true;
+        s.channel.send(JSON.stringify({type:'response.cancel'}));
+      }
       break;
     case 'response.output_audio_transcript.delta':
     case 'response.output_text.delta':
@@ -263,7 +276,10 @@ function incoming(s, event) {
       break;
     case 'response.done':
       s.responding = false;
-      if (s.responseTurn !== s.turn || data.response.status === 'cancelled') break;
+      if (s.responseTurn !== s.turn) break;
+      const stoppedLoop = data.response.status === 'cancelled' && s.stoppingPreamble &&
+        data.response.status_details?.reason !== 'turn_detected';
+      if (data.response.status === 'cancelled' && !stoppedLoop) break;
       if (data.response.status === 'completed') {
         const calls = (data.response.output || []).filter(item => item.type === 'function_call');
         if (calls.length) {
@@ -277,7 +293,7 @@ function incoming(s, event) {
           break;
         }
       }
-      if (!s.answering && !s.searched && ['incomplete','completed'].includes(data.response.status)) {
+      if (!s.answering && !s.searched && (stoppedLoop || ['incomplete','completed'].includes(data.response.status))) {
         if (s.retriedLookup) return fallback(s.prompt,s.index,'The guide could not finish this lookup. Please try again.');
         s.retriedLookup = true;
         waitForAnswer(s);
