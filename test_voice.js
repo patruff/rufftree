@@ -201,12 +201,13 @@ test('stop looping introductions once, then request the appropriate tool',t=>{
     const event=data=>ctx.incoming(s,{data:JSON.stringify(data)});
     const intro=()=>event({type:'response.output_item.added',item:{type:'message'}});
     event({type:'response.created'});
-    intro(); intro();
+    intro(); intro(); intro(); intro(); intro();
     assert.equal(sent.length,0);
     intro(); intro();
     assert.deepEqual(sent,[{type:'response.cancel'}]);
     event({type:'response.done',response:{status:'cancelled',status_details:{reason:'client_cancelled'}}});
     assert.equal(sent[1].response.tool_choice.name,contributing?'draft_contribution':'query_ruff_documents');
+    assert.equal(sent[1].response.max_output_tokens,contributing?undefined:384);
     event({type:'response.created'});
     intro(); intro(); intro();
     assert.equal(sent.length,2);
@@ -217,7 +218,7 @@ test('let function calls, narration and user interruptions proceed',t=>{
   const {ctx,s,sent}=setup();
   t.after(()=>clearTimeout(s.replyTimer));
   const event=data=>ctx.incoming(s,{data:JSON.stringify(data)});
-  const intros=()=>{for(let i=0;i<4;i++) event({type:'response.output_item.added',item:{type:'message'}});};
+  const intros=()=>{for(let i=0;i<7;i++) event({type:'response.output_item.added',item:{type:'message'}});};
   event({type:'response.created'});
   event({type:'response.output_item.added',item:{type:'function_call'}});
   intros();
@@ -241,7 +242,9 @@ test('silent lookup preambles and one retry for an incomplete archive turn',asyn
   event({type:'response.output_text.delta',delta:'Checking the family archive'});
   assert.equal(nodes.answer.textContent,'');
   event({type:'response.done',response:{status:'incomplete',output:[]}});
-  assert.deepEqual(sent[0].response,{output_modalities:['text'],tool_choice:{type:'function',name:'query_ruff_documents'}});
+  assert.deepEqual(sent[0].response.tool_choice,{type:'function',name:'query_ruff_documents'});
+  assert.deepEqual(sent[0].response.output_modalities,['text']);
+  assert.match(sent[0].response.instructions,/Resolve pronouns/);
   event({type:'response.created'});
   event({type:'response.done',response:{status:'completed',output:[call]}});
   for(let i=0; !s.answering && i<50; i++) await new Promise(r=>setTimeout(r,5));
