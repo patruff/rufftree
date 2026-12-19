@@ -174,6 +174,8 @@ function newTurn(s) {
   ++s.turn;
   s.searching = false;
   s.searched = false;
+  s.answering = false;
+  s.retriedLookup = false;
   clearSources();
   message();
   waitForAnswer(s);
@@ -216,7 +218,14 @@ async function retrieve(s, calls) {
       type:'function_call_output',call_id:call.call_id,output:JSON.stringify(output)}}));
   }
   statusLine.textContent = 'Preparing your answer…';
-  s.channel.send(JSON.stringify({type:'response.create',response:{tool_choice:'none'}}));
+  speakAfterLookup(s);
+}
+// The model can emit preambles before choosing a tool. Only its final
+// response should reach the speakers or the transcript.
+function speakAfterLookup(s) {
+  s.answering = true;
+  waitForAnswer(s);
+  s.channel.send(JSON.stringify({type:'response.create',response:{tool_choice:'none',output_modalities:['audio']}}));
 }
 function incoming(s, event) {
   const data = JSON.parse(event.data);
@@ -245,8 +254,8 @@ function incoming(s, event) {
       break;
     case 'response.output_audio_transcript.delta':
     case 'response.output_text.delta':
-      if (s.responseTurn !== s.turn) break;
-      if (s.searched) clearTimeout(s.replyTimer);
+      if (s.responseTurn !== s.turn || !s.answering) break;
+      clearTimeout(s.replyTimer);
       if (answer.textContent && s.part !== data.item_id && !/^\s/.test(data.delta)) answer.textContent += ' ';
       s.part = data.item_id;
       answer.textContent += data.delta;
@@ -267,6 +276,15 @@ function incoming(s, event) {
           });
           break;
         }
+      }
+      if (!s.answering && !s.searched && ['incomplete','completed'].includes(data.response.status)) {
+        if (s.retriedLookup) return fallback(s.prompt,s.index,'The guide could not finish this lookup. Please try again.');
+        s.retriedLookup = true;
+        waitForAnswer(s);
+        s.channel.send(JSON.stringify({type:'response.create', response:{
+          output_modalities:['text'], tool_choice:{type:'function',name:s.contributing ? draftTool : toolName}
+        }}));
+        break;
       }
       clearTimeout(s.replyTimer);
       if (data.response.status === 'failed') return fallback(s.prompt, s.index, 'The guide could not answer just now. Please try again later.');
@@ -324,6 +342,9 @@ async function connect(useMic, token) {
     });
     await Promise.all([opened,pc.setRemoteDescription({type:'answer',sdp:await response.text()})]);
     if (s !== active) return;
+    // VAD and typed requests select their tool silently. Each continuation
+    // below explicitly asks for audio after the tool result arrives.
+    channel.send(JSON.stringify({type:'session.update',session:{type:'realtime',output_modalities:['text']}}));
     s.ready = true;
     s.timer = setTimeout(() => end('The three-minute session ended. Microphone off.'), 180000);
     idle(s);
@@ -578,8 +599,7 @@ function receiveDraft(s,calls) {
       type:'function_call_output',call_id:call.call_id,output}}));
   }
   statusLine.textContent = 'Preparing your draft…';
-  waitForAnswer(s);
-  s.channel.send(JSON.stringify({type:'response.create',response:{tool_choice:'none'}}));
+  speakAfterLookup(s);
 }
 function requestDraft(useMic) {
   if (useMic && active?.contributing && active.track?.enabled) {

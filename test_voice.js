@@ -42,11 +42,12 @@ const call={type:'function_call',name:'query_ruff_documents',call_id:'one',argum
 test('MCP discovery, lookup, safe rendering and one spoken continuation',async()=>{
   const {ctx,s,requests,sent,nodes}=setup();
   await ctx.retrieve(s,[call]);
+  clearTimeout(s.replyTimer);
   assert.deepEqual(requests,['initialize','notifications/initialized','tools/list','tools/call']);
   assert.equal(sent[0].item.type,'function_call_output');
   assert.equal(sent[0].item.call_id,'one');
   assert.match(sent[0].item.output,/sandwich/);
-  assert.deepEqual(sent[1],{type:'response.create',response:{tool_choice:'none'}});
+  assert.deepEqual(sent[1],{type:'response.create',response:{tool_choice:'none',output_modalities:['audio']}});
   assert.equal(sent.length,2);
   assert.equal(nodes.sources.hidden,false);
   assert.match(nodes.sources.children[0].textContent,/picnic/);
@@ -63,6 +64,7 @@ test('failed discovery is not an empty search',async()=>{
   const {ctx,s,sent,nodes}=setup();
   s.discovery=Promise.resolve(false);
   await ctx.retrieve(s,[call]);
+  clearTimeout(s.replyTimer);
   assert.ok(JSON.parse(sent[0].item.output).error);
   assert.match(nodes.message.textContent,/unavailable/);
   assert.equal(nodes.sources.hidden,true);
@@ -111,7 +113,7 @@ test('voice proposes a draft, protects manual edits and waits for explicit confi
   assert.equal(el('draft-speaker').value,story.speaker);
   assert.equal(sent[0].item.call_id,'draft-1');
   assert.equal(JSON.parse(sent[0].item.output).saved,false);
-  assert.deepEqual(sent[1],{type:'response.create',response:{tool_choice:'none'}});
+  assert.deepEqual(sent[1],{type:'response.create',response:{tool_choice:'none',output_modalities:['audio']}});
   el('draft-text').value='My own wording.';
   voice({...story,text:'A different version.'});
   assert.equal(el('draft-text').value,'My own wording.');
@@ -189,4 +191,22 @@ test('handoff clears the previous speaker and a typed correction requires both a
     original:'We went to a park.',text:'It was at the beach.'});
   click('finish-draft');
   assert.equal(el('contribution').hidden,true);
+});
+
+test('silent lookup preambles and one retry for an incomplete archive turn',async()=>{
+  const {ctx,s,sent,nodes}=setup();
+  const event = data => ctx.incoming(s,{data:JSON.stringify(data)});
+  ctx.newTurn(s);
+  event({type:'response.created'});
+  event({type:'response.output_text.delta',delta:'Checking the family archive'});
+  assert.equal(nodes.answer.textContent,'');
+  event({type:'response.done',response:{status:'incomplete',output:[]}});
+  assert.deepEqual(sent[0].response,{output_modalities:['text'],tool_choice:{type:'function',name:'query_ruff_documents'}});
+  event({type:'response.created'});
+  event({type:'response.done',response:{status:'completed',output:[call]}});
+  for(let i=0; !s.answering && i<50; i++) await new Promise(r=>setTimeout(r,5));
+  event({type:'response.created'});
+  event({type:'response.output_audio_transcript.delta',delta:'A family picnic'});
+  assert.equal(nodes.answer.textContent,'A family picnic');
+  assert.deepEqual(sent[2].response.output_modalities,['audio']);
 });
