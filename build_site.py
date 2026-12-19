@@ -33,11 +33,25 @@ def build(folder):
     folder.mkdir(parents=True,exist_ok=True)
     if folder.is_symlink() or any(p.name not in ASSETS or not p.is_file() or p.is_symlink() for p in folder.iterdir()):
         raise ValueError('Use an empty output directory')
+    # Inline the shared profile loader in the existing approved HTML assets.
+    profiles = ROOT/'profiles.js'
+    if profiles.is_symlink() or not profiles.is_file():
+        raise ValueError('Missing profile loader')
+    loader = profiles.read_text(encoding='utf-8')
+    if '</script' in loader.lower():
+        raise ValueError('Invalid profile loader')
     for name in ASSETS:
         src=ROOT/name
         if src.is_symlink() or not src.is_file():
             raise ValueError(f'Invalid asset {name}')
-        shutil.copyfile(src,folder/name)
+        if name in ('welcome.html','index.html','graph.html'):
+            markup = src.read_text(encoding='utf-8')
+            tag = '<script src="profiles.js"></script>'
+            if markup.count(tag) != 1:
+                raise ValueError('Missing profile loader tag')
+            (folder/name).write_text(markup.replace(tag, '<script>\n'+loader+'</script>'), encoding='utf-8')
+        else:
+            shutil.copyfile(src,folder/name)
     print(f'Prepared {len(ASSETS)} files with {count} public names and relationships')
 
 if __name__=='__main__':

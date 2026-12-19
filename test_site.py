@@ -27,6 +27,17 @@ class SiteTest(unittest.TestCase):
             data['family']['people']['patrick'][field]='placeholder'
             self.assertRaises(ValueError, check, data)
 
+    def test_profile_loader(self):
+        with tempfile.TemporaryDirectory() as name:
+            build(Path(name))
+            for page in ('welcome.html','graph.html','index.html'):
+                text=(Path(name)/page).read_text()
+                self.assertIn('/api/relatives',text)
+                self.assertNotIn('src="profiles.js"',text)
+                self.assertNotIn('innerHTML', (ROOT/'profiles.js').read_text())
+            self.assertIn('familyProfiles.display', (Path(name)/'graph.html').read_text())
+        self.assertIn('profiles.js', (ROOT/'.github/workflows/publish-family.yml').read_text())
+
     def test_irish_family(self):
         page=(ROOT/'irish-family.html').read_text()
         for name in ('welcome','index','graph','cousins','irish-family'):

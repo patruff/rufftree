@@ -417,8 +417,8 @@ field('speaker').onfocus = async () => {
   if (nameListLoaded) return;
   nameListLoaded = true;
   try {
-    const data = await (await fetch('/family_tree.json')).json();
-    const names = Object.values(data.family.people).map(p => p.name).sort();
+    const family = await familyProfiles.read();
+    const names = Object.values(family.people).map(p => p.name).sort();
     for (const name of names) {
       const option = document.createElement('option');
       option.value = name;
@@ -464,19 +464,19 @@ byId('share-story').onclick = () => openEditor('story');
 byId('correct-detail').onclick = () => openEditor('correction');
 
 // An archive chapter can offer a starting question. Only the visitor can send it.
-function openIrishLink() {
+function openFamilyLink() {
   if (window.location?.hash === '#share-irish') {
     openEditor('story');
     if (!field('title').value) field('title').placeholder = 'A memory of our Irish family';
-  } else if (window.location?.hash === '#ask-irish') {
+  } else if (['#ask-irish','#ask-annette'].includes(window.location?.hash)) {
     const input = byId('question');
-    if (!input.value) input.value = 'What do we know about Nora’s family in County Mayo?';
+    if (!input.value) input.value = window.location.hash === '#ask-annette' ? 'Who are Annette Stevenson’s sisters?' : 'What do we know about Nora’s family in County Mayo?';
     input.scrollIntoView({block:'center'});
     input.focus({preventScroll:true});
   }
 }
-window.addEventListener('hashchange',openIrishLink);
-openIrishLink();
+window.addEventListener('hashchange',openFamilyLink);
+openFamilyLink();
 
 function currentDraft() {
   const draft = {kind};

@@ -69,6 +69,9 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 @media (max-width:375px){
  header nav{gap:0 9px;font-size:12px}
 }
+.maternal{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;margin:18px 0 14px;font-size:14px}
+.maternal strong{font:21px var(--book);color:var(--green)}
+.maternal a{font-weight:600;color:var(--gold);text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -185,10 +188,12 @@ footer{padding:18px 0 26px;gap:18px;font-size:13px;color:var(--muted);border-top
 <input aria-label="Ask your own question" id="question" placeholder="Or type your own question…" maxlength="500" autocomplete="off" required>
 <button aria-label="Ask question" type="submit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M3 10l7-7 7 7"/></svg></button>
 </form>
+<p class="maternal"><strong>Debbie’s side of the family</strong> <a href="graph.html#annette">Meet Annette and her sisters →</a><a href="#ask-annette">Ask the guide about them</a></p>
 <p class="fine">The microphone turns on only when you choose to speak. OpenAI processes questions, live audio, draft suggestions and matching passages. Google File Search receives search terms. Leave out contact details and anything you’d like to keep private.</p>
 </section>
 </main>
 <footer class="frame"><p>The guide searches the tree, stories, journals, obituaries and family health history. Expand Archive matches to check the sources. Family recollections can differ from published accounts.</p><a href="cousins.html">Meet the cousins →</a></footer>
 <audio id="speaker" autoplay playsinline></audio>
+<script src="profiles.js"></script>
 <script src="voice.js" defer></script>
 </body></html>

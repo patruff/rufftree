@@ -121,7 +121,15 @@
 @media (max-width:375px){
  header nav{gap:0 9px;font-size:12px}
 }
-</style>
+    @media (max-width:440px) { .tools select {grid-column:1 / -1} .tools button {grid-column:1 / -1} }
+    #profile-warning { color:var(--ochre); margin:12px 0 }
+    #family-profile { background:#edf1e4; border:1px solid #d1dbc9; border-radius:14px; padding:17px 21px; margin:16px 0; font-size:15px; color:var(--muted) }
+    #family-profile h2 { font:24px/1.15 var(--serif); margin:0 0 7px; color:var(--green) }
+    #family-profile p { max-width:89ch; display:inline }
+    #family-profile div { display:flex; gap:5px 15px; flex-wrap:wrap; margin-top:10px; font-size:14px }
+    #family-profile a { font-size:14px; color:var(--green); font-weight:600 }
+    #family-profile>a { display:inline-block; color:var(--ochre); margin-top:7px; font-size:13px }
+  </style>
 </head>
 <body>
   <header>
@@ -158,6 +166,8 @@
       <select id="person-results" aria-label="Matching family members" disabled></select>
       <button type="submit" disabled>Show person</button>
     </form>
+    <p id="profile-warning" role="status" hidden>Only the basic tree loaded. Reload to see the additional family profiles.</p>
+    <section id="family-profile" aria-live="polite" hidden></section>
     <noscript>Enable JavaScript to explore the family tree.</noscript>
     <div class="controls">
       <button onclick="collapseAll()">Collapse all</button>
@@ -176,6 +186,7 @@
     </div>
   </main>
 
+    <script src="profiles.js"></script>
     <script>
         // Use only names and links, even if a local copy contains additional fields.
         function readFamily({ people, startPerson }) {
@@ -218,7 +229,7 @@
 
             function filterPeople() {
                 const query = normalize(input.value.trim());
-                const matches = people.filter(p => normalize(p.name).includes(query) ||
+                const matches = people.filter(p => familyProfiles.matches(p, query, normalize) ||
                     (p.grandchildIds.length && ['grandparent', 'grandparents'].includes(query)) ||
                     (p.grandparentIds.length && ['grandchild', 'grandchildren'].includes(query)));
                 select.replaceChildren(...matches.map(p => new Option(p.name, p.id)));
@@ -270,9 +281,7 @@
 
         async function loadFamilyData() {
             try {
-                const response = await fetch('family_tree.json');
-                if (!response.ok) throw new Error('Family tree unavailable');
-                familyData = readFamily((await response.json()).family);
+                familyData = readFamily(await familyProfiles.read());
                 setupSearch(showBranch);
                 if (!selectedId) showBranch(familyData.startPerson);
                 setupPanning();
@@ -284,6 +293,7 @@
         }
 
         function showBranch(id) {
+            familyProfiles.display(id);
             selectedId = id;
             if (id !== familyData.startPerson || location.hash) {
                 history.replaceState(null, '', '#' + encodeURIComponent(id));
